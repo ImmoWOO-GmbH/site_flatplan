@@ -46,7 +46,7 @@ export async function POST(request: Request) {
     );
   }
 
-  const { SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, LEAD_TO, LEAD_FROM } = process.env;
+  const { SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, LEAD_TO } = process.env;
   if (!SMTP_HOST || !SMTP_USER || !SMTP_PASS || !LEAD_TO) {
     console.error("Lead-Funnel: SMTP-Konfiguration unvollständig.");
     return NextResponse.json(
@@ -91,7 +91,7 @@ export async function POST(request: Request) {
 
   try {
     await transporter.sendMail({
-      from: LEAD_FROM ?? SMTP_USER,
+      from: process.env.NOTIFY_FROM || "flatplan.de Anfrage <info@birkmann.io>",
       to: LEAD_TO,
       replyTo: email,
       subject: `flatplan.de Lead: ${name}${data.firma ? ` (${data.firma})` : ""}`,

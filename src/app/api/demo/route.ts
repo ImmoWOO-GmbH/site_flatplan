@@ -81,7 +81,7 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "Bitte Dauer und Kanal wählen." }, { status: 400 });
   }
 
-  const { SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, LEAD_TO, LEAD_FROM } = process.env;
+  const { SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, LEAD_TO } = process.env;
   if (!SMTP_HOST || !SMTP_USER || !SMTP_PASS || !LEAD_TO) {
     console.error("Demo-Funnel: SMTP-Konfiguration unvollständig.");
     return NextResponse.json({ error: "Der Versand ist derzeit nicht möglich. Bitte schreiben Sie uns direkt per E-Mail." }, { status: 500 });
@@ -136,7 +136,7 @@ export async function POST(request: Request) {
       auth: { user: SMTP_USER, pass: SMTP_PASS },
     });
     await transporter.sendMail({
-      from: LEAD_FROM ?? SMTP_USER,
+      from: process.env.NOTIFY_FROM || "flatplan.de Anfrage <info@birkmann.io>",
       to: LEAD_TO,
       replyTo: email,
       subject: `flatplan.de Demo-Anfrage: ${firma || name}`,
