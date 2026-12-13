@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import JsonLd, { breadcrumbs } from "@/components/JsonLd";
 import DemoFunnel from "@/components/DemoFunnel";
@@ -70,6 +71,7 @@ export default function Demo() {
         <div className="split" style={{ marginTop: "2.5rem", alignItems: "start" }}>
           <DemoFunnel />
           <div>
+            <Image src="/images/demo-projekt-screenshot.webp" alt="Demo-Projekt Hafentürme im Wohnungsfinder mit farbig markiertem Wohnungsstatus" width={1600} height={1000} sizes="(min-width: 1024px) 50vw, 100vw" style={{ width: "100%", height: "auto", borderRadius: 12, marginBottom: "2rem" }} />
             <h3 className="type-card">Was Sie in der Demo sehen</h3>
             <CheckList items={seen} className="" />
             <h3 className="type-card" style={{ marginTop: "2rem" }}>Was uns vorab hilft</h3>

@@ -1,5 +1,6 @@
 import { softwareSchema } from "@/lib/software-schema";
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import { pageMetadata, site } from "@/lib/site";
@@ -58,6 +59,7 @@ export default function Page() {
       </PageHead>
 
       <Section labelledBy="nutzen-title">
+        <Image src="/images/wohnungsfinder-fuer-bautraeger-hero.webp" alt="Zwei Wohntürme im Wohnungsfinder, Einheiten farbig nach Status markiert" width={1600} height={900} sizes="(min-width: 1200px) 1152px, 100vw" style={{ width: "100%", height: "auto", borderRadius: 12, marginBottom: "3rem" }} priority />
         <PanelHead id="nutzen-title" title="Was der Wohnungsfinder im Neubauvertrieb ändert." />
         <div className="panel-body grid grid-3">
           <IconCard icon={<IconFacade size={20} />} title="Wohnung auf der Fassade" text="Jede Einheit ist anklickbar, mit Grundriss, Fläche, Preis und Status. Dazu Filter und Etagenpläne." />
