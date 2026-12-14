@@ -3,6 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import Logo from "@/components/Logo";
+import { site } from "@/lib/site";
 import { directNav, produktNav, wissenNav, zielgruppenNav, type NavGroup } from "@/lib/nav";
 
 const isActive = (pathname: string, href: string) => pathname === href || pathname.startsWith(`${href}/`);
@@ -140,6 +141,10 @@ export default function Header() {
             <MegaMenu group={wissenNav} open={openMenu === wissenNav.label} onToggle={() => toggle(wissenNav.label)} pathname={pathname} />
           </ul>
         </nav>
+
+        <a href={site.company.phoneHref} className="header-phone link-underline">
+          {site.company.phone}
+        </a>
 
         <div className="header-cta">
           <Link href="/demo" className="btn btn-primary btn-sm">

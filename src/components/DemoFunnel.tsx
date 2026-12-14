@@ -51,8 +51,16 @@ export default function DemoFunnel() {
 
   const mounted = useRef(false);
   useEffect(() => {
-    // eslint-disable-next-line react-hooks/set-state-in-effect
     setToday(todayBerlin());
+    // Vorbelegung aus dem Tarif-Finder, nur gültige Werte
+    const q = new URLSearchParams(window.location.search);
+    const rolle = q.get("rolle") ?? "";
+    const einheiten = q.get("einheiten") ?? "";
+    setV((s) => ({
+      ...s,
+      rolle: (roles as readonly string[]).includes(rolle) ? rolle : s.rolle,
+      einheiten: /^\d{1,5}$/.test(einheiten) ? einheiten : s.einheiten,
+    }));
   }, []);
   useEffect(() => {
     if (mounted.current) heading.current?.focus();

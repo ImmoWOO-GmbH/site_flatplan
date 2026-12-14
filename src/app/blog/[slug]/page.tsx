@@ -10,6 +10,7 @@ import { BlockView, Inline, tocOf } from "@/components/blog/PostBody";
 import { PostCard } from "@/components/BlogIndex";
 import { ButtonLink, CheckIcon, Crumbs, PanelHead, Section } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
+import UnterlagenTeaser from "@/components/site/UnterlagenTeaser";
 import { CtaSection } from "@/components/site/CtaSection";
 
 export const revalidate = 300;
@@ -172,6 +173,9 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
               <Faq items={post.faq} />
             </section>
           ) : null}
+          <div style={{ marginTop: "2.5rem" }}>
+            <UnterlagenTeaser />
+          </div>
         </article>
 
         <aside className="post-aside">

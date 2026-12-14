@@ -21,6 +21,7 @@ import {
 } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { faqSchema, type FaqItem } from "@/lib/faq";
+import UnterlagenTeaser from "@/components/site/UnterlagenTeaser";
 import { CtaSection } from "@/components/site/CtaSection";
 import DemoFrame from "@/components/site/DemoFrame";
 import {
@@ -563,6 +564,9 @@ export default function Home() {
             </p>
           </div>
           <Faq items={faq} />
+        </div>
+        <div style={{ marginTop: "2.5rem" }}>
+          <UnterlagenTeaser />
         </div>
       </Section>
 

@@ -5,6 +5,7 @@ import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import JsonLd from "@/components/JsonLd";
 import Script from 'next/script';
+import MobileBar from "@/components/site/MobileBar";
 import ClickTracker from '@/components/ClickTracker';
 import { site } from "@/lib/site";
 
@@ -97,6 +98,7 @@ export default function RootLayout({
           {children}
         </div>
         <Footer />
+        <MobileBar />
       </body>
     </html>
   );

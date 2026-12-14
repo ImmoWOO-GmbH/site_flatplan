@@ -7,6 +7,8 @@ import Link from "next/link";
 import { ButtonLink, CheckList, IconCard, PageHead, PanelHead, PointList, Section, SplitImage, FactRow } from "@/components/site/blocks";
 import { IconBuilding, IconCalendar, IconCrm, IconLayers, IconOrbit, IconPlan, IconQuartier, IconShield } from "@/components/icons";
 import { Faq } from "@/components/site/Faq";
+import TarifFinder from "@/components/site/TarifFinder";
+import UnterlagenTeaser from "@/components/site/UnterlagenTeaser";
 import { CtaSection } from "@/components/site/CtaSection";
 
 export const metadata: Metadata = pageMetadata({
@@ -109,6 +111,7 @@ export default function PreisePage() {
         <p className="small text-body" style={{ marginTop: "1.5rem" }}>
           Alle Tarife: Hosting in Deutschland, Messung ohne Cookie-Banner, Angebot nach der Demo.
         </p>
+        <TarifFinder />
       </Section>
 
       <Section tone="page" labelledBy="bestandteile-title">
@@ -240,6 +243,9 @@ export default function PreisePage() {
         />
         <div className="panel-body">
           <Faq items={faqs} />
+          <div style={{ marginTop: "2.5rem" }}>
+            <UnterlagenTeaser />
+          </div>
         </div>
       </Section>
 
