@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/funktionen/lead-generierung", priority: 0.9, changeFrequency: "monthly" },
     { path: "/funktionen/pdf-expose", priority: 0.8, changeFrequency: "monthly" },
     { path: "/funktionen/integrationen", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/funktionen/live-status", priority: 0.8, changeFrequency: "monthly" },
     { path: "/funktionen/sonnenstand", priority: 0.8, changeFrequency: "monthly" },
     { path: "/branchen/bautraeger", priority: 0.9, changeFrequency: "monthly" },
     { path: "/branchen/immobilienmakler", priority: 0.9, changeFrequency: "monthly" },

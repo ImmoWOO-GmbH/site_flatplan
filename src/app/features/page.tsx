@@ -313,6 +313,10 @@ export default function FeaturesPage() {
               <Link href="/blog/pdf-preisliste-ersetzen" className="inline-link">
                 PDF-Preisliste ersetzen
               </Link>
+              . Alles zum{" "}
+              <Link href="/funktionen/live-status" className="inline-link">
+                Reservierungsstatus im Neubau
+              </Link>
               .
             </p>
           </div>
