@@ -8,7 +8,10 @@ import Link from "next/link";
 import { BrowserShot, ButtonLink, CheckList, IconCard, PanelHead, PointList, Section, SplitImage, StepRail } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PraxisLinks } from "@/components/site/PraxisLinks";
 import { IconBuilding, IconFacade, IconLayers, IconOrbit, IconPlan, IconSun } from "@/components/icons";
+
+export const revalidate = 300;
 
 export const metadata: Metadata = pageMetadata({
   title: "3D-Grundrisse online für Neubauwohnungen",
@@ -292,6 +295,8 @@ export default function WohnungsfinderPage() {
           <Faq items={faqs} />
         </div>
       </Section>
+
+      <PraxisLinks page="/funktionen/3d-grundrisse" />
 
       <CtaSection />
     </main>

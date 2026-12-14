@@ -1,0 +1,33 @@
+{
+  "slug": "praxis-beratung-am-tablet",
+  "title": "Drei Zimmer, ein Tablet und eine kurze Merkliste",
+  "seoTitle": "Praxisbeispiel: Beratung im Verkaufsbüro",
+  "description": "Praxisbeispiel: Im Verkaufsbüro filtert eine Familie am Tablet nach Zimmern, Fläche und Preis und nimmt ihre Merkliste mit nach Hause.",
+  "date": "2026-12-24",
+  "category": "Praxisbeispiele",
+  "keyword": "wohnungsfinder verkaufsbuero",
+  "image": "",
+  "imageAlt": "",
+  "pages": [
+    "/funktionen/3d-grundrisse",
+    "/use-cases/virtuelle-besichtigung"
+  ],
+  "intro": "An einem Samstag kommt eine Familie ohne Termin ins Verkaufsbüro. Julia, die Beraterin, hat zwanzig Minuten, bevor die nächsten Gäste da sind.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Ausgangslage",
+      "body": "Die Eltern wissen, was sie nicht wollen: kein Erdgeschoss, nicht über ihrem Budget, mindestens drei Zimmer. Die Tochter will vor allem wissen, wo ihr Zimmer wäre. Früher hätte Julia Grundrisse aus einem Ordner gezogen, die Preisliste danebengelegt und unterwegs gemerkt, dass zwei der Blätter zu vergebenen Wohnungen gehören.\n\nJetzt liegt auf dem Tisch ein Tablet mit dem Wohnungsfinder des Projekts. Er zeigt denselben Stand wie die Website."
+    },
+    {
+      "type": "text",
+      "heading": "So könnte es ablaufen",
+      "body": "Julia filtert gemeinsam mit der Familie nach Zimmern, Fläche, Kaufpreis und Verfügbarkeit. Von den vielen Wohnungen bleiben wenige übrig. Sie wechselt von der Fassadenansicht in die Etage, damit die Eltern sehen, wer neben wem wohnt, und öffnet die Grundrisse.\n\nBei einer Wohnung im ersten Obergeschoss gibt es einen Rundgang. Die Tochter übernimmt das Tablet, läuft vom Flur in das kleinere Zimmer und erklärt es für ihres. Julia weist darauf hin, dass Möbel und Farben nur zur Anschauung dienen.\n\nDrei Wohnungen landen auf der Merkliste, und die Familie vergleicht sie nebeneinander. Die Mutter fragt, ob eine davon nächste Woche noch frei sei. Julia verspricht nichts. Sie sagt, dass der Status im Finder immer aktuell geführt wird und die Familie zu Hause selbst nachsehen kann.\n\nZum Schluss schickt die Mutter aus der Wohnungsansicht eine Anfrage mit der Merkliste und fordert das Exposé an. Die Bestätigungs-E-Mail öffnet sie noch am Tisch auf ihrem Telefon. Für das Folgegespräch wählen sie einen der angebotenen Termine und bekommen eine Kalenderdatei. Bei Julia steht der Vorgang im Dashboard auf neu, mit Wohnungsnummer und Merkliste."
+    },
+    {
+      "type": "text",
+      "heading": "Was dabei herauskommt",
+      "body": "Die Familie geht mit drei konkreten Wohnungen nach Hause statt mit einem Stapel Papier. Julia weiß beim zweiten Gespräch, worüber sie sprechen werden, und kann Unterlagen zur Finanzierung und die Baubeschreibung passend vorbereiten.\n\nNicht jede Frage beantwortet das Tablet. Wie laut die Straße ist, wie weit der Weg zur Schule und was der Kaufvertrag im Einzelnen regelt, muss man anders klären. Aber die erste Frage, welche Wohnung überhaupt in Betracht kommt, ist in den zwanzig Minuten beantwortet, und die nächsten Gäste warten nicht."
+    }
+  ]
+}

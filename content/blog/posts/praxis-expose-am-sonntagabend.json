@@ -1,0 +1,33 @@
+{
+  "slug": "praxis-expose-am-sonntagabend",
+  "title": "Sonntag, 21 Uhr: Das Exposé geht ohne Büro raus",
+  "seoTitle": "Praxisbeispiel: Exposé mit Double-Opt-in",
+  "description": "Praxisbeispiel: Eine Interessentin fordert am Sonntagabend ein Exposé an, bestätigt ihre E-Mail und der Vertrieb sieht am Montag die Wohnungsnummer.",
+  "date": "2026-12-19",
+  "category": "Praxisbeispiele",
+  "keyword": "expose versand neubau",
+  "image": "",
+  "imageAlt": "",
+  "pages": [
+    "/funktionen/pdf-expose",
+    "/funktionen/lead-generierung"
+  ],
+  "intro": "Kerstin vertreibt für einen Bauträger ein Haus mit vierzehn Wohnungen, weitgehend allein. Die meisten Exposé-Wünsche kommen dann, wenn ihr Büro leer ist.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Ausgangslage",
+      "body": "Am Montag lagen früher mehrere Nachrichten im Postfach: „Bitte Unterlagen senden.“ Welche Wohnung gemeint war, stand selten dabei. Kerstin suchte die passende Datei, prüfte, ob der Preis darin noch stimmte, und hängte sie an. Einmal kam die Mail zurück, weil in der Adresse ein Buchstabe fehlte.\n\nMit dem Wohnungsfinder liegt für jede Wohnung ein Exposé bereit, erzeugt aus den Daten, die Kerstin im Dashboard pflegt: Wohnungsnummer und Geschoss, Wohnfläche und Zimmer, Energiedaten, voraussichtliche Fertigstellung, Preis und Status."
+    },
+    {
+      "type": "text",
+      "heading": "So könnte es ablaufen",
+      "body": "Am Sonntagabend klickt eine Frau auf der Fassade die Wohnung im Dachgeschoss an. Sie möchte das Exposé. Das Formular verlangt die Felder, die Kerstin als Pflicht festgelegt hat, mindestens die E-Mail-Adresse. Kerstin hat sich auf Name und Adresse beschränkt, damit niemand an zehn Feldern hängen bleibt.\n\nDie Frau erhält eine Bestätigungs-E-Mail und klickt auf den Link darin. Erst danach geht das Exposé raus. Hätte sie sich vertippt, wäre kein PDF an eine fremde Adresse gegangen.\n\nAm Montag um acht sieht Kerstin den Vorgang als Anfrage im Dashboard: Dachgeschosswohnung, bestätigte Adresse, Merkliste mit einer zweiten Wohnung und der Hinweis, dass der Kontakt über den Link aus ihrem Newsletter kam. Sie ruft nicht sofort an, sondern schreibt eine kurze Mail und bietet zwei Besichtigungstermine an.\n\nAm Mittwoch passt sie den Preis der zweiten Wohnung an. Das Exposé vom Sonntag bleibt, wie es ist. Wer ab jetzt abruft, bekommt den neuen Preis, und der Finder zeigt ihn sofort. Für die gestaltete Broschüre, die eine Agentur für das Projekt gesetzt hat, gilt ein anderer Weg: Kerstin kann das fertige PDF unverändert hinterlegen, der Download läuft trotzdem über die Bestätigung."
+    },
+    {
+      "type": "text",
+      "heading": "Was dabei herauskommt",
+      "body": "Die Interessentin muss nicht bis Montag warten, und Kerstin sucht keine Dateien mehr zusammen. Sie beginnt die Woche mit einer Liste, in der zu jedem Kontakt die Wohnung steht.\n\nDer Abruf ist ein Signal, keine Zusage. Manche fordern ein Exposé aus Neugier an. Welche Einwilligungstexte im Formular stehen müssen, klärt Kerstin mit dem Datenschutzbeauftragten ihres Unternehmens. Die Software dokumentiert die Bestätigung, die Formulierung bleibt Sache des Anbieters, der die Daten erhebt."
+    }
+  ]
+}

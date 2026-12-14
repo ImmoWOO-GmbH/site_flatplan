@@ -11,6 +11,8 @@ export type PostSummary = {
   date: string;
   dateLabel: string;
   category: string;
+  /** Rubrik für den Filter, falls die Anzeige abweicht. */
+  filter?: string;
   image?: string;
   imageAlt: string;
   readingMinutes?: number;
@@ -30,7 +32,7 @@ export default function BlogIndex({ posts, categories }: { posts: PostSummary[];
   const list = useMemo(() => {
     const needle = q.trim().toLowerCase();
     return posts.filter(
-      (p) => (cat === "Alle" || p.category === cat) && (!needle || (p.title + " " + p.description + " " + p.category).toLowerCase().includes(needle)),
+      (p) => (cat === "Alle" || (p.filter ?? p.category) === cat) && (!needle || (p.title + " " + p.description + " " + p.category).toLowerCase().includes(needle)),
     );
   }, [posts, cat, q]);
   const [lead, ...rest] = list;
@@ -42,7 +44,7 @@ export default function BlogIndex({ posts, categories }: { posts: PostSummary[];
           {["Alle", ...categories].map((c) => (
             <button key={c} type="button" className="filter-chip" aria-pressed={cat === c} onClick={() => setCat(c)}>
               {c}
-              <span className="filter-count">{c === "Alle" ? posts.length : posts.filter((p) => p.category === c).length}</span>
+              <span className="filter-count">{c === "Alle" ? posts.length : posts.filter((p) => (p.filter ?? p.category) === c).length}</span>
             </button>
           ))}
         </div>

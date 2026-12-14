@@ -8,7 +8,10 @@ import { StageHero } from "@/components/site/StageHero";
 import { ButtonLink, CheckList, IconCard, PanelHead, Section, SplitImage, StepRail } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PraxisLinks } from "@/components/site/PraxisLinks";
 import { IconChart, IconExpose, IconQr, IconShield } from "@/components/icons";
+
+export const revalidate = 300;
 
 export const metadata: Metadata = pageMetadata({
   title: "Exposé-Generator für Neubauwohnungen",
@@ -256,6 +259,8 @@ export default function ExposePage() {
           <Faq items={faqs} />
         </div>
       </Section>
+
+      <PraxisLinks page="/funktionen/pdf-expose" />
 
       <CtaSection />
     </main>

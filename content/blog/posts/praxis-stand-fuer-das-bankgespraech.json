@@ -1,0 +1,33 @@
+{
+  "slug": "praxis-stand-fuer-das-bankgespraech",
+  "title": "Vor dem Bankgespräch: Welche Liste gilt?",
+  "seoTitle": "Praxisbeispiel: Vertriebsstand für die Bank",
+  "description": "Praxisbeispiel: Ein Geschäftsführer braucht den aktuellen Vertriebsstand für die Bank und exportiert ihn aus denselben Daten wie im Finder.",
+  "date": "2026-12-23",
+  "category": "Praxisbeispiele",
+  "keyword": "vertriebsstand bautraeger export",
+  "image": "",
+  "imageAlt": "",
+  "pages": [
+    "/branchen/bautraeger",
+    "/funktionen/integrationen"
+  ],
+  "intro": "Michael ist Geschäftsführer eines Bauträgers. Morgen früh sitzt er bei der Bank, und auf seinem Rechner liegen drei Dateien mit dem Wort „aktuell“ im Namen.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Ausgangslage",
+      "body": "In der einen Liste stehen neun reservierte Wohnungen, in der anderen elf. Die dritte stammt vom Vertriebspartner und hat eigene Spalten. Früher hätte Michael den Abend damit verbracht, Zeile für Zeile abzugleichen und am Ende doch angerufen.\n\nIm laufenden Projekt pflegt das Vertriebsteam Status und Preise inzwischen ausschließlich im Dashboard des Wohnungsfinders. Was dort steht, sehen auch die Interessenten. Eine zweite Quelle gibt es nicht mehr, sofern sich alle daran halten. Genau darauf hat Michael bei der Einführung bestanden."
+    },
+    {
+      "type": "text",
+      "heading": "So könnte es ablaufen",
+      "body": "Er meldet sich an, prüft kurz die Übersicht und exportiert die Preisliste als Excel. Sie enthält den Stand von heute. Bei zwei Wohnungen stutzt er, weil er sie für verkauft hielt. Das Änderungsprotokoll zeigt, wer sie wann von verkauft zurück auf reserviert gesetzt hat. Eine kurze Nachfrage klärt es: Der Notartermin wurde verschoben, und die Kollegin hat den Status korrigiert.\n\nAus der Auswertung notiert er sich Aufrufe, geöffnete Wohnungen und Anfragen je Kanal. Er nimmt sie nicht als Beweis für künftige Verkäufe mit, sondern um zu erklären, woher die Nachfrage derzeit kommt und welche Wohnungstypen oft angesehen werden.\n\nDie Spalten, die die Bank zusätzlich sehen möchte, ergänzt er in seiner eigenen Tabelle. Notartermine und Zahlungseingänge führt sein Unternehmen weiterhin an anderer Stelle, denn der Finder ist kein Buchhaltungssystem. Die Grundlage, welche Wohnung frei, reserviert oder verkauft ist, muss er aber nicht mehr zusammensetzen.\n\nDem Vertriebspartner gibt er für den nächsten Monat eine Rolle im Dashboard, damit dessen Sondertabelle wegfallen kann."
+    },
+    {
+      "type": "text",
+      "heading": "Was dabei herauskommt",
+      "body": "Michael geht mit einer Liste ins Gespräch, deren Herkunft er erklären kann. Fragt die Bank nach, warum eine Wohnung den Status gewechselt hat, findet er die Antwort.\n\nDie Qualität steht und fällt mit der Pflege. Bleibt eine Absage tagelang liegen, ist auch der Export falsch. Michael macht deshalb eine einfache Regel daraus: Jede Zusage und jede Absage wird am selben Tag eingetragen, von der Person, die sie entgegennimmt. Welche Nachweise die Bank darüber hinaus verlangt, ergibt sich aus dem Finanzierungsvertrag und nicht aus der Software."
+    }
+  ]
+}

@@ -8,7 +8,10 @@ import { StageHero } from "@/components/site/StageHero";
 import { ButtonLink, CheckList, IconCard, PanelHead, PointList, Section, SplitImage } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PraxisLinks } from "@/components/site/PraxisLinks";
 import { IconBuilding, IconCalendar, IconClock, IconGlobe, IconHelp, IconOrbit, IconPlan, IconSun } from "@/components/icons";
+
+export const revalidate = 300;
 
 export const metadata: Metadata = pageMetadata({
   title: "Virtueller Rundgang im Neubau – vor Fertigstellung",
@@ -256,6 +259,8 @@ export default function RundgangPage() {
           <Faq items={faq} />
         </div>
       </Section>
+
+      <PraxisLinks page="/use-cases/virtuelle-besichtigung" />
 
       <CtaSection />
     </main>

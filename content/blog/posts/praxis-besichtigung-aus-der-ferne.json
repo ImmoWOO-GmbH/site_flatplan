@@ -1,0 +1,33 @@
+{
+  "slug": "praxis-besichtigung-aus-der-ferne",
+  "title": "Besichtigung am Küchentisch, 400 Kilometer entfernt",
+  "seoTitle": "Praxisbeispiel: 360°-Rundgang für Anleger",
+  "description": "Praxisbeispiel: Ein Kapitalanleger sieht sich eine Neubauwohnung per 360-Grad-Rundgang an, bevor er sich für eine Fahrt zum Projekt entscheidet.",
+  "date": "2026-12-18",
+  "category": "Praxisbeispiele",
+  "keyword": "virtuelle besichtigung neubau",
+  "image": "",
+  "imageAlt": "",
+  "pages": [
+    "/use-cases/virtuelle-besichtigung",
+    "/funktionen/3d-grundrisse"
+  ],
+  "intro": "Stefan sucht eine kleine Wohnung zur Vermietung. Das Projekt, das ihm gefällt, liegt vier Autostunden entfernt, und gebaut ist davon noch nichts.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Ausgangslage",
+      "body": "Eine Musterwohnung gibt es nicht. Für Stefan hieße das bisher: Grundrisse als PDF, zwei Renderings der Fassade und die Frage, ob sich dafür ein ganzer Samstag im Auto lohnt. Sandra, die das Projekt für den Bauträger vertreibt, kennt das. Interessenten aus der Ferne melden sich, fragen viel und verstummen dann oft, weil sie sich die Räume nicht vorstellen können.\n\nFür die Zwei-Zimmer-Wohnungen hat die Immowoo Group aus den Plänen ein 3D-Modell mit verbundenen 360°-Panoramen erstellt. Sie hängen an der jeweiligen Wohnungsnummer im Wohnungsfinder."
+    },
+    {
+      "type": "text",
+      "heading": "So könnte es ablaufen",
+      "body": "Stefan öffnet den Finder abends am Küchentisch, ohne App. Er filtert nach Zimmerzahl, Fläche und Kaufpreis und wählt eine Wohnung im ersten Obergeschoss. Zuerst sieht er sich den 3D-Grundriss an, damit er weiß, wie die Räume zueinander liegen. Dann wechselt er in den Rundgang, geht vom Flur in den Wohnraum, weiter in die Küche und auf die Loggia.\n\nEr stellt fest, dass das Schlafzimmer zur Straße zeigt, und vergleicht mit der gespiegelten Wohnung am anderen Ende des Hauses. Beide landen auf der Merkliste. Über die Wohnung fordert er das Exposé an und bestätigt seine E-Mail-Adresse über den Link, den er bekommt.\n\nSandra sieht die Anfrage mit Wohnungsnummer und Merkliste im Dashboard. Am Telefon fragt Stefan, ob die Küche so geliefert wird. Sie antwortet deutlich: Der Rundgang ist eine Visualisierung. Möblierung und Küche gehören nicht automatisch zum Leistungsumfang, maßgeblich sind Baubeschreibung und Kaufvertrag. Die Baubeschreibung schickt sie ihm mit.\n\nAls Stefan später doch hinfahren will, um die Lage zu sehen, bucht er einen der angebotenen Termine. Die Kalenderdatei kommt direkt mit."
+    },
+    {
+      "type": "text",
+      "heading": "Was dabei herauskommt",
+      "body": "Die Fahrt findet nur noch für eine Wohnung statt, die Stefan schon kennt. Vor Ort geht es um Umgebung, Verkehr und Unterlagen, nicht darum, wo das Bad liegt.\n\nSandra verbringt weniger Zeit damit, Räume am Telefon zu beschreiben. Der Rundgang ersetzt weder die Prüfung der Verträge noch den eigenen Eindruck vom Standort, und er zeigt nur, was geplant ist. Ändert sich der Grundriss, müssen Panoramen neu erstellt werden, was gesondert berechnet wird. Für Wohnungen ohne Rundgang bleiben Grundriss, Fläche, Preis und Status, auf die Stefan ebenso zugreifen kann."
+    }
+  ]
+}

@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import JsonLd, { breadcrumbs } from "@/components/JsonLd";
-import { formatDate, getAllPosts, getPost, postImage, toSummary } from "@/lib/posts";
+import { formatDate, getAllPosts, getPost, postImage, PRAXIS, toSummary } from "@/lib/posts";
 import { pageMetadata, site } from "@/lib/site";
 import { faqSchema } from "@/lib/faq";
 import { BlockView, Inline, tocOf } from "@/components/blog/PostBody";
@@ -96,6 +96,11 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
                 <span>{post.readingMinutes} Min. Lesezeit</span>
               </p>
               <h1 className="type-hero-md">{post.title}</h1>
+              {post.category === PRAXIS ? (
+                <p className="note-box praxis-note">
+                  <strong>Praxisbeispiel – so könnte es ablaufen.</strong> Figuren und Projekt sind erfunden.
+                </p>
+              ) : null}
               <p className="type-lead">
                 <Inline text={post.intro.split("\n\n")[0]} />
               </p>

@@ -1,0 +1,33 @@
+{
+  "slug": "praxis-abendsonne-auf-der-loggia",
+  "title": "„Wann scheint die Sonne auf die Loggia?“",
+  "seoTitle": "Praxisbeispiel: Sonnenstand im Beratungsgespräch",
+  "description": "Praxisbeispiel: Ein Paar fragt nach der Abendsonne. Der Berater stellt Jahreszeit und Uhrzeit im 3D-Modell ein und zeigt Licht und Schatten.",
+  "date": "2026-12-17",
+  "category": "Praxisbeispiele",
+  "keyword": "sonnenstand wohnung neubau",
+  "image": "",
+  "imageAlt": "",
+  "pages": [
+    "/funktionen/sonnenstand",
+    "/funktionen/3d-grundrisse"
+  ],
+  "intro": "Tobias berät im Verkaufsbüro eines Neubauquartiers. Vor ihm sitzt ein Paar, das zwischen zwei Wohnungen schwankt, und draußen ist noch nicht einmal der Aushub fertig.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Ausgangslage",
+      "body": "Die beiden Wohnungen haben fast denselben Grundriss. Die eine liegt im zweiten Obergeschoss nach Westen, die andere im vierten Obergeschoss nach Südwesten und kostet mehr. „Abends wollen wir draußen sitzen“, sagt die Frau. „Lohnt sich der Aufpreis?“\n\nMit einem Plan und einem Nordpfeil ließe sich das nur ungefähr beantworten. Im Exposé steht die Himmelsrichtung, aber nicht, ob das Nachbarhaus im September um 18 Uhr seinen Schatten auf die Loggia wirft. Das Quartier hat die Sonnenstand-Simulation im Wohnungsfinder, die im Tarif Quartier enthalten ist."
+    },
+    {
+      "type": "text",
+      "heading": "So könnte es ablaufen",
+      "body": "Tobias öffnet den Finder auf dem großen Bildschirm und wählt die Ansicht vom Innenhof. Er schiebt den Regler der Jahreszeit auf Spätsommer und den der Tageszeit auf den frühen Abend. Auf der Fassade wandert der Schatten mit. Die untere Wohnung liegt dann zum Teil im Schatten des Nachbarbaukörpers, die obere noch in der Sonne.\n\nDer Mann will wissen, wie es im Winter ist. Tobias stellt auf Dezember. Die Sonne steht flach, und auch oben bleibt am späten Nachmittag nicht viel übrig. Das sagt er so, wie es ist.\n\nDann fragt die Frau nach den großen Bäumen an der Grenze. Tobias erklärt, dass die Simulation nur zeigt, was im Modell enthalten ist, und dass die Bepflanzung dort nicht abgebildet ist. Er sagt auch, dass die Darstellung eine Orientierung ist, keine Zusage zur Besonnung. Verbindlich bleiben Baubeschreibung und Kaufvertrag.\n\nDas Paar bekommt den Link zum Finder mit. Am Abend spielen sie die Regler noch einmal durch, diesmal für einen Tag im April, und setzen beide Wohnungen auf die Merkliste. Danach buchen sie direkt aus der Wohnungsansicht einen zweiten Termin und erhalten eine Kalenderdatei."
+    },
+    {
+      "type": "text",
+      "heading": "Was dabei herauskommt",
+      "body": "Der Preisunterschied zwischen den Etagen ist nicht mehr nur eine Zahl in der Liste. Das Paar kann selbst abwägen, ob ihm die längere Abendsonne den Aufpreis wert ist. Vielleicht nehmen sie auch die günstigere Wohnung, weil sie ohnehin erst spät nach Hause kommen. Beides ist eine begründete Entscheidung.\n\nFür Tobias ändert sich vor allem der Ton des Gesprächs. Er muss keine Abendsonne versprechen, sondern zeigt die Situation und benennt, wo das Modell endet. Fragen zur Verschattung kommen so vor dem Notartermin auf den Tisch und nicht erst nach dem Einzug."
+    }
+  ]
+}

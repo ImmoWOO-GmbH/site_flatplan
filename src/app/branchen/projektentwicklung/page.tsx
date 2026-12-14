@@ -8,7 +8,10 @@ import { StageHero } from "@/components/site/StageHero";
 import { ButtonLink, CheckList, IconCard, PanelHead, PointList, Section, SplitImage, StepRail } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PraxisLinks } from "@/components/site/PraxisLinks";
 import { IconChart, IconDatabase, IconFacade, IconKey, IconLayers, IconLeads, IconPlan, IconQuartier } from "@/components/icons";
+
+export const revalidate = 300;
 
 export const metadata: Metadata = pageMetadata({
   title: "Software für Projektentwickler im Vertrieb",
@@ -267,6 +270,8 @@ export default function ProjektentwicklungPage() {
           <Faq items={faq} />
         </div>
       </Section>
+
+      <PraxisLinks page="/branchen/projektentwicklung" />
 
       <CtaSection />
     </main>

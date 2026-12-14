@@ -1,4 +1,4 @@
-import { getAllPosts } from "@/lib/posts";
+import { getAllPosts, PRAXIS, type Post } from "@/lib/posts";
 import { navGroups } from "@/lib/nav";
 import { site } from "@/lib/site";
 
@@ -7,6 +7,9 @@ export const revalidate = 300;
 /** Experimentelle Übersicht für KI-Assistenten (llmstxt.org). Kein Rankingfaktor. */
 export function GET() {
   const c = site.company;
+  const posts = getAllPosts();
+  const stories = posts.filter((p) => p.category === PRAXIS);
+  const entry = (p: Post) => `- [${p.title}](${site.url}/blog/${p.slug}): ${p.description}`;
   const lines = [
     "# flatplan.de",
     "",
@@ -26,8 +29,9 @@ export function GET() {
     "",
     "## Ratgeber",
     "",
-    ...getAllPosts().map((p) => `- [${p.title}](${site.url}/blog/${p.slug}): ${p.description}`),
+    ...posts.filter((p) => p.category !== PRAXIS).map(entry),
     "",
+    ...(stories.length ? ["## Praxisbeispiele", "", ...stories.map(entry), ""] : []),
   ];
   return new Response(lines.join("\n"), { headers: { "Content-Type": "text/plain; charset=utf-8" } });
 }

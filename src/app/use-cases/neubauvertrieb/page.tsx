@@ -8,7 +8,10 @@ import { StageHero } from "@/components/site/StageHero";
 import { ButtonLink, CheckList, IconCard, PanelHead, PointList, Section, SplitImage, StepRail } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PraxisLinks } from "@/components/site/PraxisLinks";
 import { IconBuilding, IconCalendar, IconChart, IconClock, IconExpose, IconKey, IconLayers, IconLeads, IconQr } from "@/components/icons";
+
+export const revalidate = 300;
 
 export const metadata: Metadata = pageMetadata({
   title: "Neubau-Vorverkauf digital: Software für den Vertrieb",
@@ -297,6 +300,8 @@ export default function AblaufPage() {
           <Faq items={faq} />
         </div>
       </Section>
+
+      <PraxisLinks page="/use-cases/neubauvertrieb" />
 
       <CtaSection />
     </main>

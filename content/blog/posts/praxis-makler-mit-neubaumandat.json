@@ -1,0 +1,33 @@
+{
+  "slug": "praxis-makler-mit-neubaumandat",
+  "title": "Ein Maklerbüro, ein Neubaumandat und das gewohnte CRM",
+  "seoTitle": "Praxisbeispiel: Makler mit Neubaumandat",
+  "description": "Praxisbeispiel: Ein Maklerbüro übernimmt den Vertrieb von 22 Neubauwohnungen, richtet einen Finder je Mandat ein und arbeitet in onOffice weiter.",
+  "date": "2026-12-21",
+  "category": "Praxisbeispiele",
+  "keyword": "wohnungsfinder makler neubau",
+  "image": "",
+  "imageAlt": "",
+  "pages": [
+    "/branchen/immobilienmakler",
+    "/funktionen/integrationen"
+  ],
+  "intro": "Andreas führt ein Maklerbüro mit vier Leuten. Er hat den Vertrieb eines Neubaus mit 22 Wohnungen übernommen, und der Auftraggeber will sehen, was passiert.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Ausgangslage",
+      "body": "Bestandsimmobilien kann sein Team im Schlaf vermarkten. Ein Neubau tickt anders: viele ähnliche Einheiten, Status ändert sich laufend, gebaut ist wenig. In onOffice liegen die Kontakte, dort soll die Arbeit bleiben. Gleichzeitig möchte der Bauträger nicht jede Woche nach dem Stand fragen müssen.\n\nAndreas lässt für dieses Mandat einen eigenen Wohnungsfinder einrichten, unter einer Subdomain für das Projekt, mit Anbindung an onOffice."
+    },
+    {
+      "type": "text",
+      "heading": "So könnte es ablaufen",
+      "body": "Sein Büro liefert Pläne, die Wohnungsliste mit Flächen, Zimmern und Preisen sowie die Renderings, die der Bauträger schon hat. Die Immowoo Group prüft, was verwertbar ist, und legt Häuser, Etagen und Wohnungen an. Das Projekt steht zunächst als Entwurf im System. Andreas kontrolliert Wohnungsnummern, Flächen und die Zuordnung auf der Fassade, findet eine vertauschte Nummer und lässt sie korrigieren. Erst nach seiner Freigabe geht der Finder live.\n\nBei der Einrichtung stimmen sie ab, welche Angaben aus einer Anfrage in onOffice wo landen. Kommt nun eine Anfrage aus dem Finder, erscheint sie dort mit allen Angaben, auch mit der Wohnungsnummer. Seine Mitarbeiterin arbeitet wie gewohnt weiter.\n\nDie Rollen vergibt Andreas so, dass sein Team Status und Anfragen bearbeitet. Preise darf nur er ändern, nach Rücksprache mit dem Auftraggeber. Jede Änderung steht im Protokoll.\n\nVor dem monatlichen Gespräch mit dem Bauträger exportiert er die Preisliste als Excel und sieht in der Auswertung nach, welche Wohnungen oft geöffnet werden und über welche Kanäle Anfragen kamen. Daraus ergibt sich eine konkrete Frage an den Auftraggeber: Die Erdgeschosswohnungen werden angesehen, aber selten angefragt. Liegt es am Preis, am Grundriss oder an der Darstellung der Gärten?"
+    },
+    {
+      "type": "text",
+      "heading": "Was dabei herauskommt",
+      "body": "Das Büro hat eine eigene Projektansicht für das Mandat und muss sein CRM nicht wechseln. Der Auftraggeber bekommt Antworten, die sich auf Daten stützen.\n\nDie Auswertung sagt nicht, warum jemand nicht anfragt. Dafür muss weiter jemand mit den Menschen sprechen. Und die Zuordnung der Felder im CRM sollte man am Anfang mit einer Testanfrage prüfen, statt sich darauf zu verlassen. Andreas tut das, bevor die erste Anzeige läuft. Nach dem Abverkauf sichert er die Daten, die er behalten möchte."
+    }
+  ]
+}

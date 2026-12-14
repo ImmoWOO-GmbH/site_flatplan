@@ -8,7 +8,10 @@ import { StageHero } from "@/components/site/StageHero";
 import { ButtonLink, CheckList, IconCard, PanelHead, PointList, Section, SplitImage, StepRail } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PraxisLinks } from "@/components/site/PraxisLinks";
 import { IconBuilding, IconChart, IconClock, IconCrm, IconDatabase, IconFacade, IconHouse, IconLayers, IconLeads, IconQuartier } from "@/components/icons";
+
+export const revalidate = 300;
 
 export const metadata: Metadata = pageMetadata({
   title: "Vertriebssoftware für Bauträger: Wohnungsfinder",
@@ -306,6 +309,8 @@ export default function BautraegerPage() {
           <Faq items={faq} />
         </div>
       </Section>
+
+      <PraxisLinks page="/branchen/bautraeger" />
 
       <CtaSection title="Zeigen Sie Ihr nächstes Projekt, bevor es gebaut ist." />
     </main>

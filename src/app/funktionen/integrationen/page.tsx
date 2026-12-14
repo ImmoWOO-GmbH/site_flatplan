@@ -9,7 +9,10 @@ import { StageHero } from "@/components/site/StageHero";
 import { BrandCard, ButtonLink, CheckList, IconCard, PanelHead, PointList, Section, SplitImage } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PraxisLinks } from "@/components/site/PraxisLinks";
 import { IconChart, IconCode, IconCrm, IconDatabase, IconGlobe, IconKey, IconLayers } from "@/components/icons";
+
+export const revalidate = 300;
 
 export const metadata: Metadata = pageMetadata({
   title: "CRM-Anbindung: onOffice, Propstack, Flowfact",
@@ -279,6 +282,8 @@ export default function IntegrationenPage() {
           <Faq items={faqs} />
         </div>
       </Section>
+
+      <PraxisLinks page="/funktionen/integrationen" />
 
       <CtaSection />
     </main>

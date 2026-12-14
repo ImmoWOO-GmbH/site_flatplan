@@ -1,0 +1,33 @@
+{
+  "slug": "praxis-suchagent-nach-absage",
+  "title": "Die Reservierung platzt, und es gibt schon Nachrücker",
+  "seoTitle": "Praxisbeispiel: Suchagent für Nachrücker",
+  "description": "Praxisbeispiel: Eine reservierte Wohnung wird wieder frei. Wer einen passenden Suchagenten angelegt hat, bekommt eine Nachricht.",
+  "date": "2026-12-20",
+  "category": "Praxisbeispiele",
+  "keyword": "suchagent neubauwohnung",
+  "image": "",
+  "imageAlt": "",
+  "pages": [
+    "/funktionen/lead-generierung",
+    "/use-cases/neubauvertrieb"
+  ],
+  "intro": "Daniel verantwortet den Verkauf eines Projekts, in dem die Drei-Zimmer-Wohnungen als Erste weg waren. Dann sagt ein Käufer ab, weil die Finanzierung nicht zustande kommt.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Ausgangslage",
+      "body": "Die Absage kommt an einem Dienstag. In den Wochen davor hatten mehrere Leute nach genau diesem Wohnungstyp gefragt und die Antwort bekommen, er sei vergeben. Früher hätte Daniel jetzt in seinem Postfach nach alten Nachrichten gesucht, sich an Namen erinnern müssen und gehofft, niemanden zu übersehen.\n\nSeit das Projekt im Wohnungsfinder läuft, können Interessenten bei vergebenen Einheiten einen Suchagenten anlegen. Sie hinterlegen Zimmerzahl, Fläche und Preisrahmen und werden benachrichtigt, wenn etwas Passendes frei wird oder sich ein Preis ändert."
+    },
+    {
+      "type": "text",
+      "heading": "So könnte es ablaufen",
+      "body": "Daniel öffnet die Wohnung im Dashboard und setzt sie zurück auf frei. Fassade, Etagenplan und Preisliste zeigen den Stand sofort. Die Interessenten, deren Kriterien zu dieser Wohnung passen, erhalten eine Nachricht.\n\nEine von ihnen ist eine Lehrerin, die den Suchagenten vor Wochen angelegt und fast vergessen hat. Sie öffnet den Finder, sieht sich den Grundriss noch einmal an und schickt aus der Wohnung heraus eine Anfrage. Bei Daniel erscheint sie mit Wohnungsnummer. Er ruft an und bietet ihr einen Termin an.\n\nZur selben Wohnung geht eine zweite Anfrage ein. Daniel macht keine Zusage an beide. Er sagt offen, dass es eine weitere Interessentin gibt, und hält die Reihenfolge nach den Regeln ein, die sein Unternehmen für Reservierungen festgelegt hat. Sobald er die Wohnung wieder auf reserviert setzt, ist das für alle sichtbar.\n\nWer zu spät kommt, kann seinen Suchagenten behalten. Und wer nur knapp am Preisrahmen vorbei lag, erfährt durch eine spätere Preisänderung davon, sofern die Kriterien dann passen."
+    },
+    {
+      "type": "text",
+      "heading": "Was dabei herauskommt",
+      "body": "Daniel muss keine Liste aus dem Gedächtnis rekonstruieren. Die Nachricht geht an Menschen, die selbst gesagt haben, wonach sie suchen. Ob sich daraus innerhalb weniger Tage ein neuer Käufer ergibt, hängt an Lage, Preis und Finanzierung. Garantiert ist nichts.\n\nEr zieht trotzdem eine Konsequenz für das nächste Projekt: Der Hinweis auf den Suchagenten soll nicht erst wirken, wenn alles vergeben ist. Im Gespräch erwähnt sein Team ihn nun gleich, wenn jemand bei einer reservierten Wohnung nachfragt. So entsteht über die Vertriebszeit eine Nachrückerliste mit klaren Kriterien."
+    }
+  ]
+}

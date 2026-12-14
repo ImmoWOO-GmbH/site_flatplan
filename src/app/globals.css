@@ -3099,3 +3099,7 @@ a.thumb-row:hover .thumb img {
 .post-hero-grid:not(:has(.post-hero-img)) {
   max-width: 52rem;
 }
+
+.praxis-note {
+  margin-block: 1.25rem 1rem;
+}

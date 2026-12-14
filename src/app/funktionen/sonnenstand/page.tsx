@@ -8,7 +8,10 @@ import { StageHero } from "@/components/site/StageHero";
 import { ButtonLink, CheckList, IconCard, PanelHead, PointList, Section, SplitImage, StepRail } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PraxisLinks } from "@/components/site/PraxisLinks";
 import { IconBuilding, IconCalendar, IconClock, IconFacade, IconLeads, IconNorth, IconSun } from "@/components/icons";
+
+export const revalidate = 300;
 
 export const metadata: Metadata = pageMetadata({
   title: "Sonnenstand-Simulation für Neubauprojekte",
@@ -174,6 +177,8 @@ export default function SonnenstandPage() {
           <Faq items={faq} />
         </div>
       </Section>
+
+      <PraxisLinks page="/funktionen/sonnenstand" />
 
       <CtaSection title="Zeigen Sie Ihren Käufern, wo die Sonne steht." />
     </main>

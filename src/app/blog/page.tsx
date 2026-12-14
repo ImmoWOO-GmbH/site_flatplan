@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import JsonLd, { breadcrumbs } from "@/components/JsonLd";
-import { getAllPosts, getCategories, postImage, toSummary } from "@/lib/posts";
+import { getAllPosts, getCategories, postImage, PRAXIS, toSummary } from "@/lib/posts";
 import { pageMetadata, site } from "@/lib/site";
 import { StageHero } from "@/components/site/StageHero";
 import { CtaSection } from "@/components/site/CtaSection";
@@ -44,7 +44,7 @@ export default function Blog() {
         title="Ratgeber für den Neubau-Vorverkauf."
         lead={
           <p>
-            {blogPosts.length} Fachartikel für Bauträger, Projektentwickler und Makler: Vorverkaufsquote, Reservierung, MaBV, Marketing am Bauzaun, Visualisierung,
+            {blogPosts.filter((p) => p.category !== PRAXIS).length} Fachartikel für Bauträger, Projektentwickler und Makler: Vorverkaufsquote, Reservierung, MaBV, Marketing am Bauzaun, Visualisierung,
             Schnittstellen und Datenschutz. Praxisnah und ohne Werbesprech.
           </p>
         }

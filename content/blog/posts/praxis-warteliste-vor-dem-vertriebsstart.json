@@ -1,0 +1,33 @@
+{
+  "slug": "praxis-warteliste-vor-dem-vertriebsstart",
+  "title": "Acht Wochen vor dem Start: erst die Warteliste",
+  "seoTitle": "Praxisbeispiel: Warteliste vor Vertriebsstart",
+  "description": "Praxisbeispiel: Eine Projektentwicklerin sammelt vor dem Vertriebsstart bestätigte Interessenten mit Countdown und Warteliste.",
+  "date": "2026-12-22",
+  "category": "Praxisbeispiele",
+  "keyword": "warteliste neubauprojekt",
+  "image": "",
+  "imageAlt": "",
+  "pages": [
+    "/branchen/projektentwicklung",
+    "/use-cases/neubauvertrieb"
+  ],
+  "intro": "Nadine entwickelt ein kleines Quartier. Preise und letzte Grundrisse sind noch nicht freigegeben, aber am Grundstück steht schon ein Schild und die Nachbarn fragen.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Ausgangslage",
+      "body": "Wer jetzt anruft, landet auf einem Zettel oder in irgendeinem Postfach. Bis zum Vertriebsstart sind die Hälfte der Notizen nicht mehr zuzuordnen, und bei manchen ist unklar, ob sie überhaupt eine Nachricht bekommen wollten.\n\nNadine möchte am ersten Verkaufstag nicht bei null anfangen. Gleichzeitig will sie nichts veröffentlichen, was sich noch ändert. Der Wohnungsfinder bringt dafür eine Warteliste mit Countdown mit."
+    },
+    {
+      "type": "text",
+      "heading": "So könnte es ablaufen",
+      "body": "Statt des fertigen Finders sehen Besucher zunächst die Ankündigung mit dem Countdown bis zum Start. Wer informiert werden möchte, trägt sich ein und bestätigt seine E-Mail-Adresse per Double-Opt-in. Auf das Bauschild kommt ein QR-Code mit eigenem UTM-Namen, in den Newsletter der Stadtteilzeitung ein zweiter Link.\n\nIm Hintergrund wird das Projekt als Entwurf eingerichtet. Häuser, Etagen und Wohnungen sind angelegt, öffentlich ist davon noch nichts. Nadine prüft Nummern und Flächen, lässt eine geänderte Loggia nachziehen und entscheidet für die Penthouse-Wohnungen, den Preis nur auf Anfrage zu zeigen.\n\nNach einigen Wochen sieht sie, über welchen Weg sich die Leute eingetragen haben. Vom Bauschild kommt mehr, als sie erwartet hatte. Für die zweite Anzeigenwelle verlegt sie einen Teil des Budgets dorthin.\n\nAm Starttag geht der Finder live. Nadine schreibt die Menschen auf der Liste an, die nun die Wohnungen auf der Fassade ansehen, filtern und auf ihre Merkliste setzen. Die ersten Anfragen kommen mit Wohnungsnummer. Nadines Vertriebspartner sehen im Dashboard, was neu ist, und verteilen die Rückrufe."
+    },
+    {
+      "type": "text",
+      "heading": "Was dabei herauskommt",
+      "body": "Der Start beginnt mit einer Liste bestätigter Adressen statt mit losen Zetteln. Wie viele davon kaufen, lässt sich vorher nicht sagen. Eine Eintragung ist schnell gemacht, eine Finanzierung nicht.\n\nNadine merkt außerdem, dass die Vorlaufzeit Disziplin verlangt. Der Countdown steht öffentlich, also muss der Termin halten. Sie legt ihn erst fest, als Pläne und Wohnungsliste freigegeben sind und die Bilder vorliegen. Verschiebt sich doch etwas, sagt sie es den Wartenden offen. Die Vertriebsunterlagen und der Kaufvertragsentwurf entstehen ohnehin parallel, die nimmt ihr die Warteliste nicht ab."
+    }
+  ]
+}

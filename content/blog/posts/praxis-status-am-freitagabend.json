@@ -1,0 +1,33 @@
+{
+  "slug": "praxis-status-am-freitagabend",
+  "title": "Freitagabend, Wohnung 2.04 ist reserviert",
+  "seoTitle": "Praxisbeispiel: Wohnungsstatus sofort aktuell",
+  "description": "Praxisbeispiel: Eine Reservierung kommt kurz vor dem Wochenende. Der Vertrieb ändert den Status einmal, Fassade, Etagenplan und neue Exposés ziehen mit.",
+  "date": "2026-12-15",
+  "category": "Praxisbeispiele",
+  "keyword": "wohnungsstatus aktuell halten",
+  "image": "",
+  "imageAlt": "",
+  "pages": [
+    "/use-cases/neubauvertrieb",
+    "/funktionen/pdf-expose"
+  ],
+  "intro": "Miriam leitet den Vertrieb eines Bauträgers. Am Freitag um halb sechs sagt ein Ehepaar für die Wohnung 2.04 zu, und am Wochenende läuft die Anzeige weiter.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Ausgangslage",
+      "body": "Früher hätte das eine kleine Kettenreaktion ausgelöst. Miriam hätte die Excel-Liste angepasst, daraus ein neues PDF erzeugt, es an zwei Vertriebspartner geschickt und jemanden gebeten, die Projektwebsite zu ändern. Irgendwo wäre eine alte Fassung liegen geblieben. Am Montag hätte dann jemand nach genau der Wohnung gefragt, die längst vergeben ist.\n\nIhr Projekt läuft inzwischen über einen Wohnungsfinder, der in die eigene Website eingebettet ist. Die Wohnungen liegen klickbar auf dem Fassadenrendering, jede mit Grundriss, Fläche, Preis und Status."
+    },
+    {
+      "type": "text",
+      "heading": "So könnte es ablaufen",
+      "body": "Miriam meldet sich mit ihrem zweiten Faktor im Dashboard an, öffnet die 2.04 und setzt den Status von frei auf reserviert. Mehr ist an dieser Stelle nicht zu tun. Die Fassade zeigt die Wohnung sofort in der Farbe für reserviert, der Etagenplan ebenso. Wer jetzt ein Exposé anfordert, bekommt den neuen Stand, und auch die Preisliste, die sie als Excel exportiert, stimmt mit dem Finder überein.\n\nDer Vertriebspartner, der am Samstag einen Termin hat, braucht keine neue Datei. Er öffnet den Finder auf dem Tablet und sieht, was Miriam am Freitag gesehen hat. Im Änderungsprotokoll steht, wer den Status wann geändert hat. Das hilft, wenn später jemand fragt, ob die Wohnung am Freitag noch zu haben war.\n\nAm Samstagvormittag ruft eine Interessentin die 2.04 auf. Sie sieht, dass die Wohnung reserviert ist, und legt einen Suchagenten mit ihren Kriterien an: drei Zimmer, ähnliche Fläche, ein Preisrahmen. Wird eine passende Wohnung frei oder ändert sich ein Preis, erhält sie eine Nachricht.\n\nEin Exposé, das schon vor Freitag heruntergeladen wurde, ändert sich natürlich nicht mehr. Es verweist aber auf die Wohnung im Finder, und dort steht der aktuelle Stand."
+    },
+    {
+      "type": "text",
+      "heading": "Was dabei herauskommt",
+      "body": "Miriam braucht für die Reservierung einen Handgriff statt einer Rundmail. Die Frage „Ist die noch frei?“ beantwortet sich für die meisten Interessenten am Bildschirm. Und aus der Absage an die Interessentin vom Samstag wird ein Kontakt mit klaren Suchkriterien.\n\nOffen bleibt, was keine Software abnimmt: Die Reservierung ist noch kein Kaufvertrag. Den schließt erst der Notartermin. Springt das Ehepaar ab, setzt Miriam die Wohnung wieder auf frei, und der Finder zeigt sie erneut an."
+    }
+  ]
+}

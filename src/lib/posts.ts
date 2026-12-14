@@ -41,7 +41,12 @@ export type Post = {
   cta?: { title: string; text: string };
   readingMinutes?: number;
   draft?: boolean;
+  /** Produktseiten, die auf diesen Beitrag verlinken (nur Praxisbeispiele). */
+  pages?: string[];
 };
+
+/** Rubrik der erfundenen Anwendungsgeschichten. */
+export const PRAXIS = "Praxisbeispiele";
 
 const REPO_DIR = path.join(process.cwd(), "content", "blog");
 const VOLUME_DIR = process.env.BLOG_DIR || "";
@@ -131,7 +136,8 @@ export function toSummary(p: Post) {
     description: p.description,
     date: p.date,
     dateLabel: formatDate(p.date),
-    category: p.category,
+    category: p.category === PRAXIS ? "Praxisbeispiel" : p.category,
+    filter: p.category,
     image: postImage(p),
     imageAlt: p.imageAlt,
     readingMinutes: p.readingMinutes,

@@ -8,7 +8,10 @@ import { Faq } from "@/components/site/Faq";
 import { StageHero } from "@/components/site/StageHero";
 import { ButtonLink, IconCard, PanelHead, Section, SplitImage, CheckList, StepRail } from "@/components/site/blocks";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PraxisLinks } from "@/components/site/PraxisLinks";
 import { IconCalendar, IconExpose, IconLeads, IconStar } from "@/components/icons";
+
+export const revalidate = 300;
 
 export const metadata: Metadata = pageMetadata({
   title: "Leads mit Wohnungsnummer für Bauträger",
@@ -306,6 +309,8 @@ export default function AnfragenPage() {
           <Faq items={faqs} />
         </div>
       </Section>
+
+      <PraxisLinks page="/funktionen/lead-generierung" />
 
       <CtaSection />
     </main>

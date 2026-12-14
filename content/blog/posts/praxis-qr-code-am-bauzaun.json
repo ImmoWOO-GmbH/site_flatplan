@@ -1,0 +1,33 @@
+{
+  "slug": "praxis-qr-code-am-bauzaun",
+  "title": "Ein Code am Bauzaun, eine Anfrage mit Wohnungsnummer",
+  "seoTitle": "Praxisbeispiel: QR-Code am Bauzaun",
+  "description": "Praxisbeispiel: Ein Bauträger hängt QR-Codes an den Bauzaun und sieht im Dashboard, welche Wohnung angefragt wurde und über welchen Weg.",
+  "date": "2026-12-16",
+  "category": "Praxisbeispiele",
+  "keyword": "qr code bauzaun",
+  "image": "",
+  "imageAlt": "",
+  "pages": [
+    "/funktionen/lead-generierung",
+    "/branchen/bautraeger"
+  ],
+  "intro": "Jonas kümmert sich bei einem kleinen Bauträger um das Marketing. Das Bauschild steht seit Wochen, viele bleiben stehen, aber niemand kann sagen, was daraus wird.",
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Ausgangslage",
+      "body": "Auf dem Schild stand bisher eine allgemeine Adresse der Projektwebsite. Ein paar Anrufe kamen, meist mit der Bitte, „alles“ zuzuschicken. Ob die Leute vom Bauzaun, aus der Zeitungsanzeige oder über ein Portal kamen, ließ sich nur durch Nachfragen erraten. Und welche Wohnung sie interessierte, erfuhr der Vertrieb erst im zweiten Gespräch.\n\nFür den nächsten Druck will Jonas das ändern. Der Wohnungsfinder des Projekts kann für das ganze Vorhaben und für jede einzelne Wohnung einen eigenen QR-Code erzeugen."
+    },
+    {
+      "type": "text",
+      "heading": "So könnte es ablaufen",
+      "body": "Im Dashboard legt Jonas zunächst einen Code für das Projekt an und benennt den Kanal: Quelle bauzaun-nord, Medium qr, Kampagne vertriebsstart. Für die Erdgeschosswohnung mit Garten, die man von der Straße aus gut verorten kann, erzeugt er einen eigenen Code. Beide lädt er als SVG herunter, damit die Druckerei sie in jeder Größe sauber setzen kann.\n\nBevor die Plane in den Druck geht, scannt er beide Codes selbst mit dem Telefon. Der eine führt auf die Fassade, der andere direkt zur Gartenwohnung. Weil er auf dem Schild keine Preise zeigen möchte, stellt er für die Zielseite die Anzeige ein, die nur nennt, wie viele Wohnungen noch frei sind.\n\nZwei Wochen später bleibt eine Spaziergängerin stehen, scannt und sieht sich den Grundriss an. Zu Hause öffnet sie den Finder noch einmal, setzt zwei Wohnungen auf die Merkliste und schickt eine Anfrage. Bei Jonas erscheint sie im Dashboard mit Wohnungsnummer und Merkliste. Am Board zieht die Kollegin aus dem Vertrieb den Eintrag von neu auf in Arbeit und ruft an. Sie muss nicht fragen, worum es geht, sondern beginnt beim Grundriss."
+    },
+    {
+      "type": "text",
+      "heading": "Was dabei herauskommt",
+      "body": "In der Auswertung sieht Jonas Aufrufe, geöffnete Wohnungen und Anfragen je Kanal. Die Messung im Finder kommt ohne Cookies und ohne gespeicherte IP-Adressen aus. Ob sich der Platz am Bauzaun lohnt, beurteilt er jetzt anhand seiner eigenen Zahlen statt nach Gefühl.\n\nEine Garantie auf mehr Anfragen gibt ein QR-Code nicht. Liegt das Schild an einer wenig begangenen Straße, wird auch die Auswertung das zeigen. Dann weiß Jonas zumindest, dass er das Budget beim nächsten Projekt anders verteilen sollte. Und für den Messestand oder einen Flyer legt er einfach einen weiteren Code mit eigenem Namen an."
+    }
+  ]
+}
