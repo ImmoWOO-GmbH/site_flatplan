@@ -180,6 +180,14 @@ export default function FeaturesPage() {
           </video>
           <p style={{ marginTop: "1.5rem" }}>
             <ButtonLink href="/demo?utm_source=website&utm_medium=video&utm_campaign=demo-video">Demo für Ihr Projekt anfragen</ButtonLink>
+            <a
+              href="/downloads/flatplan-wohnungsfinder-onepager.pdf"
+              download
+              className="inline-link"
+              style={{ display: "inline-block", marginLeft: "1.5rem" }}
+            >
+              Onepager als PDF herunterladen
+            </a>
           </p>
         </div>
       </Section>
