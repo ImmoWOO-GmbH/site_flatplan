@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import JsonLd, { breadcrumbs } from "@/components/JsonLd";
-import { getAllPosts, getCategories, imageUrl, toSummary } from "@/lib/posts";
+import { getAllPosts, getCategories, postImage, toSummary } from "@/lib/posts";
 import { pageMetadata, site } from "@/lib/site";
 import { StageHero } from "@/components/site/StageHero";
 import { CtaSection } from "@/components/site/CtaSection";
@@ -29,7 +30,7 @@ export default function Blog() {
       headline: p.title,
       url: `${site.url}/blog/${p.slug}`,
       datePublished: p.date,
-      image: `${site.url}${imageUrl(p.image)}`,
+      ...(postImage(p) ? { image: `${site.url}${postImage(p)}` } : {}),
     })),
   };
 
@@ -59,6 +60,18 @@ export default function Blog() {
       <section className="section" style={{ borderTop: 0, paddingTop: "2.5rem" }}>
         <div className="container">
           <BlogIndex posts={blogPosts.map(toSummary)} categories={getCategories()} />
+        </div>
+      </section>
+
+      <section className="section tight">
+        <div className="container">
+          <p className="text-body">
+            Neubauprojekt in Vorbereitung? Die{" "}
+            <Link href="/demo-unterlagen" className="inline-link">
+              Demo-Unterlagen mit Checkliste und Wohnungslisten-Vorlage
+            </Link>{" "}
+            kommen als PDF per E-Mail.
+          </p>
         </div>
       </section>
 

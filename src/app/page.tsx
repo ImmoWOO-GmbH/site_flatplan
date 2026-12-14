@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import { pageMetadata, site } from "@/lib/site";
-import { formatDate, getAllPosts, imageUrl } from "@/lib/posts";
+import { formatDate, getAllPosts, postImage } from "@/lib/posts";
 import { StageHero, HeroStrip } from "@/components/site/StageHero";
 import {
   BrandCard,
@@ -506,9 +506,11 @@ export default function Home() {
         />
         <div className="panel-body">
           <Link href={`/blog/${featured.slug}`} className="post-featured reveal">
-            <div className="media">
-              <Image src={imageUrl(featured.image)} alt={featured.imageAlt} fill sizes="(min-width:1024px) 55vw, 100vw" />
-            </div>
+            {postImage(featured) ? (
+              <div className="media">
+                <Image src={postImage(featured)!} alt={featured.imageAlt} fill sizes="(min-width:1024px) 55vw, 100vw" />
+              </div>
+            ) : null}
             <div className="body">
               <p className="post-meta">
                 {featured.category} · {formatDate(featured.date)}
@@ -523,9 +525,11 @@ export default function Home() {
           <div className="grid grid-3" style={{ marginTop: "1.25rem" }}>
             {rest.slice(0, 3).map((post) => (
               <Link key={post.slug} href={`/blog/${post.slug}`} className="card post-card reveal">
-                <div className="media">
-                  <Image src={imageUrl(post.image)} alt={post.imageAlt} fill sizes="(min-width:1024px) 24rem, 100vw" />
-                </div>
+                {postImage(post) ? (
+                  <div className="media">
+                    <Image src={postImage(post)!} alt={post.imageAlt} fill sizes="(min-width:1024px) 24rem, 100vw" />
+                  </div>
+                ) : null}
                 <div className="body">
                   <p className="post-meta">
                     {post.category} · {formatDate(post.date)}

@@ -1,0 +1,208 @@
+{
+  "slug": "lageplan-neubauprojekt-darstellen",
+  "title": "Lageplan für Immobilien: Neubauprojekte käuferfreundlich darstellen",
+  "seoTitle": "Lageplan Immobilien: Neubau verständlich darstellen",
+  "description": "Lageplan für Immobilien im Neubau: Welche Ebenen Käufer brauchen, wie Sie Nordpfeil, Eingänge und Stellplätze zeigen und den Planstand pflegen.",
+  "date": "2026-12-24",
+  "category": "Visualisierung",
+  "keyword": "lageplan immobilien",
+  "keywords": [
+    "lageplan immobilienkauf",
+    "lageplan neubau",
+    "lageplan für exposé",
+    "umgebungsplan wohnprojekt",
+    "außenanlagenplan vermarktung"
+  ],
+  "image": "lageplan-neubauprojekt-darstellen.webp",
+  "imageAlt": "Gezeichneter Lageplan mit Gebäudemodell und Maßstabslineal auf einem Zeichentisch",
+  "intro": "Ein Lageplan für Immobilien beantwortet Käufern, wo Haus, Eingang, Stellplatz und Garten liegen und was ringsum passiert. Der amtliche Plan aus dem Bauantrag kann das meist nicht leisten, weil er für Behörden gezeichnet ist.\n\nFür den Verkauf braucht es eine reduzierte, ehrliche Fassung mit demselben Planstand.",
+  "takeaways": [
+    "Trennen Sie Umgebungsplan, Grundstücksplan und Geschossplan.",
+    "Nordpfeil, Zugänge und Stellplätze gehören auf jede Fassung.",
+    "Geplantes und Bestehendes müssen unterscheidbar sein.",
+    "Planstand und Vorbehalte werden sichtbar angegeben."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Was ein Lageplan für Immobilienkäufer zeigen soll",
+      "body": "Käufer denken in Wegen: vom Auto zur Wohnung, vom Balkon in die Sonne, vom Kinderzimmer zur Straße. Ordnen Sie den Plan an diesen Fragen aus.\n\nBeim Bauträgerverkauf ist der Lageplan außerdem Teil der Orientierung für spätere Vertragsunterlagen. Er darf nichts versprechen, was Teilungsunterlagen und Baubeschreibung nicht hergeben."
+    },
+    {
+      "type": "table",
+      "heading": "Drei Planebenen",
+      "intro": "Jede Ebene beantwortet andere Fragen.",
+      "columns": [
+        "Ebene",
+        "Inhalt",
+        "Frage des Käufers"
+      ],
+      "rows": [
+        [
+          "Umgebung",
+          "Straßen, Haltestellen, Einkauf, Schulen",
+          "Wie lebe ich dort?"
+        ],
+        [
+          "Grundstück",
+          "Gebäude, Zufahrt, Eingänge, Außenanlagen",
+          "Wo liegt was?"
+        ],
+        [
+          "Geschoss",
+          "Wohnungen, Treppen, Aufzug",
+          "Wo ist meine Wohnung?"
+        ]
+      ]
+    },
+    {
+      "type": "checklist",
+      "heading": "Inhalte der Verkaufsfassung",
+      "items": [
+        "Nordpfeil und erkennbarer Maßstabsbezug",
+        "Hauseingänge und Hausbezeichnungen",
+        "Zufahrt zur Tiefgarage, Stellplätze, Fahrradplätze",
+        "Müllplatz, Spielfläche und gemeinschaftliche Flächen",
+        "Private Gärten und Terrassen mit Kennung",
+        "Straßennamen",
+        "Planstand mit Datum"
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "So bereiten Sie den Plan auf",
+      "intro": "",
+      "items": [
+        {
+          "title": "Quelle wählen",
+          "text": "Aktuellen Plan der Planer nutzen, nicht den ersten Vorentwurf."
+        },
+        {
+          "title": "Reduzieren",
+          "text": "Maßketten, Leitungen und Behördeneinträge entfernen, die Käufer nicht brauchen."
+        },
+        {
+          "title": "Ordnen",
+          "text": "Wenige Farben, klare Beschriftung, gleiche Kennungen wie in der Preisliste."
+        },
+        {
+          "title": "Prüfen",
+          "text": "Planung und Vertrieb gleichen Zugänge, Flächen und Nummern ab."
+        },
+        {
+          "title": "Verteilen",
+          "text": "Website, Exposé, Verkaufsbüro und Bauschild erhalten dieselbe Version."
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "heading": "Bauplan oder Vermarktungsplan?",
+      "left": {
+        "title": "Eingabeplan weitergeben",
+        "items": [
+          "Viele Fachsymbole",
+          "Kleine Schrift am Bildschirm",
+          "Käufer finden ihre Wohnung nicht",
+          "Inhalte nicht für Außenstehende gedacht"
+        ]
+      },
+      "right": {
+        "title": "Aufbereitete Fassung",
+        "items": [
+          "Klare Flächen und Zugänge",
+          "Auch auf dem Telefon lesbar",
+          "Kennungen wie in der Liste",
+          "Stand und Vorbehalt genannt"
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "heading": "Umgebung ehrlich darstellen",
+      "body": "Entfernungen geben Sie nur an, wenn Sie sie selbst geprüft haben, und nennen dabei den Weg. Luftlinie und Fußweg unterscheiden sich. Straßen, Bahnlinien oder Gewerbe lassen Sie nicht verschwinden, nur weil sie stören.\n\nBei Kartenausschnitten beachten Sie die Nutzungsbedingungen des Anbieters und erforderliche Quellenangaben."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Planstand und Vorbehalt",
+      "body": "Schreiben Sie dazu, dass Außenanlagen dem Planungsstand entsprechen, sofern das zutrifft. Ein allgemeiner Vorbehalt heilt jedoch keine falsche Darstellung. Änderungen gehören in alle Fassungen und, wenn relevant, zu den betroffenen Käufern. Keine Rechtsberatung."
+    },
+    {
+      "type": "text",
+      "heading": "Vom Lageplan zur Wohnung",
+      "body": "Am Bildschirm sollte der Weg vom Projekt zur Einheit kurz sein. Wie Geschosse übersichtlich werden, erklärt der Beitrag [Etagenplan online](/blog/etagenplan-online-darstellen), die Ausrichtung zur Sonne der Beitrag zur [Sonnenstand-Simulation](/blog/sonnenstand-simulation-wohnung).\n\nIn flatplan.de klicken Interessenten Wohnungen auf der Fassade an und gelangen zu Etagenplan und Grundriss; 3D-Modelle und Renderings kommen von der Immowoo Group. Näheres bei [3D-Grundrissen](/funktionen/3d-grundrisse), [Projektentwicklung](/branchen/projektentwicklung) und in der [Funktionsübersicht](/features)."
+    },
+    {
+      "type": "text",
+      "heading": "Lesbarkeit auf dem Telefon prüfen",
+      "body": "Viele Interessenten sehen den Plan zuerst auf dem Smartphone. Beschriftungen, die am großen Monitor gut wirken, werden dort unlesbar. Testen Sie die Darstellung auf einem kleinen Bildschirm, bevor Sie sie freigeben.\n\nNutzen Sie wenige, gut unterscheidbare Farben und verlassen Sie sich nicht nur auf Farbe. Eine zusätzliche Schraffur oder ein Text hilft Menschen mit Farbsehschwäche. Die Legende steht direkt beim Plan.\n\nBieten Sie neben der Übersicht eine vergrößerbare Fassung an. Wichtige Angaben sollten außerdem als Text auf der Seite stehen, etwa Lage des Eingangs und der Tiefgaragenzufahrt."
+    },
+    {
+      "type": "text",
+      "heading": "Bauzeit und Nachbarschaft erklären",
+      "body": "Bei Projekten in Abschnitten möchten Käufer wissen, wann rund um ihr Haus noch gebaut wird. Kennzeichnen Sie Bauabschnitte und sagen Sie, was zum Kaufgegenstand gehört und was zu einem späteren oder fremden Vorhaben.\n\nFlächen, deren Gestaltung noch offen ist, stellen Sie neutral dar. Ein gezeichneter Park auf einem Grundstück, das Ihnen nicht gehört, weckt Erwartungen, die Sie nicht erfüllen können.\n\nBekannte Planungen in der Nachbarschaft, die für die Kaufentscheidung wesentlich sein können, sollten Sie nicht verschweigen. Was offenzulegen ist, klären Sie im Einzelfall rechtlich."
+    },
+    {
+      "type": "text",
+      "heading": "Zusammenspiel mit der Preisliste",
+      "body": "Der Lageplan ist nur so gut wie seine Kennungen. Haus, Eingang, Wohnung, Stellplatz und Garten sollten überall gleich heißen. Eine Liste mit „WE 03“ und ein Plan mit „Wohnung 1.1“ erzeugen Rückfragen und Verwechslungen.\n\nLegen Sie die Benennung früh fest und übernehmen Sie sie in alle Unterlagen. Mehr dazu im Beitrag zum [Aufteilungsplan](/blog/aufteilungsplan-wohnungsnummern). Prüfen Sie vor jeder Veröffentlichung eine Handvoll Einheiten stichprobenartig vom Plan bis zum Vertragsentwurf."
+    },
+    {
+      "type": "text",
+      "heading": "Markierungen für die einzelne Wohnung",
+      "body": "Im Gespräch wirkt ein Plan, der nur die angebotene Einheit hervorhebt, klarer als eine Gesamtübersicht. Zeigen Sie Haus, Eingang, Geschoss und, wenn bereits zugeordnet, Stellplatz und Keller. Nicht zugeordnete Flächen markieren Sie nicht, damit keine Zusage entsteht.\n\nBeschreiben Sie zusätzlich in zwei Sätzen den Weg vom Eingang zur Wohnungstür. Das hilft Menschen, die Pläne ungern lesen."
+    },
+    {
+      "type": "text",
+      "heading": "Freigabe und Versionen",
+      "body": "Vergeben Sie dem Verkaufsplan eine Versionsangabe und halten Sie fest, wer ihn freigegeben hat. Ersetzen Sie bei Änderungen alle Fassungen an einem Tag: Website, Exposé, Aushang und Partnerunterlagen. Eine kurze Liste der Ablageorte verhindert, dass ein alter Stand im Verkaufsraum hängen bleibt."
+    },
+    {
+      "type": "text",
+      "heading": "Rückfragen als Test nutzen",
+      "body": "Legen Sie den Entwurf jemandem vor, der das Projekt nicht kennt, und stellen Sie drei Aufgaben: Finden Sie den Eingang, den Weg zur Tiefgarage und eine bestimmte Wohnung. Wo die Person zögert, fehlt eine Beschriftung oder die Darstellung ist zu voll.\n\nSammeln Sie auch die Fragen aus den ersten Beratungsgesprächen. Wird wiederholt nach Müllplatz, Fahrradraum oder Zugang zum Garten gefragt, gehören diese Angaben deutlicher in den Plan oder in den Begleittext. Überarbeiten Sie gezielt diese Stellen, statt die ganze Darstellung neu zu gestalten. So bleibt der Plan vertraut für alle, die ihn schon gesehen haben."
+    },
+    {
+      "type": "text",
+      "heading": "Was nicht auf den Verkaufsplan gehört",
+      "body": "Verzichten Sie auf Angaben, die Sie nicht belegen können, etwa geschätzte Gehzeiten oder künftige Geschäfte in der Umgebung. Auch Fahrzeuge, Bäume in voller Größe und Schmuckelemente sollten die Orientierung nicht verdecken. Zeigen Sie Bepflanzung nur so, wie sie geplant ist, und kennzeichnen Sie gestalterische Beispiele als solche."
+    },
+    {
+      "type": "text",
+      "heading": "Lageplan im Exposé und am Bauzaun",
+      "body": "Im Exposé gehört der Grundstücksplan vor den Grundriss, damit die Einheit zuerst verortet wird. Markieren Sie die angebotene Wohnung. Am Bauzaun reicht eine stark vereinfachte Fassung mit QR-Code, denn Passanten lesen nur wenige Sekunden.\n\nDas [PDF-Exposé](/funktionen/pdf-expose) wird mit den Projektdaten erzeugt; prüfen Sie vor dem Versand, ob der hinterlegte Plan aktuell ist."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Was ist der Unterschied zwischen Lageplan und Grundriss?",
+      "a": "Der Lageplan zeigt Grundstück und Umgebung, der Grundriss die Räume innerhalb einer Wohnung."
+    },
+    {
+      "q": "Darf ich den amtlichen Lageplan im Exposé verwenden?",
+      "a": "Klären Sie Nutzungsrechte mit Ersteller und Kartenquelle. Für Käufer ist eine eigene, reduzierte Fassung meist verständlicher."
+    },
+    {
+      "q": "Braucht ein Verkaufsplan einen Maßstab?",
+      "a": "Eine maßstäbliche Angabe oder ein Größenbalken hilft. Wird der Plan am Bildschirm skaliert, ist ein Balken robuster als eine Zahl."
+    },
+    {
+      "q": "Wie oft muss der Plan aktualisiert werden?",
+      "a": "Immer, wenn sich Zugänge, Stellplätze, Flächen oder Bezeichnungen ändern."
+    },
+    {
+      "q": "Sollten verkaufte Wohnungen im Plan markiert sein?",
+      "a": "Am Bildschirm ist das sinnvoll, wenn der Status aktuell gepflegt wird. In gedruckten Plänen veraltet die Markierung schnell und sollte mit Datum versehen oder weggelassen werden."
+    }
+  ],
+  "related": [
+    "etagenplan-online-darstellen",
+    "sonnenstand-simulation-wohnung",
+    "digitaler-bauzaun-qr-marketing"
+  ],
+  "cta": {
+    "title": "Vom Gebäude zur Wohnung",
+    "text": "Zeigen Sie Interessenten Lage, Geschoss und Grundriss in einem Ablauf. Fragen Sie nach einer Vorführung."
+  }
+}

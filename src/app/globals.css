@@ -3090,3 +3090,12 @@ a.thumb-row:hover .thumb img {
     justify-content: center;
   }
 }
+
+/* Beiträge ohne Titelbild (Bild wird später eingehängt) */
+.post-featured:not(:has(.media)),
+.post-hero-grid:not(:has(.post-hero-img)) {
+  grid-template-columns: minmax(0, 1fr);
+}
+.post-hero-grid:not(:has(.post-hero-img)) {
+  max-width: 52rem;
+}

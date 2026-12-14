@@ -11,7 +11,7 @@ export type PostSummary = {
   date: string;
   dateLabel: string;
   category: string;
-  image: string;
+  image?: string;
   imageAlt: string;
   readingMinutes?: number;
 };
@@ -62,9 +62,11 @@ export default function BlogIndex({ posts, categories }: { posts: PostSummary[];
 
       {lead ? (
         <Link href={`/blog/${lead.slug}`} className="post-featured" style={{ marginTop: "2rem" }}>
-          <div className="media">
-            <Image src={lead.image} alt={lead.imageAlt} fill sizes="(min-width:1024px) 55vw, 100vw" priority />
-          </div>
+          {lead.image ? (
+            <div className="media">
+              <Image src={lead.image} alt={lead.imageAlt} fill sizes="(min-width:1024px) 55vw, 100vw" priority />
+            </div>
+          ) : null}
           <div className="body">
             <p className="post-meta">
               {lead.category} · {lead.dateLabel} · {lead.readingMinutes} Min.
@@ -94,9 +96,11 @@ export default function BlogIndex({ posts, categories }: { posts: PostSummary[];
 export function PostCard({ post }: { post: Pick<PostSummary, "slug" | "title" | "description" | "category" | "image" | "imageAlt" | "readingMinutes"> & { dateLabel?: string } }) {
   return (
     <Link href={`/blog/${post.slug}`} className="card post-card">
-      <div className="media">
-        <Image src={post.image} alt={post.imageAlt} fill sizes="(min-width:1024px) 24rem, (min-width:640px) 45vw, 100vw" />
-      </div>
+      {post.image ? (
+        <div className="media">
+          <Image src={post.image} alt={post.imageAlt} fill sizes="(min-width:1024px) 24rem, (min-width:640px) 45vw, 100vw" />
+        </div>
+      ) : null}
       <div className="body">
         <p className="post-meta">
           {post.category}

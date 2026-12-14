@@ -1,0 +1,187 @@
+{
+  "slug": "energieausweis-neubau-anzeige-vor-fertigstellung",
+  "title": "Energieausweis Neubau vor Fertigstellung: Was in die Anzeige gehört",
+  "seoTitle": "Energieausweis Neubau vor Fertigstellung: Anzeigen",
+  "description": "Energieausweis Neubau vor Fertigstellung: Was das GModG zu Anzeigen, Besichtigung und Ausstellung regelt und wie Bauträger ihre Angaben sauber führen.",
+  "date": "2026-12-18",
+  "category": "Recht",
+  "keyword": "energieausweis neubau vor fertigstellung",
+  "keywords": [
+    "pflichtangaben immobilienanzeige neubau",
+    "energiebedarfsausweis neubau",
+    "gmodg anzeige",
+    "energieausweis besichtigung",
+    "energieausweis bauträger"
+  ],
+  "image": "energieausweis-neubau-anzeige-vor-fertigstellung.webp",
+  "imageAlt": "Ordner mit technischen Unterlagen und Taschenrechner vor einem Neubau im Rohbau",
+  "intro": "Zum Energieausweis im Neubau vor Fertigstellung stellen Bauträger vor allem eine Frage: Welche Energieangaben müssen in die Anzeige, wenn das Gebäude noch gar nicht steht?\n\nDie Antwort steht im Gebäudemodernisierungsgesetz (GModG), das Sie unter der Adresse des früheren GEG bei gesetze-im-internet.de finden. Dieser Beitrag fasst die einschlägigen Vorschriften zusammen und ist keine Rechtsberatung.",
+  "takeaways": [
+    "Der Ausweis für ein neues Gebäude ist ein Bedarfsausweis auf Grundlage des fertiggestellten Gebäudes.",
+    "Er ist unverzüglich nach Fertigstellung ausstellen zu lassen.",
+    "Die Pflichtangaben in kommerziellen Anzeigen nach § 87 knüpfen daran an, dass zum Zeitpunkt der Anzeige ein Ausweis vorliegt.",
+    "Vorläufige Werte sollten deutlich als vorläufig bezeichnet und später ersetzt werden."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Wann wird der Energieausweis im Neubau ausgestellt?",
+      "body": "Nach [§ 80 Absatz 1 GModG](https://www.gesetze-im-internet.de/geg/__80.html) ist bei der Errichtung eines Gebäudes ein Energiebedarfsausweis unter Zugrundelegung der energetischen Eigenschaften des fertiggestellten Gebäudes auszustellen. Der Eigentümer hat sicherzustellen, dass dies unverzüglich nach Fertigstellung geschieht und er den Ausweis oder eine Kopie erhält. Ist er nicht selbst Bauherr, gilt das für den Bauherrn entsprechend.\n\nVor der Fertigstellung gibt es diesen Ausweis deshalb regelmäßig noch nicht. Vorhanden sind meist nur Berechnungen aus der Planung."
+    },
+    {
+      "type": "text",
+      "heading": "Pflichtangaben in der Anzeige vor Fertigstellung",
+      "body": "[§ 87 Absatz 1 GModG](https://www.gesetze-im-internet.de/geg/__87.html) greift, wenn vor dem Verkauf eine Immobilienanzeige in kommerziellen Medien aufgegeben wird und zu diesem Zeitpunkt ein Energieausweis vorliegt. Verantwortet der Verkäufer oder der Makler die Veröffentlichung, muss er sicherstellen, dass die Anzeige die Pflichtangaben enthält.\n\nLiegt noch kein Ausweis vor, knüpft die Vorschrift nach ihrem Wortlaut daran keine Pflicht. Ob daneben aus anderen Gründen Angaben erwartet werden, etwa aus dem Wettbewerbsrecht, lassen Sie im Zweifel prüfen."
+    },
+    {
+      "type": "table",
+      "heading": "Diese Angaben nennt § 87 für Wohngebäude",
+      "intro": "Sobald ein Ausweis vorliegt, gehören in die Anzeige:",
+      "columns": [
+        "Pflichtangabe",
+        "Herkunft"
+      ],
+      "rows": [
+        [
+          "Art des Ausweises (Bedarf oder Verbrauch)",
+          "Energieausweis"
+        ],
+        [
+          "Endenergiebedarf oder Endenergieverbrauch des Gebäudes",
+          "Energieausweis"
+        ],
+        [
+          "Wesentliche Energieträger für die Heizung",
+          "Energieausweis"
+        ],
+        [
+          "Baujahr",
+          "Energieausweis"
+        ],
+        [
+          "Energieeffizienzklasse",
+          "Energieausweis"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Vorlage beim Kauf und bei der Besichtigung",
+      "body": "[§ 80 Absatz 4 GModG](https://www.gesetze-im-internet.de/geg/__80.html) verpflichtet Verkäufer oder Makler, dem potenziellen Käufer spätestens bei der Besichtigung einen Energieausweis oder eine Kopie vorzulegen. Findet keine Besichtigung statt, ist er unverzüglich vorzulegen, spätestens auf Aufforderung. Nach Abschluss des Kaufvertrags ist er unverzüglich zu übergeben. Für Wohngebäude mit höchstens zwei Wohnungen enthält der Absatz zusätzliche Vorgaben zu einem Beratungsgespräch.\n\nWie sich diese Pflichten auf den Verkauf vom Plan auswirken, solange kein Ausweis ausgestellt ist, sollten Sie mit Notar oder Anwalt klären und im Vertrag die Übergabe nach Fertigstellung berücksichtigen."
+    },
+    {
+      "type": "compare",
+      "heading": "Vorläufige Werte in der Werbung",
+      "left": {
+        "title": "Riskant",
+        "items": [
+          "Berechnungswert ohne Hinweis als Ausweiswert nennen",
+          "Effizienzklasse aus einer frühen Planung übernehmen",
+          "Alte Angaben nach Fertigstellung stehen lassen"
+        ]
+      },
+      "right": {
+        "title": "Nachvollziehbar",
+        "items": [
+          "Deutlich schreiben, dass noch kein Energieausweis vorliegt",
+          "Planwerte nur mit Quelle und Stand nennen, wenn überhaupt",
+          "Nach Ausstellung alle Anzeigen aktualisieren"
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "heading": "Ablauf für Ihr Projekt",
+      "intro": "",
+      "items": [
+        {
+          "title": "Stand erfassen",
+          "text": "Halten Sie je Gebäude fest, ob ein Ausweis vorliegt. Bei mehreren Gebäuden kann der Stand verschieden sein."
+        },
+        {
+          "title": "Aussteller beauftragen",
+          "text": "Vereinbaren Sie früh, wer den Ausweis nach Fertigstellung erstellt und welche Unterlagen er braucht."
+        },
+        {
+          "title": "Anzeigen listen",
+          "text": "Portale, Projektseite, Exposé und Druck an einer Stelle führen."
+        },
+        {
+          "title": "Nach Fertigstellung ersetzen",
+          "text": "Werte aus dem Ausweis übernehmen und alte Fassungen aus dem Umlauf nehmen."
+        },
+        {
+          "title": "Übergabe dokumentieren",
+          "text": "Versand oder Übergabe an Käufer mit Datum festhalten."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Gesetzesstand prüfen",
+      "body": "Das Energierecht für Gebäude wurde mehrfach geändert. Prüfen Sie vor jeder Kampagne die aktuelle Fassung und Übergangsvorschriften. Die Angaben hier sind eine Zusammenfassung, keine Rechtsberatung."
+    },
+    {
+      "type": "text",
+      "heading": "Was Sie Interessenten vor Fertigstellung sagen können",
+      "body": "Die Frage nach der Energieeffizienz kommt im Beratungsgespräch auch dann, wenn noch kein Ausweis existiert. Antworten Sie mit dem, was feststeht: die in der Baubeschreibung vereinbarten Bauteile und Anlagen, die vorgesehene Art der Wärmeversorgung und der Zeitpunkt, zu dem der Ausweis erstellt wird.\n\nVermeiden Sie Klassenangaben aus dem Gedächtnis. Werden Planwerte genannt, gehören Quelle, Stand und der Hinweis dazu, dass der Ausweis auf dem fertiggestellten Gebäude beruht und abweichen kann. Was als vereinbarte Beschaffenheit in den Vertrag gelangt, ist eine eigene rechtliche Frage, die Sie vorab mit Notar oder Anwalt klären sollten.\n\nDasselbe gilt für Förderstandards. Nennen Sie sie nur, wenn die Voraussetzungen belegt sind, und geben Sie keine Förderzusage."
+    },
+    {
+      "type": "text",
+      "heading": "Mehrere Gebäude und Bauabschnitte",
+      "body": "Ein Energieausweis wird nach [§ 79 Absatz 2 GModG](https://www.gesetze-im-internet.de/geg/__79.html) für ein Gebäude ausgestellt, unter bestimmten Voraussetzungen für Gebäudeteile. In einem Projekt mit mehreren Häusern kann deshalb für Haus A bereits ein Ausweis vorliegen, während Haus B noch im Rohbau steht.\n\nFür die Werbung bedeutet das: Eine Sammelanzeige für das ganze Projekt darf die Werte eines Hauses nicht so darstellen, als gälten sie für alle. Führen Sie Angaben getrennt je Haus und ordnen Sie jede Anzeige dem betroffenen Gebäude zu.\n\nDie Gültigkeitsdauer beträgt laut § 79 Absatz 3 zehn Jahre, kann aber in den dort genannten Fällen früher enden."
+    },
+    {
+      "type": "text",
+      "heading": "Restvermarktung nach Fertigstellung",
+      "body": "Sind beim Abschluss der Bauarbeiten noch Wohnungen frei, ändert sich die Lage: Der Ausweis ist unverzüglich auszustellen, und ab dann enthalten kommerzielle Anzeigen die Pflichtangaben. Gerade laufende Anzeigen, Portalexporte und gedruckte Unterlagen werden dabei leicht übersehen.\n\nSetzen Sie den Austausch als eigenen Punkt in den Fertigstellungsplan. Prüfen Sie danach stichprobenartig die veröffentlichten Anzeigen, auch die von Partnern. Legen Sie den Ausweis im Verkaufsraum und bei Besichtigungen bereit, damit die Vorlage nicht vergessen wird."
+    },
+    {
+      "type": "text",
+      "heading": "Freigabe von Anzeigen organisieren",
+      "body": "Fehler bei Pflichtangaben entstehen selten aus Absicht. Meist wird eine alte Vorlage kopiert, oder ein Partner schreibt eigene Texte. Legen Sie deshalb fest, dass jede neue Anzeige vor der Veröffentlichung von einer benannten Person geprüft wird.\n\nDie Prüfung braucht nur wenige Fragen: Welches Gebäude ist betroffen? Liegt ein Ausweis vor? Wenn ja, stimmen alle Angaben mit dem Dokument überein? Wenn nein, ist das klar gesagt? Heben Sie die veröffentlichte Fassung mit Datum auf. So können Sie später nachweisen, was wann online war."
+    },
+    {
+      "type": "text",
+      "heading": "Zuständigkeiten mit Partnern regeln",
+      "body": "Halten Sie mit Maklern schriftlich fest, wer Energieangaben liefert, wer sie freigibt und bis wann alte Anzeigen nach Fertigstellung ersetzt werden. Senden Sie den Ausweis allen Beteiligten am selben Tag."
+    },
+    {
+      "type": "text",
+      "heading": "Angaben zentral pflegen",
+      "body": "Fehler entstehen oft dort, wo Werte in mehrere Vorlagen kopiert werden. Legen Sie eine Quelle für Energieangaben fest und verknüpfen Sie sie mit [Projektseite](/blog/projektwebseite-neubau), [Exposé](/blog/expose-neubau-erstellen) und Portalen. Der [OpenImmo-Export](/funktionen/integrationen) und das [PDF-Exposé](/funktionen/pdf-expose) von flatplan.de greifen auf die Projektdaten zu, die Verantwortung für richtige Angaben bleibt bei Ihnen. Passende Rahmenbedingungen für Verkäufer beschreiben die Seiten für [Bauträger](/branchen/bautraeger) und [Immobilienmakler](/branchen/immobilienmakler)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Darf ich ohne Energieausweis inserieren?",
+      "a": "Die Pflichtangaben des § 87 setzen einen vorliegenden Ausweis voraus. Ob Ihre Anzeige auch sonst zulässig gestaltet ist, sollte im Einzelfall geprüft werden."
+    },
+    {
+      "q": "Reicht die Berechnung des Energieberaters?",
+      "a": "Sie ist eine Planungsunterlage und nicht der Energieausweis für das fertiggestellte Gebäude. Bezeichnen Sie sie nicht so."
+    },
+    {
+      "q": "Wer haftet für die Angaben in der Anzeige?",
+      "a": "§ 87 richtet die Pflicht an Verkäufer, Vermieter und Makler, wenn sie die Veröffentlichung verantworten. Regeln Sie intern und mit Partnern, wer freigibt."
+    },
+    {
+      "q": "Was gilt bei Nichtwohngebäuden?",
+      "a": "Nach § 87 Absatz 2 sind dort Werte für Wärme und Strom getrennt aufzuführen."
+    },
+    {
+      "q": "Muss ich alte Anzeigen nach der Ausstellung ändern?",
+      "a": "Laufende kommerzielle Anzeigen sollten Sie anpassen, sobald der Ausweis vorliegt, damit sie die Pflichtangaben des § 87 enthalten. Prüfen Sie dabei auch Portalexporte und Anzeigen von Partnern."
+    }
+  ],
+  "related": [
+    "projektwebseite-neubau",
+    "expose-neubau-erstellen",
+    "immobilienportale-neubau-projektinsertion"
+  ],
+  "cta": {
+    "title": "Angaben an einer Stelle",
+    "text": "Pflegen Sie Projektdaten einmal und nutzen Sie sie für Website, Exposé und Export. Wir zeigen Ihnen, wie."
+  }
+}

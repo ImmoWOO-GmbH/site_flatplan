@@ -1,0 +1,195 @@
+{
+  "slug": "vertriebsstart-neubau-checkliste",
+  "title": "Vertriebsstart Neubau: die Checkliste bis zum ersten Verkaufstag",
+  "seoTitle": "Vertriebsstart Neubau: Checkliste bis zum Verkaufstag",
+  "description": "Vertriebsstart Neubau vorbereiten: Unterlagen, Preise, Status, Anfrageweg und Zuständigkeiten in einer Checkliste, die Sie vor dem Verkaufsstart abhaken.",
+  "date": "2026-12-15",
+  "category": "Vertrieb",
+  "keyword": "vertriebsstart neubau",
+  "keywords": [
+    "vertriebsstart checkliste",
+    "verkaufsstart bauträger",
+    "vorbereitung wohnungsverkauf",
+    "preisliste vertriebsstart",
+    "neubau verkaufsunterlagen"
+  ],
+  "image": "vertriebsstart-neubau-checkliste.webp",
+  "imageAlt": "Aufgeräumter Schreibtisch mit Bauplänen, Mappen und Tablet in einem hellen Projektbüro",
+  "intro": "Der Vertriebsstart im Neubau ist der Moment, ab dem Interessenten Fragen stellen, auf die Sie verbindlich antworten müssen. Was dann fehlt, wird unter Zeitdruck nachgeliefert, und jede Korrektur kostet Vertrauen.\n\nDiese Checkliste ordnet die Vorbereitung nach Abhängigkeiten: erst Rechts- und Planstand, dann Preise, dann Darstellung und Anfrageweg. So merken Sie früh, was den Termin tatsächlich blockiert.",
+  "takeaways": [
+    "Der Starttermin folgt aus dem Stand der Unterlagen, nicht umgekehrt.",
+    "Jede Wohnung braucht vor dem Start eine eindeutige Nummer, Fläche, einen Preis und einen Status.",
+    "Testen Sie den Anfrageweg von der Wohnung bis zur Antwort, bevor Werbung läuft.",
+    "Benennen Sie für Preise, Status und Reservierungen je eine verantwortliche Person."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Wann ist ein Vertriebsstart im Neubau überhaupt möglich?",
+      "body": "Werben können Sie früh, verkaufen erst, wenn der Käufer prüfbare Angaben erhält und der Notar einen Vertrag entwerfen kann. Zwischen beidem liegt die Phase, in der viele Projekte eine [Warteliste](/blog/warteliste-launch-strategie) führen.\n\nLegen Sie deshalb zwei Termine fest: den Start der Vormerkung und den Start des Verkaufs. Für den Verkaufsstart gilt eine Mindestliste, die nicht verhandelbar ist. Welche Punkte darauf stehen, klären Sie mit Notar, Finanzierer und Vertrieb gemeinsam."
+    },
+    {
+      "type": "table",
+      "heading": "Vertriebsstart Neubau: Was blockiert was?",
+      "intro": "Diese Abhängigkeiten bestimmen die Reihenfolge.",
+      "columns": [
+        "Baustein",
+        "Voraussetzung",
+        "Ohne ihn fehlt"
+      ],
+      "rows": [
+        [
+          "Teilungsunterlagen",
+          "abgestimmte Planung",
+          "eindeutige Wohnungsnummern"
+        ],
+        [
+          "Baubeschreibung",
+          "Entscheidungen zur Ausstattung",
+          "verbindliche Leistungsangabe"
+        ],
+        [
+          "Preisliste",
+          "Flächen und Kalkulation",
+          "belastbare Antwort auf die erste Frage"
+        ],
+        [
+          "Kaufvertragsentwurf",
+          "Teilung, Baubeschreibung, Zahlungsplan",
+          "Weg zur Beurkundung"
+        ],
+        [
+          "Visualisierungen",
+          "freigegebener Planstand",
+          "Vorstellung von der Wohnung"
+        ],
+        [
+          "Anfrageweg",
+          "Objektdaten und Zuständigkeiten",
+          "geordnete Bearbeitung"
+        ]
+      ]
+    },
+    {
+      "type": "checklist",
+      "heading": "Checkliste: Recht und Planung",
+      "items": [
+        "Baurechtlicher Stand ist geklärt und kann wahrheitsgemäß benannt werden",
+        "Wohnungsnummern stimmen in Plan, Preisliste und Vertragsentwurf überein",
+        "Wohnflächen sind berechnet, die Methode ist benannt",
+        "Baubeschreibung ist freigegeben und datiert",
+        "Zahlungsplan ist mit Notar und Finanzierer abgestimmt",
+        "Stellplätze, Keller und Sondernutzungsrechte sind den Einheiten oder einer Auswahlliste zugeordnet",
+        "Reservierungsunterlage ist rechtlich geprüft"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Preise und Status vor dem Verkaufsstart festlegen",
+      "body": "Entscheiden Sie vor dem Start, ob alle Einheiten gleichzeitig angeboten werden oder in Abschnitten. Zurückgehaltene Wohnungen brauchen einen eigenen, ehrlichen Status, damit intern niemand sie versehentlich zusagt.\n\nHalten Sie außerdem schriftlich fest, wer Preise ändern darf, wie lange eine Reservierung gilt und was nach Fristablauf passiert. Ein [geregelter Reservierungsablauf](/blog/reservierung-neubauwohnung-ablauf) verhindert Doppelzusagen, gerade wenn mehrere Partner verkaufen."
+    },
+    {
+      "type": "steps",
+      "heading": "Der Ablauf in den letzten Wochen",
+      "intro": "Ordnen Sie die Restarbeiten in dieser Reihenfolge.",
+      "items": [
+        {
+          "title": "Datenstand einfrieren",
+          "text": "Pläne, Flächen und Preise erhalten ein gemeinsames Stichdatum. Spätere Änderungen laufen über eine Person."
+        },
+        {
+          "title": "Unterlagen bauen",
+          "text": "Grundrisse, [Exposé](/blog/expose-neubau-erstellen) und Website ziehen ihre Angaben aus diesem Stand."
+        },
+        {
+          "title": "Vertrieb einweisen",
+          "text": "Alle Beteiligten kennen Besonderheiten je Wohnung, offene Punkte und erlaubte Zusagen."
+        },
+        {
+          "title": "Testlauf",
+          "text": "Jemand ohne Projektwissen stellt eine Anfrage, fordert Unterlagen an und vereinbart einen Termin."
+        },
+        {
+          "title": "Werbung freischalten",
+          "text": "Erst wenn der Testlauf ohne Nacharbeit durchläuft, gehen Anzeigen und Bauschild live."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "heading": "Checkliste: Darstellung und Anfrageweg",
+      "items": [
+        "Projektseite nennt Lage, Zeitplan, Ansprechpartner und Pflichtangaben",
+        "Jede Wohnung hat Grundriss und Lage im Geschoss",
+        "Anfragen enthalten die Wohnungsnummer",
+        "Exposé-Versand ist mit Einwilligung sauber geregelt",
+        "Antwortvorlagen für die häufigsten Fragen liegen bereit",
+        "Vertretung bei Urlaub und Krankheit ist benannt",
+        "Herkunft der Anfragen wird je Kanal erfasst"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Kein Start mit Platzhaltern",
+      "body": "Angaben wie „Preis folgt“ oder ein vorläufiger Grundriss sind in der Vormerkung vertretbar, wenn sie so bezeichnet sind. Im laufenden Verkauf führen sie zu Rückfragen und im schlechtesten Fall zu Streit über Zusagen. Dieser Beitrag ist keine Rechtsberatung."
+    },
+    {
+      "type": "text",
+      "heading": "Werkzeug: ein Stand für alle Kanäle",
+      "body": "Je mehr Stellen dieselbe Preisliste pflegen, desto eher weichen sie voneinander ab. Führen Sie Status und Preise an einer Stelle und lassen Sie Website, Verkaufsbüro und Partner darauf zugreifen.\n\nMit flatplan.de klicken Interessenten Wohnungen auf der Fassade an, sehen frei, reserviert oder verkauft und fragen mit Wohnungsnummer an. Wie das im Projektgeschäft aussieht, zeigt die Seite zum [Neubauvertrieb](/use-cases/neubauvertrieb), die Perspektive für Verkäufer die Seite für [Bauträger](/branchen/bautraeger). Den Anfrageweg beschreibt die [Lead-Generierung](/funktionen/lead-generierung)."
+    },
+    {
+      "type": "text",
+      "heading": "Unterlagen, die ein Käufer früh verlangt",
+      "body": "Wer ernsthaft interessiert ist, will mehr als Bilder. Halten Sie zum Verkaufsstart ein Paket bereit, das Sie ohne Nachfragen beim Planer verschicken können: Grundriss mit Flächenaufstellung, Lage der Wohnung im Geschoss und auf dem Grundstück, Baubeschreibung, Zahlungsplan, Angaben zu Stellplatz und Keller sowie den voraussichtlichen Zeitplan.\n\nVersehen Sie jede Datei mit Projektname, Stand und Datum im Dateinamen. So erkennen Käufer und Partner sofort, ob sie eine alte Fassung vor sich haben. Ersetzte Dateien nehmen Sie aus gemeinsamen Ordnern, statt die neue nur danebenzulegen.\n\nRegeln Sie auch, was erst im Beratungsgespräch oder mit dem Vertragsentwurf herausgegeben wird. Eine klare Regel schützt davor, dass einzelne Mitarbeiter unterschiedlich verfahren."
+    },
+    {
+      "type": "text",
+      "heading": "Den Vertrieb auf schwierige Fragen vorbereiten",
+      "body": "Sammeln Sie vor dem Start die Fragen, die unangenehm sind: Lärm, Verschattung, Nachbarbebauung, Bauzeit, mögliche Verzögerungen, Sonderwünsche, Nebenkosten. Formulieren Sie zu jeder eine belegte Antwort oder legen Sie fest, wer sie gibt.\n\nEbenso wichtig ist die Liste der Aussagen, die niemand treffen soll, etwa feste Einzugstermine ohne vertragliche Grundlage, erwartete Wertsteigerungen oder Förderzusagen. Ein kurzes Blatt mit diesen Grenzen hilft neuen Kollegen und externen Partnern mehr als eine lange Schulung.\n\nSpielen Sie zwei oder drei Gespräche durch. Dabei zeigt sich schnell, wo Unterlagen fehlen oder sich widersprechen."
+    },
+    {
+      "type": "text",
+      "heading": "Wenn ein Punkt nicht rechtzeitig fertig wird",
+      "body": "Nicht jeder offene Punkt verschiebt den Start. Unterscheiden Sie zwischen Blockern und Nacharbeiten. Ein Blocker betrifft Preis, Leistung, Vertrag oder die eindeutige Zuordnung der Einheit. Eine Nacharbeit betrifft Komfort, etwa eine zusätzliche Ansicht oder eine Broschüre.\n\nFür jeden Blocker notieren Sie Verantwortlichen und neuen Termin. Teilen Sie Interessenten auf der Warteliste ehrlich mit, wann sie mit dem nächsten Schritt rechnen können. Eine verschobene Ankündigung ist weniger schädlich als ein Start, bei dem Preise nachträglich korrigiert werden müssen."
+    },
+    {
+      "type": "text",
+      "heading": "Die Freigabe zum Verkaufsstart dokumentieren",
+      "body": "Halten Sie die Entscheidung für den Start in einem kurzen Protokoll fest: welcher Planstand gilt, welche Preisliste, welche Einheiten angeboten werden und welche Punkte bewusst noch offen sind. Geschäftsführung, Vertrieb und Projektleitung bestätigen das gemeinsam.\n\nDas Protokoll klingt nach Formalie, hilft aber, wenn später jemand fragt, warum eine Angabe in einem Exposé stand. Es zeigt auch, welche Fassung bis wann gültig war. Legen Sie die freigegebenen Dateien zusammen mit dem Protokoll ab und ändern Sie diese Ablage nicht mehr. Neue Stände bekommen eine neue Version."
+    },
+    {
+      "type": "text",
+      "heading": "Die ersten Wochen nach dem Start",
+      "body": "Planen Sie direkt nach dem Start einen festen Wochentermin. Besprochen werden offene Anfragen, ablaufende Reservierungen, wiederkehrende Fragen und Wohnungen ohne Interesse.\n\nWiederkehrende Fragen sind ein Hinweis auf eine Lücke in den Unterlagen. Ergänzen Sie diese dort, wo alle Interessenten sie finden, statt jede Antwort einzeln zu formulieren."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Wann sollte der Vertriebsstart eines Neubaus liegen?",
+      "a": "Sobald Teilung, Baubeschreibung, Preise und Vertragsentwurf belastbar sind und der Finanzierer keine abweichenden Vorgaben macht. Ein fester Kalendertermin ohne diesen Stand erzeugt Nacharbeit."
+    },
+    {
+      "q": "Kann man vor der Baugenehmigung werben?",
+      "a": "Eine Vormerkung oder Ankündigung wird häufig früher begonnen, muss den Stand aber wahrheitsgemäß benennen. Was im Einzelfall zulässig ist, klären Sie rechtlich."
+    },
+    {
+      "q": "Sollten alle Wohnungen gleichzeitig in den Verkauf gehen?",
+      "a": "Beides ist üblich. Abschnitte geben Spielraum bei der Preisgestaltung, verlangen aber eine klare Kennzeichnung der noch nicht angebotenen Einheiten."
+    },
+    {
+      "q": "Wer sollte die Checkliste führen?",
+      "a": "Eine benannte Projektleitung Vertrieb. Zulieferungen kommen von Planung, Notar und Marketing, die Freigabe bleibt an einer Stelle."
+    }
+  ],
+  "related": [
+    "warteliste-launch-strategie",
+    "neubau-vermarkten-leitfaden",
+    "reservierung-neubauwohnung-ablauf"
+  ],
+  "cta": {
+    "title": "Vertriebsstart mit einem Datenstand",
+    "text": "Führen Sie Wohnungen, Preise und Status an einer Stelle. Wir zeigen Ihnen, wie flatplan.de das für Ihr Projekt abbildet."
+  }
+}

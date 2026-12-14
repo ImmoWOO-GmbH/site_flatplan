@@ -72,11 +72,18 @@ function wordCount(p: Post): number {
   return text.split(/\s+/).length;
 }
 
+/** Heutiges Datum in Berlin (JJJJ-MM-TT). Beiträge mit späterem Datum sind noch nicht öffentlich. */
+function today(): string {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Berlin" }).format(new Date());
+}
+
 export function getAllPosts(): Post[] {
   const map = new Map<string, Post>();
   for (const p of readDir(REPO_DIR)) map.set(p.slug, p);
   for (const p of readDir(VOLUME_DIR)) map.set(p.slug, p);
+  const now = today();
   return [...map.values()]
+    .filter((p) => p.date <= now)
     .map((p) => ({ ...p, readingMinutes: p.readingMinutes ?? Math.max(3, Math.round(wordCount(p) / 200)) }))
     .sort((a, b) => (a.date < b.date ? 1 : -1));
 }
@@ -105,6 +112,13 @@ export function imageUrl(src: string): string {
   return src.startsWith("/") ? src : `/blog-media/${src}`;
 }
 
+/** Bild-URL nur, wenn die Datei schon da ist. Neue Beiträge erscheinen auch ohne Bild. */
+export function postImage(p: Post): string | undefined {
+  if (!p.image) return undefined;
+  const found = p.image.startsWith("/") ? fs.existsSync(path.join(process.cwd(), "public", p.image)) : resolveImage(p.image);
+  return found ? imageUrl(p.image) : undefined;
+}
+
 export function formatDate(iso: string): string {
   return new Date(`${iso}T12:00:00`).toLocaleDateString("de-DE", { day: "numeric", month: "long", year: "numeric" });
 }
@@ -118,7 +132,7 @@ export function toSummary(p: Post) {
     date: p.date,
     dateLabel: formatDate(p.date),
     category: p.category,
-    image: imageUrl(p.image),
+    image: postImage(p),
     imageAlt: p.imageAlt,
     readingMinutes: p.readingMinutes,
   };

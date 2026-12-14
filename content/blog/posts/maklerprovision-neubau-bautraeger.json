@@ -1,0 +1,192 @@
+{
+  "slug": "maklerprovision-neubau-bautraeger",
+  "title": "Maklerprovision im Neubau: Modelle für Bauträger nach § 656c und d",
+  "seoTitle": "Maklerprovision Neubau: Modelle für Bauträger",
+  "description": "Maklerprovision im Neubau aus Bauträgersicht: Innenprovision, Teilung und Überwälzung nach § 656a bis 656d BGB, mit Gesetzeslinks und Praxisfragen.",
+  "date": "2026-12-19",
+  "category": "Recht",
+  "keyword": "maklerprovision neubau",
+  "keywords": [
+    "maklerprovision neubau zulässig",
+    "bestellerprinzip neubau",
+    "provisionsmodell bauträger",
+    "656c bgb",
+    "656d bgb"
+  ],
+  "image": "maklerprovision-neubau-bautraeger.webp",
+  "imageAlt": "Vertragsunterlagen mit Stift und Schlüsselbund auf einem Holztisch",
+  "intro": "Ob die Maklerprovision im Neubau beim Bauträger, beim Käufer oder bei beiden liegt, ist eine Vertriebsentscheidung mit gesetzlichen Grenzen. Für Wohnungen und Einfamilienhäuser setzen die §§ 656a bis 656d BGB den Rahmen.\n\nDieser Beitrag ordnet die gängigen Modelle aus Verkäufersicht ein. Er ist keine Rechtsberatung.",
+  "takeaways": [
+    "Der Maklervertrag über eine Wohnung oder ein Einfamilienhaus braucht Textform.",
+    "Die Schutzregeln zur Aufteilung gelten nur, wenn der Käufer Verbraucher ist.",
+    "Arbeitet der Makler für beide Seiten, verpflichten sich beide in gleicher Höhe.",
+    "Beim Abwälzen muss der Auftraggeber mindestens in gleicher Höhe verpflichtet bleiben."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Wann die Regeln zur Maklerprovision im Neubau greifen",
+      "body": "Die [§ 656c](https://www.gesetze-im-internet.de/bgb/__656c.html) und [§ 656d BGB](https://www.gesetze-im-internet.de/bgb/__656d.html) gelten nach [§ 656b](https://www.gesetze-im-internet.de/bgb/__656b.html) nur, wenn der Käufer Verbraucher ist. Sie betreffen Kaufverträge über eine Wohnung oder ein Einfamilienhaus. Unabhängig davon verlangt [§ 656a](https://www.gesetze-im-internet.de/bgb/__656a.html) für solche Maklerverträge Textform.\n\nVom „Bestellerprinzip“ wird oft gesprochen. Beim Verkauf gilt jedoch nicht schlicht, dass allein der Auftraggeber zahlt, sondern die nachfolgend beschriebene Regelung zur Teilung. Ob Ihr Vorhaben erfasst ist, etwa bei gemischten Einheiten oder Gewerbe, sollten Sie prüfen lassen."
+    },
+    {
+      "type": "table",
+      "heading": "Die Modelle im Überblick",
+      "intro": "Aus Sicht eines Bauträgers, der einen Makler einsetzt:",
+      "columns": [
+        "Modell",
+        "Wer zahlt",
+        "Gesetzlicher Rahmen"
+      ],
+      "rows": [
+        [
+          "Innenprovision",
+          "nur der Bauträger",
+          "keine Überwälzung auf den Käufer"
+        ],
+        [
+          "Doppeltätigkeit",
+          "beide in gleicher Höhe",
+          "§ 656c"
+        ],
+        [
+          "Überwälzung",
+          "Auftraggeber und anteilig die andere Seite",
+          "§ 656d"
+        ],
+        [
+          "Unentgeltlich für eine Seite",
+          "dann auch von der anderen Seite kein Lohn",
+          "§ 656c Absatz 1 Satz 2"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Doppeltätigkeit nach § 656c",
+      "body": "Lässt sich der Makler von beiden Parteien Lohn versprechen, geht das nur so, dass sich beide in gleicher Höhe verpflichten. Vereinbart er mit einer Seite Unentgeltlichkeit, kann er auch von der anderen keinen Lohn verlangen. Ein Erlass zugunsten einer Seite wirkt auch für die andere, und davon kann vertraglich nicht abgewichen werden. Ein abweichender Maklervertrag ist unwirksam.\n\nFür die Praxis heißt das: Ein Nachlass, den der Makler Ihnen nachträglich gewährt, bleibt nicht zwischen Ihnen und dem Makler."
+    },
+    {
+      "type": "text",
+      "heading": "Überwälzung nach § 656d",
+      "body": "Hat nur eine Partei den Maklervertrag geschlossen, ist eine Vereinbarung, die die andere zur Zahlung oder Erstattung verpflichtet, nur wirksam, wenn der Auftraggeber mindestens in gleicher Höhe zur Zahlung verpflichtet bleibt. Der Anspruch gegen die andere Seite wird erst fällig, wenn der Auftraggeber gezahlt hat und er oder der Makler das nachweist.\n\nPlanen Sie diese Reihenfolge in Buchhaltung und Kommunikation ein. Der Käufer sollte den Nachweis erhalten, bevor er zur Zahlung aufgefordert wird."
+    },
+    {
+      "type": "steps",
+      "heading": "So legen Sie das Provisionsmodell fest",
+      "intro": "",
+      "items": [
+        {
+          "title": "Käuferkreis klären",
+          "text": "Verkaufen Sie an Verbraucher, an Unternehmen oder an beide?"
+        },
+        {
+          "title": "Modell je Vertriebsweg wählen",
+          "text": "Legen Sie fest, ob der Eigenvertrieb provisionsfrei ist und welche Regel für Partner gilt."
+        },
+        {
+          "title": "Vertrag in Textform schließen",
+          "text": "Höhe, Fälligkeit, Leistungen, Laufzeit und Kundenschutz benennen."
+        },
+        {
+          "title": "Angaben angleichen",
+          "text": "Anzeigen, Exposé, Reservierung und Kaufvertragsentwurf dürfen sich nicht widersprechen."
+        },
+        {
+          "title": "Abrechnung prüfen",
+          "text": "Vor jeder Rechnung an den Käufer kontrollieren, ob der Auftraggeber gezahlt hat und belegt ist."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "heading": "Prüfpunkte für den Maklervertrag im Projekt",
+      "items": [
+        "Textform eingehalten",
+        "Klar, ob allgemeiner oder qualifizierter Alleinauftrag gewollt ist",
+        "Regel für Interessenten, die sich direkt bei Ihnen melden",
+        "Umgang mit reservierten, aber nicht beurkundeten Wohnungen",
+        "Keine Zusagen, die eine Seite heimlich entlasten",
+        "Ende des Auftrags und Nachwirkung geregelt",
+        "Wer die Datenschutzinformation erteilt"
+      ]
+    },
+    {
+      "type": "compare",
+      "heading": "Innenprovision oder geteilte Provision?",
+      "left": {
+        "title": "Innenprovision",
+        "items": [
+          "Käufer sieht keine zusätzliche Position",
+          "Einfache Kommunikation",
+          "Kosten liegen vollständig in Ihrer Kalkulation"
+        ]
+      },
+      "right": {
+        "title": "Geteilte Provision",
+        "items": [
+          "Käufer trägt einen Anteil zusätzlich zum Kaufpreis",
+          "Muss in Anzeige und Gespräch klar benannt werden",
+          "Die Vorgaben zu gleicher Höhe und Fälligkeit beachten"
+        ]
+      }
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Gestaltungen nicht improvisieren",
+      "body": "Umgehungsversuche, etwa über Zusatzentgelte unter anderem Namen, können die Wirksamkeit gefährden. Lassen Sie abweichende Modelle vorab anwaltlich prüfen. Dies ist keine Rechtsberatung."
+    },
+    {
+      "type": "text",
+      "heading": "Wirtschaftlich rechnen: Was kostet welches Modell?",
+      "body": "Die rechtliche Zulässigkeit ist nur die eine Seite. Für die Entscheidung stellen Sie je Vertriebsweg gegenüber, welche Kosten bei Ihnen anfallen, was der Käufer zusätzlich zahlt und wie sich das auf seine Finanzierung auswirkt. Eine Provision, die der Käufer trägt, muss er meist aus eigenen Mitteln aufbringen und zusätzlich zum Kaufpreis einplanen.\n\nRechnen Sie auch den eigenen Aufwand ein, der trotz Makler bleibt: Unterlagen, Abstimmung zum Bestand, Notarvorbereitung und Rückfragen. Ebenso gehört die Frage dazu, ab welcher Leistung die Vergütung entsteht. Maßgeblich sind Vertrag und Gesetz, nicht eine mündliche Absprache.\n\nHalten Sie das Ergebnis im Vertriebskonzept fest, damit nicht für jeden Fall neu verhandelt wird."
+    },
+    {
+      "type": "text",
+      "heading": "Kommunikation gegenüber Käufern",
+      "body": "Unklare Angaben zur Provision führen regelmäßig zu Ärger. Nennen Sie in Anzeige, Exposé und Gespräch übereinstimmend, ob und von wem eine Provision verlangt wird. Verwenden Sie „provisionsfrei“ nur, wenn der Käufer tatsächlich weder direkt noch über Erstattung belastet wird.\n\nArbeiten Sie mit mehreren Partnern, prüfen Sie deren Unterlagen. Ein Partner mit abweichender Angabe wirft auf das ganze Projekt ein schlechtes Licht. Geben Sie deshalb freigegebene Texte vor.\n\nEin Interessent, der sich selbst bei Ihnen gemeldet hat, sollte nicht ohne klare Grundlage an einen Makler weitergereicht werden. Regeln Sie, wann ein Kontakt als eigener gilt, und dokumentieren Sie Datum und Quelle."
+    },
+    {
+      "type": "text",
+      "heading": "Typische Fehler aus der Praxis vermeiden",
+      "body": "Vier Konstellationen verdienen Aufmerksamkeit. Erstens ein Vertrag, der nur per Telefon zustande kam, obwohl Textform nötig ist. Zweitens eine Vereinbarung, nach der der Käufer mehr trägt als der Auftraggeber. Drittens eine Rechnung an den Käufer, bevor die eigene Zahlung belegt ist. Viertens ein nachträglicher Rabatt an eine Seite, dessen Wirkung auf die andere nicht bedacht wurde.\n\nPrüfen Sie diese Punkte vor der ersten Beurkundung und nicht erst, wenn ein Käufer die Zahlung bestreitet. Für gewerbliche Käufer gelten die Schutzregeln zur Aufteilung nicht, andere rechtliche Grenzen können dennoch bestehen."
+    },
+    {
+      "type": "text",
+      "heading": "Die Vergütung des Vertriebs im Gesamtbild",
+      "body": "Neben klassischen Maklern arbeiten Bauträger mit Vertriebsgesellschaften, Tippgebern oder angestellten Verkäufern. Jede dieser Formen hat eigene vertragliche und teils gewerberechtliche Fragen. Beschreiben Sie vor Abschluss, welche Leistung erbracht wird, wer Vertragspartner ist und wofür gezahlt wird.\n\nWird ein Vertriebspartner als Makler tätig, gelten die beschriebenen Regeln unabhängig von der Bezeichnung, die der Vertrag verwendet. Lassen Sie neue Modelle deshalb vor dem ersten Einsatz prüfen, besonders wenn Zahlungen mehrere Stationen durchlaufen."
+    },
+    {
+      "type": "text",
+      "heading": "Partner sauber führen",
+      "body": "Neben der Provision entscheidet die Organisation: gemeinsamer Bestand, eindeutige Reservierung, nachvollziehbare Herkunft. Mehr dazu im Beitrag [Makler im Neubauvertrieb](/blog/makler-neubauvertrieb-zusammenarbeit). In flatplan.de regeln Rollen im Dashboard, wer was ändert, und ein Änderungsprotokoll hält fest, wann. Das ersetzt keine vertragliche Zuordnung, erleichtert aber den Nachweis. Informationen für [Makler](/branchen/immobilienmakler), [Bauträger](/branchen/bautraeger) und zur [Lead-Generierung](/funktionen/lead-generierung)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Ist eine Maklerprovision beim Neubau zulässig?",
+      "a": "Ja, sie kann vereinbart werden. Bei Verbrauchern als Käufern müssen die Vorgaben der §§ 656c und 656d eingehalten werden."
+    },
+    {
+      "q": "Kann ein Bauträger die Provision ganz auf den Käufer abwälzen?",
+      "a": "Hat der Bauträger den Makler beauftragt und ist der Käufer Verbraucher, muss der Bauträger mindestens in gleicher Höhe verpflichtet bleiben."
+    },
+    {
+      "q": "Gilt das auch für den Eigenvertrieb?",
+      "a": "Die §§ 656a bis 656d regeln Maklerverträge. Verkaufen Sie selbst ohne Makler, stellt sich die Frage der Maklerprovision nicht. Andere Entgelte sollten gesondert geprüft werden."
+    },
+    {
+      "q": "Braucht der Maklervertrag eine Unterschrift?",
+      "a": "§ 656a verlangt Textform. Eine eigenhändige Unterschrift ist dafür nicht zwingend, die Erklärung muss aber dauerhaft lesbar festgehalten sein."
+    }
+  ],
+  "related": [
+    "makler-neubauvertrieb-zusammenarbeit",
+    "bautraegervertrag-ablauf-notar",
+    "vertriebskonzept-neubauprojekt"
+  ],
+  "cta": {
+    "title": "Vertriebspartner mit klarem Bestand",
+    "text": "Zeigen Sie Partnern denselben Status wie Ihrem Team. Wir erklären Ihnen Rollen und Protokoll in flatplan.de."
+  }
+}

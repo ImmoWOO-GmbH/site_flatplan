@@ -1,0 +1,222 @@
+{
+  "slug": "interessentenverwaltung-neubau",
+  "title": "Interessentenverwaltung für Immobilien: Struktur für den Neubauvertrieb",
+  "seoTitle": "Interessentenverwaltung Immobilien im Neubau",
+  "description": "Interessentenverwaltung für Immobilien im Neubau: Datenfelder, Statusstufen, Zuständigkeiten und Löschregeln, damit keine Anfrage liegen bleibt.",
+  "date": "2026-12-22",
+  "category": "Technik",
+  "keyword": "interessentenverwaltung immobilien",
+  "keywords": [
+    "interessentenliste immobilien",
+    "interessentenkartei immobilien",
+    "immobilien interessenten formular",
+    "lead verwaltung bauträger",
+    "crm interessenten neubau"
+  ],
+  "image": "interessentenverwaltung-neubau.webp",
+  "imageAlt": "Laptop mit leerer Tabellenansicht neben Notizblock und Kaffeetasse im Büro",
+  "intro": "Gute Interessentenverwaltung bei Immobilien sorgt dafür, dass jede Anfrage einen Verantwortlichen, einen Stand und einen nächsten Schritt hat. Ohne diese drei Angaben wird aus einer Liste ein Friedhof.\n\nIm Neubau kommt hinzu, dass sich die Verfügbarkeit laufend ändert. Kontakte müssen deshalb mit Wohnungen und Wünschen verknüpft sein.",
+  "takeaways": [
+    "Erfassen Sie nur, was Sie für den nächsten Schritt brauchen.",
+    "Wenige, eindeutig definierte Stufen sind besser als viele Freitexte.",
+    "Jede offene Anfrage hat eine Wiedervorlage mit Datum.",
+    "Einwilligung, Herkunft und Löschfrist gehören zum Datensatz."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Was Interessentenverwaltung bei Immobilien leisten muss",
+      "body": "Sie beantwortet jederzeit: Wer hat angefragt, woher, wofür, was wurde zugesagt und was passiert als Nächstes. Dazu kommt der Rückblick, welche Wohnungen oft angefragt werden.\n\nOb das eine Tabelle oder ein CRM übernimmt, hängt von Menge und Beteiligten ab. Die Anbindung an Systeme behandelt der Beitrag [CRM im Neubauvertrieb](/blog/crm-integration-neubauvertrieb); hier geht es um die Struktur darunter."
+    },
+    {
+      "type": "table",
+      "heading": "Die Datenfelder",
+      "intro": "Ein schlanker Datensatz reicht für den Anfang.",
+      "columns": [
+        "Feld",
+        "Zweck"
+      ],
+      "rows": [
+        [
+          "Name und Kontaktweg",
+          "Antwort"
+        ],
+        [
+          "Herkunft",
+          "Kanalbewertung"
+        ],
+        [
+          "Wohnung oder Suchwunsch",
+          "passende Angebote"
+        ],
+        [
+          "Eigennutzung oder Kapitalanlage",
+          "Unterlagen auswählen"
+        ],
+        [
+          "Status",
+          "Stand im Ablauf"
+        ],
+        [
+          "Verantwortlich",
+          "Zuständigkeit"
+        ],
+        [
+          "Nächster Schritt mit Datum",
+          "Wiedervorlage"
+        ],
+        [
+          "Einwilligungen und Widerspruch",
+          "zulässige Ansprache"
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Statusstufen festlegen",
+      "intro": "Definieren Sie, wann ein Kontakt in die nächste Stufe rückt.",
+      "items": [
+        {
+          "title": "Neu",
+          "text": "Eingegangen, noch nicht beantwortet."
+        },
+        {
+          "title": "In Klärung",
+          "text": "Antwort verschickt, Bedarf wird geklärt."
+        },
+        {
+          "title": "Termin",
+          "text": "Gespräch vereinbart oder durchgeführt."
+        },
+        {
+          "title": "Reserviert",
+          "text": "Reservierung liegt nach Ihren Regeln vor."
+        },
+        {
+          "title": "Abgeschlossen",
+          "text": "Beurkundet oder beendet, mit Grund."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Suchwünsche und vergebene Wohnungen",
+      "body": "Ist die Wunschwohnung reserviert, ist der Kontakt nicht verloren. Halten Sie Zimmerzahl, Geschoss, Budgetrahmen und Zeitplan fest, soweit der Interessent sie nennt. Wird eine passende Einheit frei, finden Sie ihn wieder. Der Beitrag zum [Suchagenten](/blog/suchagent-neubau-nachruecker) zeigt, wie das automatisiert werden kann."
+    },
+    {
+      "type": "compare",
+      "heading": "Liste oder System?",
+      "left": {
+        "title": "Wachsende Tabelle",
+        "items": [
+          "Mehrere Versionen im Umlauf",
+          "Keine Erinnerung an Wiedervorlagen",
+          "Zugriffsrechte grob",
+          "Änderungen kaum nachvollziehbar"
+        ]
+      },
+      "right": {
+        "title": "Gemeinsames System",
+        "items": [
+          "Ein Bestand für alle",
+          "Wiedervorlagen und Status",
+          "Rollen je Nutzer",
+          "Protokoll der Änderungen"
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "heading": "Datenschutz in der Interessentenverwaltung",
+      "body": "Die Verarbeitung braucht eine Rechtsgrundlage nach [Art. 6 DSGVO](https://dsgvo-gesetz.de/art-6-dsgvo/). Für die Bearbeitung einer Anfrage kommt die Durchführung vorvertraglicher Maßnahmen auf Anfrage der Person in Betracht. Für Werbung sind weitere Regeln zu beachten.\n\nNach [Art. 17 DSGVO](https://dsgvo-gesetz.de/art-17-dsgvo/) sind Daten unter den dort genannten Voraussetzungen zu löschen, etwa wenn sie für den Zweck nicht mehr nötig sind, soweit keine Ausnahme greift. Legen Sie deshalb fest, wann ein Kontakt geprüft wird. Keine Rechtsberatung."
+    },
+    {
+      "type": "checklist",
+      "heading": "Wöchentliche Pflege",
+      "items": [
+        "Neue Anfragen ohne Antwort prüfen",
+        "Überfällige Wiedervorlagen erledigen",
+        "Reservierungen vor Fristablauf ansprechen",
+        "Doppelte Kontakte zusammenführen",
+        "Abgelehnte Kontakte mit Grund schließen",
+        "Widersprüche und Löschanfragen bearbeiten"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Ein Grund für jedes Ende",
+      "body": "Halten Sie beim Schließen einen Grund fest: Preis, Lage, Grundriss, Finanzierung oder keine Rückmeldung. Nach einigen Wochen erkennen Sie Muster, die Sie in Unterlagen und Angebot berücksichtigen können."
+    },
+    {
+      "type": "text",
+      "heading": "Alle Eingänge an einer Stelle bündeln",
+      "body": "Anfragen kommen über Website, Portale, Telefon, E-Mail, Bauschild und Partner. Solange jede Quelle ihr eigenes Postfach hat, gehen Kontakte unter. Legen Sie fest, dass jeder Eingang am selben Tag in den Bestand übertragen wird, automatisch oder von Hand.\n\nFür Telefonanrufe hilft ein kurzes Raster: Name, Rückrufweg, Interesse, Quelle, vereinbarte Aktion. Mehr muss beim ersten Gespräch selten abgefragt werden.\n\nPrüfen Sie bei Portalanfragen, ob die Angaben vollständig übernommen werden. Die Herkunft sollte erhalten bleiben, sonst lässt sich später nicht beurteilen, welche Kanäle Käufer bringen."
+    },
+    {
+      "type": "text",
+      "heading": "Dubletten und Haushalte",
+      "body": "Dieselbe Person fragt oft mehrfach an, mit privater und dienstlicher Adresse, oder beide Partner melden sich getrennt. Ohne Abgleich erhalten sie doppelte Nachrichten oder widersprüchliche Auskünfte.\n\nFühren Sie zusammengehörige Kontakte in einem Vorgang, aber halten Sie Einwilligungen je Person getrennt. Eine Zustimmung einer Person gilt nicht ohne Weiteres für die andere.\n\nLegen Sie fest, welche Angabe als führend gilt, und notieren Sie beim Zusammenführen, was übernommen wurde. So bleibt die Historie verständlich."
+    },
+    {
+      "type": "text",
+      "heading": "Zugriffe und Vertretung regeln",
+      "body": "Nicht jeder braucht alle Daten. Die Projektleitung sieht den Gesamtstand, ein externer Partner nur seine eigenen Kontakte, das Marketing Auswertungen ohne unnötige Personendaten. Wer das Unternehmen verlässt, verliert den Zugang sofort.\n\nBestimmen Sie für jeden Verantwortlichen eine Vertretung. Offene Wiedervorlagen müssen im Urlaub sichtbar bleiben. Bei externen Dienstleistern, die Daten in Ihrem Auftrag verarbeiten, klären Sie die vertragliche Grundlage.\n\nPrüfen Sie außerdem, ob Exporte als Datei nötig sind. Jede lose Liste auf einem Rechner ist eine weitere Kopie, die gepflegt und gelöscht werden muss."
+    },
+    {
+      "type": "text",
+      "heading": "Auswerten, ohne die Daten zu überdehnen",
+      "body": "Aus dem Bestand lassen sich einfache Fragen beantworten: Wie viele Anfragen sind unbeantwortet? Welche Wohnungstypen werden häufig genannt? An welcher Stufe enden die meisten Vorgänge? Dafür reichen zusammengefasste Zahlen ohne Namen.\n\nVermeiden Sie Bewertungen über Personen, die Sie nicht begründen können. Eine Notiz wie „wirkt nicht solvent“ hat in einem Datensatz nichts verloren. Schreiben Sie sachlich, was besprochen wurde, und bedenken Sie, dass betroffene Personen Auskunft über gespeicherte Daten verlangen können."
+    },
+    {
+      "type": "text",
+      "heading": "In kleinen Schritten einführen",
+      "body": "Stellen Sie nicht alles auf einmal um. Beginnen Sie mit den offenen Vorgängen, legen Sie Status und Verantwortliche fest und vereinbaren Sie den wöchentlichen Pflegetermin. Alte Kontakte übernehmen Sie nur, wenn dafür eine Grundlage besteht.\n\nNach einigen Wochen prüfen Sie, welche Felder leer bleiben. Diese können meist entfallen. Fehlt dagegen eine Angabe immer wieder, ergänzen Sie sie im Formular."
+    },
+    {
+      "type": "text",
+      "heading": "Die Verwaltung zum Projektende",
+      "body": "Nach dem letzten Verkauf bleibt ein Bestand an Kontakten zurück. Entscheiden Sie bewusst, was damit geschieht. Unterlagen zu Käufern unterliegen anderen Aufbewahrungsgründen als Anfragen, aus denen nichts geworden ist.\n\nWollen Sie Interessenten über ein Folgeprojekt informieren, prüfen Sie, ob dafür eine Einwilligung vorliegt. Fehlt sie, gehört der Kontakt nicht in den nächsten Verteiler. Dokumentieren Sie die Löschung oder Sperrung und vergessen Sie dabei Exporte, Postfächer und Partnerlisten nicht. Halten Sie außerdem fest, was beim nächsten Projekt anders laufen soll."
+    },
+    {
+      "type": "text",
+      "heading": "Anfragen an der Wohnung erfassen",
+      "body": "Je mehr ein Formular schon mitbringt, desto weniger müssen Sie nachfragen. flatplan.de übernimmt die Wohnungsnummer in die Anfrage, versendet das Exposé nach Double-Opt-in und bietet optional die Anbindung an onOffice, Propstack oder Flowfact sowie Webhooks. Details zu [Lead-Generierung](/funktionen/lead-generierung), [Integrationen](/funktionen/integrationen), [Exposé](/funktionen/pdf-expose) und [Maklerbetrieb](/branchen/immobilienmakler)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Reicht eine Excel-Liste für Interessenten?",
+      "a": "Bei wenigen Einheiten und einer verantwortlichen Person kann das genügen. Sobald mehrere parallel arbeiten, werden Rechte und Versionen zum Problem."
+    },
+    {
+      "q": "Welche Angaben darf ich im Formular verlangen?",
+      "a": "Nur, was für den Zweck erforderlich ist. Weitere Angaben sollten freiwillig und erkennbar sein."
+    },
+    {
+      "q": "Wie lange darf ich Interessentendaten speichern?",
+      "a": "Eine pauschale Frist lässt sich nicht nennen. Sie richtet sich nach Zweck, Einwilligung und gesetzlichen Pflichten. Legen Sie ein Löschkonzept fest."
+    },
+    {
+      "q": "Was ist der Unterschied zur Warteliste?",
+      "a": "Die Warteliste sammelt Vormerkungen vor oder neben dem Verkauf. Die Verwaltung bildet den gesamten Weg jedes Kontakts ab."
+    },
+    {
+      "q": "Wer sollte die Verwaltung verantworten?",
+      "a": "Eine benannte Person im Vertrieb. Sie legt Felder und Status fest, prüft offene Vorgänge und sorgt dafür, dass Löschungen und Widersprüche umgesetzt werden."
+    },
+    {
+      "q": "Was gehört in die Gesprächsnotiz?",
+      "a": "Datum, Anliegen, gegebene Zusagen und der vereinbarte nächste Schritt."
+    }
+  ],
+  "related": [
+    "crm-integration-neubauvertrieb",
+    "suchagent-neubau-nachruecker",
+    "lead-qualitaet-verdoppeln"
+  ],
+  "cta": {
+    "title": "Anfragen mit Wohnungsnummer",
+    "text": "Lassen Sie Anfragen strukturiert ankommen und übergeben Sie sie an Ihr CRM. Wir zeigen die Strecke."
+  }
+}

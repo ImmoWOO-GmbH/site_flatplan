@@ -1,0 +1,185 @@
+{
+  "slug": "geldwaeschegesetz-bautraeger",
+  "title": "Geldwäschegesetz Bauträger: Pflichten im Verkauf einordnen",
+  "seoTitle": "Geldwäschegesetz: was Bauträger prüfen",
+  "description": "Geldwäschegesetz für Bauträger: Einordnung als Verpflichteter, Barzahlungsverbot, Identifizierung, Verdachtsmeldung und ein Ablauf für den Vertrieb.",
+  "date": "2027-01-01",
+  "category": "Recht",
+  "keyword": "geldwäschegesetz bauträger",
+  "keywords": [
+    "bauträger geldwäschegesetz",
+    "gwg immobilienverkauf",
+    "barzahlungsverbot immobilien",
+    "identifizierung käufer"
+  ],
+  "image": "geldwaeschegesetz-bautraeger.webp",
+  "imageAlt": "Geordnete Aktenordner und ein Schreibtisch in einem ruhigen Büro",
+  "intro": "Beim Geldwäschegesetz ist für Bauträger zuerst die Einordnung zu klären: Wer eigene Wohnungen verkauft, ist kein Immobilienmakler, kann aber unter andere Kategorien fallen. Pauschale Antworten führen hier leicht in die Irre.\n\nDieser Überblick fasst ausgewählte Vorschriften zusammen und zeigt, wie Sie das Thema im Vertrieb organisieren. Er ist keine Rechtsberatung und ersetzt nicht die Prüfung Ihres Unternehmens.",
+  "takeaways": [
+    "Immobilienmakler sind ausdrücklich Verpflichtete, Güterhändler ebenfalls; die Einordnung des Bauträgers ist zu prüfen.",
+    "Beim Kauf inländischer Immobilien sind Bargeld, Kryptowerte, Gold, Platin und Edelsteine als Gegenleistung ausgeschlossen.",
+    "Der Zahlungsnachweis läuft gegenüber dem Notar.",
+    "Zuständigkeit, Unterlagen und Eskalationsweg sollten vor dem ersten Verkauf feststehen."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Geldwäschegesetz und Bauträger: die Einordnung",
+      "body": "Wer verpflichtet ist, regelt [§ 2 GwG](https://www.gesetze-im-internet.de/gwg_2017/__2.html). Genannt sind unter anderem Immobilienmakler und Güterhändler. Immobilienmakler ist nach [§ 1 GwG](https://www.gesetze-im-internet.de/gwg_2017/__1.html), wer gewerblich den Abschluss von Verträgen über Grundstücke oder Räume vermittelt. Güterhändler ist, wer gewerblich Güter veräußert, unabhängig davon, in wessen Namen oder auf wessen Rechnung.\n\nOb und in welcher Eigenschaft Ihr Unternehmen erfasst ist, hängt von Gesellschaftsstruktur und Tätigkeit ab. Verkauft zum Beispiel eine Schwestergesellschaft für die Projektgesellschaft, kann sich die Frage der Vermittlung stellen. Lassen Sie das schriftlich einordnen und klären Sie, welche Aufsichtsbehörde zuständig ist."
+    },
+    {
+      "type": "table",
+      "heading": "Wer in der Kette was tut",
+      "intro": "Die Übersicht ist vereinfacht und ersetzt nicht den Gesetzestext.",
+      "columns": [
+        "Beteiligter",
+        "Bezug zum GwG"
+      ],
+      "rows": [
+        [
+          "Immobilienmakler",
+          "Sorgfaltspflichten bei der Vermittlung von Kaufverträgen"
+        ],
+        [
+          "Bauträger",
+          "eigene Einordnung prüfen, Barzahlungsverbot in jedem Kaufvertrag beachten"
+        ],
+        [
+          "Notar",
+          "prüft die Schlüssigkeit der Zahlungsnachweise vor dem Eintragungsantrag"
+        ],
+        [
+          "Kreditinstitute",
+          "selbst Verpflichtete, Zahlungsbestätigungen dienen als Nachweis"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Barzahlungsverbot beim Immobilienerwerb",
+      "body": "[§ 16a GwG](https://www.gesetze-im-internet.de/gwg_2017/__16a.html) bestimmt: Beim Kauf oder Tausch inländischer Immobilien darf die Gegenleistung nicht mit Bargeld, Kryptowerten, Gold, Platin oder Edelsteinen bewirkt werden. Die Beteiligten müssen gegenüber dem Notar nachweisen, dass anders gezahlt wurde; als Nachweis eignen sich insbesondere Bestätigungen beteiligter Kreditinstitute.\n\nFür den Bauträger mit Ratenzahlung nach Baufortschritt bedeutet das: Zahlungen je Rate nachvollziehbar zuordnen und Belege aufbewahren. Nehmen Sie auch für Sonderwünsche oder Stellplätze, die Teil des Erwerbs sind, keine Barbeträge an. Der Zahlungsrahmen selbst folgt dem [MaBV-Ratenplan](/blog/mabv-ratenplan-erklaert)."
+    },
+    {
+      "type": "list",
+      "heading": "Allgemeine Sorgfaltspflichten im Überblick",
+      "intro": "Soweit Sie verpflichtet sind und ein gesetzlicher Anlass besteht, nennt [§ 10 GwG](https://www.gesetze-im-internet.de/gwg_2017/__10.html) insbesondere folgende Schritte. Wann sie auslösen, unterscheidet sich je nach Verpflichtetengruppe.",
+      "items": [
+        "Vertragspartner und auftretende Personen identifizieren",
+        "klären, ob für einen wirtschaftlich Berechtigten gehandelt wird",
+        "Informationen über Zweck und Art der Geschäftsbeziehung einholen",
+        "prüfen, ob eine politisch exponierte Person beteiligt ist",
+        "die Beziehung fortlaufend überwachen und Angaben aktuell halten"
+      ],
+      "ordered": false
+    },
+    {
+      "type": "text",
+      "heading": "Identifizierung und Aufzeichnung",
+      "body": "Welche Angaben zur Identifizierung erhoben werden, steht in [§ 11 GwG](https://www.gesetze-im-internet.de/gwg_2017/__11.html): bei natürlichen Personen unter anderem Name, Geburtsort, Geburtsdatum, Staatsangehörigkeit und Anschrift, bei Gesellschaften unter anderem Firma, Rechtsform, Registernummer, Sitz und Vertreter. Für Makler gilt ein eigener Zeitpunkt: sobald ein ernsthaftes Interesse besteht und die Parteien hinreichend bestimmt sind.\n\n[§ 8 GwG](https://www.gesetze-im-internet.de/gwg_2017/__8.html) regelt Aufzeichnung und Aufbewahrung. Legen Sie Ablage, Zugriff und Löschung fest, statt Ausweiskopien in E-Mail-Verläufen zu sammeln."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Verdachtsfälle",
+      "body": "Liegen Tatsachen vor, die auf die in [§ 43 GwG](https://www.gesetze-im-internet.de/gwg_2017/__43.html) genannten Sachverhalte hindeuten, muss ein Verpflichteter unverzüglich an die Zentralstelle für Finanztransaktionsuntersuchungen melden, unabhängig vom Betrag. Legen Sie fest, wer intern entscheidet, und lassen Sie sich im Zweifel sofort beraten."
+    },
+    {
+      "type": "steps",
+      "heading": "Geldwäschegesetz für Bauträger im Vertrieb organisieren",
+      "intro": "Ein schlanker Ablauf, den alle Beteiligten kennen.",
+      "items": [
+        {
+          "title": "Einordnung dokumentieren",
+          "text": "Ergebnis der rechtlichen Prüfung mit Datum festhalten."
+        },
+        {
+          "title": "Verantwortung benennen",
+          "text": "Eine Person mit Vertretung, bei Verpflichtung einschließlich Leitungsebene."
+        },
+        {
+          "title": "Risiko bewerten",
+          "text": "Typische Konstellationen wie Auslandsbezug oder verschachtelte Gesellschaften beschreiben."
+        },
+        {
+          "title": "Unterlagen definieren",
+          "text": "Was wird wann erhoben, und wo liegt es?"
+        },
+        {
+          "title": "Team schulen",
+          "text": "Auffälligkeiten erkennen und Eskalationsweg nutzen."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "heading": "Fragen vor dem Vertriebsstart",
+      "items": [
+        "Ist die Einordnung des Unternehmens geklärt?",
+        "Ist geregelt, wer für vermittelnde Partner prüft?",
+        "Schließen Vertrag und Unterlagen Barzahlung aus?",
+        "Gibt es einen Weg für Käufergesellschaften und wirtschaftlich Berechtigte?",
+        "Sind Aufbewahrung und Zugriff festgelegt?"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Güterhändler: Schwellen und Besonderheiten",
+      "body": "Für Güterhändler knüpft das Gesetz die allgemeinen Sorgfaltspflichten und das Risikomanagement in [§ 4](https://www.gesetze-im-internet.de/gwg_2017/__4.html) und [§ 10](https://www.gesetze-im-internet.de/gwg_2017/__10.html) an bestimmte Transaktionen, vor allem an Barzahlungen ab gesetzlich genannten Beträgen oder an Kunstgegenstände. Daraus folgt nicht, dass das Thema für Sie erledigt wäre: Weitere Anlässe, insbesondere Verdachtsmomente, bestehen daneben, und die Frage der Einordnung muss zuerst beantwortet sein.\n\nFragen Sie die Beratung deshalb gezielt: Sind wir Güterhändler im Sinne des Gesetzes? Welche Pflichten treffen uns ohne Bargeldannahme? Gibt es Anzeigen, Registrierungen oder Vorgaben der Aufsicht, die wir beachten müssen?"
+    },
+    {
+      "type": "text",
+      "heading": "Zusammenarbeit mit Notar und Banken",
+      "body": "Der Notar stellt den Antrag auf Eigentumsumschreibung erst, wenn die Voraussetzungen des § 16a erfüllt sind. Fehlen Zahlungsnachweise, verzögert das den Vollzug. Informieren Sie Käufer deshalb früh, dass sie Überweisungen belegen müssen, und sorgen Sie dafür, dass Ihre Buchhaltung Bestätigungen je Vertrag liefern kann.\n\nOrdnen Sie jedem Zahlungseingang Wohnung, Rate und Zahler zu. Zahlt eine andere Person oder Gesellschaft als die im Vertrag genannte, klären Sie den Grund und dokumentieren Sie ihn, bevor Sie zur Tagesordnung übergehen."
+    },
+    {
+      "type": "text",
+      "heading": "Käufergesellschaften und Vertreter",
+      "body": "Kauft eine Gesellschaft, reicht der Name auf dem Reservierungsformular nicht. Fragen Sie früh nach Registerauszug, Vertretungsberechtigung und den dahinterstehenden Personen. Treten Vertreter auf, sollte die Vollmacht vorliegen. Je früher diese Unterlagen angefragt werden, desto weniger hängt der Notartermin davon ab.\n\nErklären Sie Interessenten sachlich, warum Sie fragen. Eine einheitliche, vorab mitgeteilte Liste wirkt weniger wie Misstrauen als Einzelnachfragen kurz vor der Beurkundung."
+    },
+    {
+      "type": "text",
+      "heading": "Dokumentation, die einer Nachfrage standhält",
+      "body": "Ein Vermerk sollte auch Monate später verständlich sein: Was wurde geprüft, von wem, wann, anhand welcher Unterlagen und mit welchem Ergebnis? Das gilt auch für das Ergebnis, dass nichts auffällig war oder eine Pflicht nicht bestand.\n\nÜberprüfen Sie die Einordnung erneut, wenn sich die Gesellschaftsstruktur ändert, ein neuer Vertriebsweg hinzukommt oder Sie erstmals für Dritte verkaufen. Gesetze und Auslegungshinweise ändern sich ebenfalls. Ein jährlicher Termin im Kalender ist ein einfacher Anlass, die eigene Regelung nachzulesen. Die verlinkten Paragrafen geben den Stand der jeweiligen Seite wieder; für Ihren Fall zählt die fachkundige Prüfung. Informationen zu den Abläufen im Verkauf finden Sie auch unter [Neubauvertrieb](/use-cases/neubauvertrieb)."
+    },
+    {
+      "type": "text",
+      "heading": "Abgrenzung zum Vertriebswerkzeug",
+      "body": "Eine Vertriebsplattform ersetzt keine Geldwäscheprüfung. flatplan.de verwaltet Wohnungsstatus und Anfragen mit Wohnungsnummer, mit Rollen, Änderungsprotokoll und Zwei-Faktor-Anmeldung; eine Identitätsprüfung nach dem GwG gehört nicht dazu. Mehr zu den Funktionen unter [Features](/features), zur Anbindung Ihres CRM unter [Integrationen](/funktionen/integrationen). Für Vertriebspartner siehe [Bauträger](/branchen/bautraeger) und den Beitrag zur [Zusammenarbeit mit Maklern](/blog/makler-neubauvertrieb-zusammenarbeit)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Gilt das Geldwäschegesetz für jeden Bauträger gleich?",
+      "a": "Nein. Einordnung und Umfang der Pflichten hängen von Tätigkeit und Konstellation ab. Lassen Sie Ihr Unternehmen konkret prüfen."
+    },
+    {
+      "q": "Darf eine Reservierungsgebühr bar bezahlt werden?",
+      "a": "Vermeiden Sie das. Ob eine Gebühr Teil der Gegenleistung wird und ob sie überhaupt wirksam vereinbart werden kann, sollte rechtlich geprüft werden."
+    },
+    {
+      "q": "Wer prüft, wenn ein Makler verkauft?",
+      "a": "Der Makler hat eigene Pflichten. Ob daneben Pflichten des Bauträgers bestehen, ist gesondert zu klären; ein Makler nimmt sie nicht automatisch ab."
+    },
+    {
+      "q": "Reicht eine Ausweiskopie?",
+      "a": "Die Identifizierung umfasst Erhebung und Überprüfung der Angaben, je nach Fall auch wirtschaftlich Berechtigte. Eine abgelegte Kopie allein genügt dafür nicht zwingend."
+    },
+    {
+      "q": "Darf der Käufer in Raten per Überweisung zahlen?",
+      "a": "Ja, das Verbot richtet sich gegen Bargeld und die weiteren genannten Mittel als Gegenleistung. Die Zahlungen sollten je Rate belegbar sein."
+    },
+    {
+      "q": "Wer ist intern zuständig?",
+      "a": "Legen Sie eine benannte Person mit Vertretung fest. Bei Verpflichteten mit Risikomanagement ist zusätzlich ein Mitglied der Leitungsebene zu benennen."
+    }
+  ],
+  "related": [
+    "bautraegervertrag-ablauf-notar",
+    "mabv-ratenplan-erklaert",
+    "finanzierungsbestaetigung-kaeufer-neubau"
+  ],
+  "cta": {
+    "title": "Vorgänge je Wohnung nachvollziehbar führen",
+    "text": "Sehen Sie Status, Rollen und Änderungsprotokoll in der Demo."
+  }
+}

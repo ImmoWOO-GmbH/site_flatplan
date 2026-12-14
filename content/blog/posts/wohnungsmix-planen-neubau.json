@@ -1,0 +1,237 @@
+{
+  "slug": "wohnungsmix-planen-neubau",
+  "title": "Wohnungsmix planen: Vertriebsrisiko vor dem Bauantrag senken",
+  "seoTitle": "Wohnungsmix planen aus Vertriebssicht",
+  "description": "Wohnungsmix planen aus Vertriebssicht: Zielgruppen, Gesamtpreise, Grundrissvarianten und Prüfschritte, die vor dem Bauantrag geklärt sein sollten.",
+  "date": "2026-12-30",
+  "category": "Finanzierung",
+  "keyword": "wohnungsmix planen",
+  "keywords": [
+    "wohnungsmix neubau",
+    "wohnungsgrößen planen",
+    "absatzrisiko bauträger",
+    "grundrissmix projektentwicklung"
+  ],
+  "image": "wohnungsmix-planen-neubau.webp",
+  "imageAlt": "Mehrere Grundrisspläne unterschiedlicher Wohnungsgrößen nebeneinander auf einem Planungstisch",
+  "intro": "Wer den Wohnungsmix planen will, entscheidet lange vor der ersten Anzeige, wie gut sich ein Projekt verkaufen lässt. Ist die Teilung genehmigt und der Rohbau begonnen, wird jede Korrektur aufwendig oder unmöglich.\n\nDer Mix ist deshalb keine reine Flächenoptimierung. Er muss zu Käufergruppen passen, die es am Standort gibt, zu Beträgen, die diese finanzieren können, und zu den Anforderungen Ihrer Bank.",
+  "takeaways": [
+    "Gerechnet wird in Gesamtpreisen je Einheit, nicht nur in Quadratmeterpreisen.",
+    "Viele gleiche Wohnungen erhöhen das Risiko, dass sie sich gegenseitig Konkurrenz machen.",
+    "Zusammenlegbare oder teilbare Einheiten schaffen Spielraum, müssen aber früh geplant werden.",
+    "Annahmen zur Nachfrage gehören dokumentiert und vor dem Bauantrag überprüft."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Wohnungsmix planen beginnt bei den Käufern",
+      "body": "Beschreiben Sie zwei bis drei Gruppen, die am Standort realistisch kaufen: etwa Paare ohne Kinder, Familien, Ältere, die sich verkleinern, oder Kapitalanleger. Notieren Sie je Gruppe Zimmerzahl, Größenspanne, wichtige Merkmale und Finanzierungsweg.\n\nQuellen dafür sind Daten der Gemeinde, Gutachterausschüsse, die Nachfrage aus eigenen früheren Projekten und Gespräche mit ortskundigen Vermittlern. Angebotsportale zeigen, was inseriert ist, nicht zu welchem Preis tatsächlich verkauft wurde."
+    },
+    {
+      "type": "table",
+      "heading": "Beispiel für eine Mixbetrachtung",
+      "intro": "Beispiel: Ein Haus mit 24 Einheiten. Die Werte dienen nur zur Veranschaulichung der Methode.",
+      "columns": [
+        "Typ",
+        "Anzahl",
+        "Zielgruppe",
+        "Kritische Frage"
+      ],
+      "rows": [
+        [
+          "2 Zimmer",
+          "8",
+          "Anleger, Alleinlebende",
+          "Gibt es genug Nachfrage für acht gleiche?"
+        ],
+        [
+          "3 Zimmer",
+          "10",
+          "Paare, kleine Familien",
+          "Ist der Gesamtpreis finanzierbar?"
+        ],
+        [
+          "4 Zimmer",
+          "4",
+          "Familien",
+          "Reichen Stauraum und Außenfläche?"
+        ],
+        [
+          "Penthouse",
+          "2",
+          "zahlungskräftige Käufer",
+          "Wie viele Interessenten gibt es überhaupt?"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Gesamtpreis schlägt Quadratmeterpreis",
+      "body": "Käufer und ihre Banken entscheiden über einen Gesamtbetrag. Eine große Wohnung mit moderatem Quadratmeterpreis kann trotzdem außerhalb der Reichweite der Zielgruppe liegen. Rechnen Sie je Typ den voraussichtlichen Gesamtpreis einschließlich eines verpflichtenden Stellplatzes und prüfen Sie ihn gegen die Möglichkeiten der Käufer.\n\nEin kompakter, gut geschnittener Grundriss hilft oft mehr als ein Nachlass später. Zur Preisbildung im Detail siehe [Preisstrategie im Neubau](/blog/preisstrategie-neubau), zur Anrechnung von Außenflächen den Beitrag zur [Wohnfläche von Balkonen](/blog/wohnflaeche-balkon-neubau)."
+    },
+    {
+      "type": "cards",
+      "heading": "Vier Stellschrauben mit Vertriebswirkung",
+      "items": [
+        {
+          "title": "Schnitt",
+          "text": "Stellflächen, Abstellraum und getrennte Zimmer beeinflussen, ob eine kleine Fläche funktioniert."
+        },
+        {
+          "title": "Ausrichtung",
+          "text": "Einheiten mit ungünstigem Licht sollten nicht gehäuft in einem Typ liegen."
+        },
+        {
+          "title": "Außenfläche",
+          "text": "Balkon, Terrasse oder Gartenanteil unterscheiden sonst ähnliche Wohnungen."
+        },
+        {
+          "title": "Flexibilität",
+          "text": "Vorbereitete Durchbrüche oder Zusammenlegungen erlauben Anpassungen, soweit Statik, Genehmigung und Teilung das zulassen."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Wohnungsmix planen: Prüfung vor dem Bauantrag",
+      "intro": "Binden Sie den Vertrieb ein, bevor die Planung festliegt.",
+      "items": [
+        {
+          "title": "Annahmen aufschreiben",
+          "text": "Zielgruppen, Preisgrenzen und erwartete Absatzreihenfolge."
+        },
+        {
+          "title": "Grundrisse gegenlesen",
+          "text": "Vertrieb oder Vermittler prüfen jeden Typ aus Käufersicht."
+        },
+        {
+          "title": "Klumpen erkennen",
+          "text": "Gleiche Typen mit gleicher Schwäche markieren und variieren."
+        },
+        {
+          "title": "Varianten rechnen",
+          "text": "Mindestens eine Alternative mit anderem Mix kalkulieren."
+        },
+        {
+          "title": "Finanzierer einbeziehen",
+          "text": "Vorvermarktungsanforderungen und deren Bezugsgröße klären."
+        },
+        {
+          "title": "Nachfrage testen",
+          "text": "Vor dem Start Interessenten sammeln und deren Wunschtypen erfassen."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Die Quote hängt am Mix",
+      "body": "Banken formulieren Vorverkaufsanforderungen unterschiedlich, etwa nach Einheiten, Fläche oder Erlös. Je nach Bezugsgröße zählt eine verkaufte große Wohnung anders als eine kleine. Klären Sie das, bevor Sie den Mix festlegen."
+    },
+    {
+      "type": "compare",
+      "heading": "Flächenoptimiert oder absatzorientiert",
+      "left": {
+        "title": "Nur nach Fläche",
+        "items": [
+          "Maximale Zahl gleicher Grundrisse",
+          "Preise ergeben sich am Ende",
+          "Schwache Lagen im Haus werden übersehen"
+        ]
+      },
+      "right": {
+        "title": "Mit Vertriebsblick",
+        "items": [
+          "Gestaffelte Typen für benannte Gruppen",
+          "Gesamtpreise je Typ geprüft",
+          "Schwierige Einheiten bekommen ein eigenes Argument"
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "heading": "Nachfrage während der Vermarktung lesen",
+      "body": "Vergleichen Sie nach dem Start Aufrufe, Vormerkungen, Anfragen und Reservierungen je Wohnungstyp. Viel Interesse ohne Reservierung deutet eher auf Preis oder Finanzierung, wenig Interesse eher auf Typ, Lage im Haus oder Darstellung.\n\nflatplan.de bietet Filter und Merkliste, Anfragen mit Wohnungsnummer und eine Warteliste, die solche Signale je Einheit sichtbar machen können. Mehr unter [Projektentwicklung](/branchen/projektentwicklung) und [Lead-Generierung](/funktionen/lead-generierung). Wie sich die Planung in den Ablauf einfügt, zeigt [Vertriebsplanung in der Projektentwicklung](/blog/projektentwicklung-vertriebsplanung)."
+    },
+    {
+      "type": "checklist",
+      "heading": "Ist der Mix entscheidungsreif?",
+      "items": [
+        "Jeder Typ hat eine benannte Zielgruppe",
+        "Gesamtpreise sind mit der Kalkulation abgeglichen",
+        "Stellplätze und Abstellräume sind zugeordnet",
+        "Anforderungen der Finanzierung sind bekannt",
+        "Mindestens eine Alternative wurde gerechnet",
+        "Offene Annahmen sind mit Prüftermin notiert"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Gebäudeplan und Verkaufsreihenfolge",
+      "body": "Nicht nur die Typen zählen, sondern wo sie liegen. Liegen alle günstigen Einheiten im Erdgeschoss zur Straße, bleiben dort womöglich Wohnungen übrig. Liegen alle großen oben, hängt ein großer Teil des Erlöses an wenigen Käufern.\n\nMarkieren Sie im Geschossplan für jede Einheit Ausrichtung, Aussicht, Lärm, Einsehbarkeit und Weg zum Aufzug. Dann sehen Sie, ob Nachteile gehäuft in einem Segment auftreten. Manches lässt sich im Entwurf beheben, etwa durch einen getauschten Grundriss oder eine andere Lage des Balkons."
+    },
+    {
+      "type": "text",
+      "heading": "Anleger und Eigennutzer im selben Haus",
+      "body": "Ein gemischter Käuferkreis verteilt das Risiko, stellt aber unterschiedliche Anforderungen. Eigennutzer achten auf Alltagstauglichkeit und Individualisierung, Anleger auf Vermietbarkeit und Gesamtaufwand. Planen Sie, welche Typen sich eher an welche Gruppe richten, ohne jemanden auszuschließen.\n\nSehr viele Sonderwünsche passen nicht zu jedem Typ und Zeitplan. Legen Sie fest, bis zu welchem Bauzeitpunkt Änderungen möglich sind. Mehr dazu im Beitrag zu [Sonderwünschen im Neubau](/blog/sonderwuensche-neubau)."
+    },
+    {
+      "type": "list",
+      "heading": "Warnzeichen im Entwurf",
+      "intro": "Jeder Punkt ist ein Anlass, den Mix noch einmal zu besprechen.",
+      "items": [
+        "Ein Typ macht den weit überwiegenden Teil der Einheiten aus.",
+        "Zimmer sind nur mit Mühe möblierbar.",
+        "Der Gesamtpreis einer Gruppe liegt über dem, was Vergleichsangebote am Ort zeigen.",
+        "Stellplätze reichen für die Zielgruppe nicht oder sind zu teuer.",
+        "Niemand kann erklären, wer eine bestimmte Einheit kaufen soll."
+      ],
+      "ordered": false
+    },
+    {
+      "type": "text",
+      "heading": "Annahmen mit Belegen versehen",
+      "body": "Führen Sie ein einfaches Blatt mit drei Spalten: Annahme, Beleg und Prüftermin. Unter Annahme steht etwa, dass Familien im Ort vier Zimmer suchen. Unter Beleg steht, woher Sie das wissen. Bleibt diese Spalte leer, ist es eine Vermutung, und sie sollte auch so heißen.\n\nDiese Übersicht hilft in Gesprächen mit Gesellschaftern und Bank, weil sie zeigt, worauf die Planung beruht. Sie schützt außerdem vor nachträglichem Schönreden: Zeigt sich beim Vertrieb, dass ein Typ nicht läuft, lässt sich prüfen, welche Annahme falsch war. Die Erkenntnis fließt in das nächste Projekt ein, statt in Erinnerungen verloren zu gehen. Wie Grundrisse Interessenten verständlich gezeigt werden, ist auf der Seite zu [3D-Grundrissen](/funktionen/3d-grundrisse) beschrieben."
+    },
+    {
+      "type": "text",
+      "heading": "Wenn sich der Markt ändert",
+      "body": "Zwischen Planung und Vertriebsende liegen oft Jahre. Zinsen, Förderbedingungen und Nachfrage können sich verschieben. Prüfen Sie den Mix deshalb an festen Punkten erneut: vor dem Bauantrag, vor dem Vertriebsstart und vor Ausbaugewerken, die Grundrisse festlegen. Änderungen nach ersten Verkäufen berühren unter Umständen Teilungserklärung und Verträge und gehören mit dem Notar besprochen."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Welcher Wohnungsmix ist der beste?",
+      "a": "Es gibt keinen allgemeingültigen. Er ergibt sich aus Standort, Baurecht, Zielgruppen, Preisniveau und Finanzierung."
+    },
+    {
+      "q": "Sind kleine Wohnungen immer leichter zu verkaufen?",
+      "a": "Nein. Sie haben niedrigere Gesamtpreise, aber auch eine eigene Käufergruppe. Viele ähnliche Einheiten konkurrieren miteinander."
+    },
+    {
+      "q": "Wann sollte der Vertrieb beteiligt werden?",
+      "a": "In der Vorplanung, solange Grundrisse und Teilung noch ohne großen Aufwand geändert werden können."
+    },
+    {
+      "q": "Wie geht man mit schwachen Einheiten um?",
+      "a": "Früh erkennen, Schnitt oder Außenfläche verbessern, den Preis ehrlich ansetzen und eine passende Zielgruppe benennen."
+    },
+    {
+      "q": "Lohnen sich zusammenlegbare Wohnungen?",
+      "a": "Sie schaffen Spielraum, verursachen aber Planungsaufwand. Sinnvoll sind sie nur, wenn Statik, Leitungen, Genehmigung und Teilung von Anfang an darauf ausgelegt sind."
+    },
+    {
+      "q": "Wie viele Grundrisstypen sind sinnvoll?",
+      "a": "Jeder zusätzliche Typ erhöht Planungs- und Erklärungsaufwand, zu wenige begrenzen die Zielgruppen. Entscheiden Sie anhand der benannten Käufergruppen."
+    }
+  ],
+  "related": [
+    "projektentwicklung-vertriebsplanung",
+    "preisstrategie-neubau",
+    "vorverkaufsquote-steigern"
+  ],
+  "cta": {
+    "title": "Nachfrage je Wohnungstyp sehen",
+    "text": "Lassen Sie sich zeigen, wie Anfragen und Status je Einheit zusammenlaufen."
+  }
+}

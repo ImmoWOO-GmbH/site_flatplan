@@ -1,0 +1,217 @@
+{
+  "slug": "eigenvertrieb-oder-makler-bautraeger",
+  "title": "Bauträger Vertrieb: Eigenvertrieb oder externer Vertriebspartner?",
+  "seoTitle": "Bauträger Vertrieb: selbst oder mit Partner?",
+  "description": "Bauträger Vertrieb selbst aufbauen oder an Makler vergeben? Kriterien, Mischmodelle und eine Checkliste, mit der Sie die Entscheidung je Projekt treffen.",
+  "date": "2026-12-25",
+  "category": "Vertrieb",
+  "keyword": "bauträger vertrieb",
+  "keywords": [
+    "eigenvertrieb bauträger",
+    "vertriebspartner bauträger",
+    "externer vertrieb neubau",
+    "vertriebsmodell neubau"
+  ],
+  "image": "eigenvertrieb-oder-makler-bautraeger.webp",
+  "imageAlt": "Heller Besprechungsraum eines Projektentwicklers mit Gebäudemodell und ausgebreiteten Grundrissen",
+  "intro": "Die Frage, wie der Bauträger Vertrieb organisiert, wird oft nebenbei beantwortet: Man macht es so wie beim letzten Projekt. Dabei unterscheiden sich Projekte in Lage, Preisniveau, Zielgruppe und Zeitdruck so stark, dass dieselbe Lösung selten zweimal gleich gut passt.\n\nDieser Beitrag vergleicht Eigenvertrieb, externe Partner und Mischformen und zeigt, welche Punkte vor der Entscheidung geklärt sein sollten.",
+  "takeaways": [
+    "Die Wahl hängt vor allem an vorhandener Kapazität, Ortskenntnis und dem Zeitplan des Projekts.",
+    "Unabhängig vom Modell sollten Objektdaten, Status und Anfragen beim Bauträger liegen.",
+    "Mischmodelle funktionieren nur, wenn jede Einheit und jeder Kontakt eindeutig zugeordnet ist.",
+    "Kosten eines eigenen Teams laufen auch in vertriebsarmen Monaten weiter."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Bauträger Vertrieb: worum es bei der Entscheidung geht",
+      "body": "Verkaufen umfasst mehr als Besichtigungen. Dazu gehören Positionierung, Unterlagen, Anzeigen, Anfragenbearbeitung, Beratung, Reservierung, Abstimmung mit Notar und Finanzierern sowie die Berichte an die Geschäftsführung.\n\nEin externer Partner übernimmt davon in der Regel nur einen Teil. Listen Sie deshalb zuerst alle Aufgaben auf und ordnen Sie jeder eine verantwortliche Stelle zu. Was niemandem zugeordnet ist, bleibt liegen oder wird doppelt erledigt."
+    },
+    {
+      "type": "table",
+      "heading": "Eigenvertrieb und externer Vertrieb im Vergleich",
+      "intro": "Die Tabelle beschreibt typische Unterschiede. Im Einzelfall kann ein Vertrag vieles anders regeln.",
+      "columns": [
+        "Kriterium",
+        "Eigenvertrieb",
+        "Externer Partner"
+      ],
+      "rows": [
+        [
+          "Kosten",
+          "laufende Personal- und Sachkosten",
+          "meist erfolgsabhängige Provision, teils Pauschalen"
+        ],
+        [
+          "Anlauf",
+          "Team und Abläufe müssen stehen",
+          "bestehende Abläufe und Kontakte, sofern vorhanden"
+        ],
+        [
+          "Ortskenntnis",
+          "muss im Team vorhanden sein",
+          "Stärke regional tätiger Büros"
+        ],
+        [
+          "Steuerung",
+          "direkt",
+          "über Vertrag, Berichte und Termine"
+        ],
+        [
+          "Kundendaten",
+          "entstehen im eigenen Haus",
+          "Zugriff muss vertraglich geregelt werden"
+        ],
+        [
+          "Auslastung",
+          "Risiko bei Projektpausen",
+          "Risiko liegt überwiegend beim Partner"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Wann der Eigenvertrieb trägt",
+      "body": "Ein eigenes Team lohnt sich eher, wenn mehrere Projekte aufeinanderfolgen oder parallel laufen, sodass sich Stellen und Werkzeuge auslasten. Auch eine wiederkehrende Zielgruppe in einer Region spricht dafür, weil Kontakte aus einem Projekt ins nächste mitgenommen werden können, sofern die Einwilligungen das abdecken.\n\nUnterschätzt wird häufig die Vertretung. Eine einzelne Vertriebsperson ist im Urlaub oder bei Krankheit nicht erreichbar, und Interessenten warten nicht. Planen Sie mindestens eine zweite Person ein, die Stand und Gesprächsnotizen versteht. Dafür braucht es eine saubere [Interessentenverwaltung](/blog/interessentenverwaltung-neubau) statt persönlicher Postfächer."
+    },
+    {
+      "type": "text",
+      "heading": "Wann ein externer Vertriebspartner die bessere Wahl ist",
+      "body": "Bei einem ersten Projekt in einer neuen Stadt, bei einmaligen Vorhaben oder bei einem engen Zeitplan bringt ein regionales Büro Marktkenntnis und Kontakte mit. Auch spezielle Zielgruppen wie Kapitalanleger erreicht ein spezialisierter Partner unter Umständen besser.\n\nPrüfen Sie nicht nur Referenzen, sondern fragen Sie konkret: Wer berät persönlich? Wie viele Projekte betreut diese Person gleichzeitig? Welche Kanäle werden genutzt, und wer bezahlt sie? Wie die laufende Zusammenarbeit ohne Doppelvergabe organisiert wird, beschreibt der Beitrag [Makler im Neubauvertrieb](/blog/makler-neubauvertrieb-zusammenarbeit). Zur Vergütung siehe [Maklerprovision im Neubau](/blog/maklerprovision-neubau-bautraeger)."
+    },
+    {
+      "type": "compare",
+      "heading": "Mischmodell: unsauber und sauber geregelt",
+      "left": {
+        "title": "Ohne klare Regeln",
+        "items": [
+          "Eigenes Team und Makler bieten dieselben Einheiten parallel an",
+          "Kundenschutz wird erst im Streitfall besprochen",
+          "Preise und Status stehen in getrennten Listen"
+        ]
+      },
+      "right": {
+        "title": "Mit klaren Regeln",
+        "items": [
+          "Einheiten, Regionen oder Zielgruppen sind aufgeteilt",
+          "Jede Anfrage wird mit Datum und Quelle erfasst",
+          "Alle arbeiten auf demselben Status und derselben Preisliste"
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "heading": "In fünf Schritten zum passenden Vertriebsmodell",
+      "intro": "Treffen Sie die Entscheidung schriftlich und je Projekt.",
+      "items": [
+        {
+          "title": "Aufgaben auflisten",
+          "text": "Von der Positionierung bis zur Übergabe, mit erwartetem Zeitaufwand."
+        },
+        {
+          "title": "Kapazität prüfen",
+          "text": "Wer ist tatsächlich frei, und wer vertritt wen?"
+        },
+        {
+          "title": "Zielgruppe und Markt bewerten",
+          "text": "Kennen Sie Käufer und Lage gut genug, oder kaufen Sie dieses Wissen ein?"
+        },
+        {
+          "title": "Kosten gegenüberstellen",
+          "text": "Fixkosten des Eigenvertriebs gegen Provision und Nebenkosten, jeweils für einen schnellen und einen langsamen Abverkauf."
+        },
+        {
+          "title": "Ausstieg regeln",
+          "text": "Laufzeit, Kündigung, Übergabe von Daten und offene Reservierungen festhalten."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Daten und Unterlagen nicht aus der Hand geben",
+      "body": "Regeln Sie im Vertrag, wem Anfragen, Gesprächsnotizen und Vermarktungsmaterial gehören und auf welcher Rechtsgrundlage Kontaktdaten weitergegeben werden. Dieser Beitrag ist keine Rechtsberatung."
+    },
+    {
+      "type": "checklist",
+      "heading": "Checkliste vor der Vergabe an einen Vertriebspartner",
+      "items": [
+        "Leistungsumfang schriftlich, nicht nur Provisionssatz",
+        "Exklusivität, Laufzeit und Kündigung geklärt",
+        "Feste Ansprechperson und Vertretung benannt",
+        "Berichtsrhythmus und Kennzahlen vereinbart",
+        "Freigabe für Anzeigen, Preise und Zusagen geregelt",
+        "Umgang mit Direktanfragen beim Bauträger festgelegt"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Kosten ehrlich vergleichen",
+      "body": "Provision und Gehalt lassen sich nicht direkt gegenüberstellen. Zum Eigenvertrieb gehören neben Personalkosten auch Recruiting, Einarbeitung, Software, Verkaufsraum, Fortbildung und die Zeit der Geschäftsführung für Führung und Freigaben. Zum externen Vertrieb gehören neben der Provision eigene Stunden für Steuerung, Abstimmung und Kontrolle sowie Leistungen, die der Vertrag nicht abdeckt.\n\nRechnen Sie zwei Verläufe: Das Projekt verkauft sich wie geplant, und es braucht deutlich länger. Im ersten Fall kann eine erfolgsabhängige Vergütung in Summe höher liegen als ein eigenes Team. Im zweiten laufen die Fixkosten weiter, während beim Partner vor allem die Frage wird, wie viel Aufmerksamkeit er einem zähen Projekt noch schenkt."
+    },
+    {
+      "type": "list",
+      "heading": "Fragen für das Auswahlgespräch mit Vertriebspartnern",
+      "intro": "Stellen Sie allen Anbietern dieselben Fragen, damit die Antworten vergleichbar bleiben.",
+      "items": [
+        "Welche Käufergruppe sehen Sie für dieses Projekt, und woran machen Sie das fest?",
+        "Welche Einheiten halten Sie für schwierig?",
+        "Wer führt die Gespräche, und wer vertritt diese Person?",
+        "Wie schnell werden neue Anfragen beantwortet?",
+        "Welche Unterlagen erstellen Sie selbst, welche erwarten Sie von uns?",
+        "Wie berichten Sie über Absagen und deren Gründe?"
+      ],
+      "ordered": false
+    },
+    {
+      "type": "text",
+      "heading": "Übergänge planen",
+      "body": "Ein Modell muss nicht für die ganze Laufzeit gelten. Manche Bauträger starten selbst mit vorgemerkten Interessenten und binden später einen Partner für verbleibende Einheiten ein, andere gehen den umgekehrten Weg. Legen Sie dafür vorab fest, wann geprüft wird, etwa nach einem bestimmten Zeitraum oder bei einem vereinbarten Vertriebsstand.\n\nBei jedem Wechsel entscheidet die Dokumentation. Wer wurde wann beraten, wer hat welche Zusage erhalten, welche Reservierung läuft bis wann? Liegt das in einem gemeinsamen System, ist die Übergabe eine Rechtefrage. Liegt es in Postfächern, beginnt der neue Verantwortliche von vorn. Den Start selbst strukturiert die [Checkliste zum Vertriebsstart](/blog/vertriebsstart-neubau-checkliste)."
+    },
+    {
+      "type": "text",
+      "heading": "Verantwortung, die beim Bauträger bleibt",
+      "body": "Auch mit externem Partner sind Sie nicht aus dem Spiel. Angaben zu Flächen, Ausstattung und Fertigstellung stammen aus Ihrem Projekt, und Käufer werden sich bei Abweichungen an den Vertragspartner halten. Prüfen Sie deshalb Exposé und Anzeigen, bevor sie erscheinen, und geben Sie Änderungen aus der Planung aktiv weiter.\n\nBenennen Sie intern eine Person, die Fragen des Vertriebs zeitnah entscheidet. Bleiben Rückfragen zu Grundrissänderungen oder Sonderwünschen wochenlang liegen, hilft auch das beste Büro nicht. Ein kurzer fester Termin, etwa alle zwei Wochen, reicht oft, um offene Punkte, Absagegründe und nächste Schritte gemeinsam durchzugehen."
+    },
+    {
+      "type": "text",
+      "heading": "Die Datenbasis bleibt beim Bauträger",
+      "body": "Egal wer berät: Ein gemeinsamer Stand verhindert die meisten Konflikte. In flatplan.de sehen Interessenten den Live-Status frei, reserviert oder verkauft, Anfragen kommen mit Wohnungsnummer an, und das Dashboard arbeitet mit Rollen und Änderungsprotokoll. Einen Überblick geben die Seiten für [Bauträger](/branchen/bautraeger), [Immobilienmakler](/branchen/immobilienmakler) und den [Neubauvertrieb](/use-cases/neubauvertrieb).\n\nWie Sie die Vertriebsarbeit insgesamt beschreiben, steht im Beitrag zum [Vertriebskonzept](/blog/vertriebskonzept-neubauprojekt)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Ist Eigenvertrieb für Bauträger günstiger?",
+      "a": "Das lässt sich nicht allgemein sagen. Eigenvertrieb verursacht feste Kosten, externe Partner meist variable. Rechnen Sie beide Varianten für Ihren Zeitplan durch, auch für einen langsameren Abverkauf."
+    },
+    {
+      "q": "Kann man während des Projekts wechseln?",
+      "a": "Grundsätzlich ja, soweit der Vertrag das zulässt. Klären Sie Kündigungsfristen, Kundenschutz und die Übergabe laufender Vorgänge vor der Unterschrift."
+    },
+    {
+      "q": "Sollte ein Partner exklusiv beauftragt werden?",
+      "a": "Exklusivität schafft klare Zuständigkeit, bindet Sie aber an die Leistung eines Büros. Befristung, vereinbarte Aktivitäten und ein Kündigungsrecht begrenzen das Risiko."
+    },
+    {
+      "q": "Wer entscheidet über Preise?",
+      "a": "Üblicherweise der Bauträger. Halten Sie fest, wer Nachlässe zusagen darf und wie Preisänderungen an alle Beteiligten gelangen."
+    },
+    {
+      "q": "Braucht der Eigenvertrieb eine Erlaubnis nach § 34c Gewerbeordnung?",
+      "a": "Das hängt davon ab, in wessen Namen und auf wessen Rechnung verkauft wird und wie die Gesellschaften aufgestellt sind. Lassen Sie diese Frage vor dem Start rechtlich klären."
+    },
+    {
+      "q": "Wie erkennt man früh, dass das Modell nicht funktioniert?",
+      "a": "An langen Antwortzeiten, fehlenden Berichten, Reservierungen ohne Fristen und Absagen ohne dokumentierten Grund. Vereinbaren Sie dafür vorab Prüftermine."
+    }
+  ],
+  "related": [
+    "makler-neubauvertrieb-zusammenarbeit",
+    "vertriebskonzept-neubauprojekt",
+    "maklerprovision-neubau-bautraeger"
+  ],
+  "cta": {
+    "title": "Ein Stand für alle Vertriebsbeteiligten",
+    "text": "Lassen Sie sich zeigen, wie eigenes Team und Partner mit denselben Wohnungsdaten arbeiten."
+  }
+}

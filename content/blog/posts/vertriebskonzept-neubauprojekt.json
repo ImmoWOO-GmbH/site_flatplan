@@ -1,0 +1,224 @@
+{
+  "slug": "vertriebskonzept-neubauprojekt",
+  "title": "Vertriebskonzept Neubauprojekt: Aufbau, Inhalte und Entscheidungen",
+  "seoTitle": "Vertriebskonzept Neubauprojekt: Aufbau und Inhalte",
+  "description": "Vertriebskonzept für ein Neubauprojekt schreiben: Gliederung, Zielgruppen, Vertriebswege, Zuständigkeiten und Abbruchregeln, kompakt und prüfbar erklärt.",
+  "date": "2026-12-16",
+  "category": "Vertrieb",
+  "keyword": "vertriebskonzept neubauprojekt",
+  "keywords": [
+    "vertriebskonzept immobilien",
+    "vertriebskonzept bauträger",
+    "zielgruppe neubau",
+    "vertriebswege neubau",
+    "vertriebsplan wohnungen"
+  ],
+  "image": "vertriebskonzept-neubauprojekt.webp",
+  "imageAlt": "Besprechungstisch mit Gebäudemodell, gedrucktem Konzept und Stiften vor einem Fenster",
+  "intro": "Ein Vertriebskonzept für ein Neubauprojekt beantwortet schriftlich, wer die Wohnungen kaufen soll, auf welchem Weg Sie diese Menschen erreichen und wer was entscheidet. Es ist ein Arbeitspapier, kein Werbetext.\n\nDer Nutzen zeigt sich erst, wenn etwas nicht läuft. Dann können Sie nachsehen, welche Annahme falsch war, statt über Bauchgefühle zu streiten.",
+  "takeaways": [
+    "Ein gutes Konzept besteht aus überprüfbaren Annahmen.",
+    "Zielgruppen werden je Wohnungstyp beschrieben, nicht pauschal für das Projekt.",
+    "Zuständigkeiten und Eskalationsregeln gehören in dasselbe Dokument.",
+    "Legen Sie vorab fest, bei welchem Befund Sie nachsteuern."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Wofür Sie ein Vertriebskonzept im Neubauprojekt brauchen",
+      "body": "Das Konzept wird an drei Stellen gelesen: von der Geschäftsführung, vom Finanzierer und von allen, die verkaufen. Jeder sucht etwas anderes, nämlich Ziel, Absicherung und Handlungsanweisung.\n\nVon der [Vertriebsplanung in der Projektentwicklung](/blog/projektentwicklung-vertriebsplanung) unterscheidet es sich im Blickwinkel. Die Planung wirkt früh auf Wohnungsmix und Zeitachse ein. Das Konzept beschreibt, wie das beschlossene Produkt verkauft wird."
+    },
+    {
+      "type": "table",
+      "heading": "Gliederung für das Vertriebskonzept",
+      "intro": "Diese Kapitel reichen für die meisten Wohnprojekte.",
+      "columns": [
+        "Kapitel",
+        "Leitfrage",
+        "Beleg oder Quelle"
+      ],
+      "rows": [
+        [
+          "Projekt und Angebot",
+          "Was wird verkauft?",
+          "Planstand, Baubeschreibung"
+        ],
+        [
+          "Standort",
+          "Was spricht für und gegen die Lage?",
+          "Ortsbegehung, eigene Recherche"
+        ],
+        [
+          "Zielgruppen",
+          "Wer kauft welchen Typ?",
+          "Anfragen früherer Projekte, falls vorhanden"
+        ],
+        [
+          "Wettbewerb",
+          "Womit wird verglichen?",
+          "öffentlich sichtbare Angebote mit Datum"
+        ],
+        [
+          "Preise",
+          "Wie sind sie hergeleitet?",
+          "Kalkulation und Vergleich"
+        ],
+        [
+          "Kanäle",
+          "Wo erreichen wir die Gruppen?",
+          "Maßnahmenplan"
+        ],
+        [
+          "Organisation",
+          "Wer antwortet, reserviert, entscheidet?",
+          "Rollenliste"
+        ],
+        [
+          "Steuerung",
+          "Woran erkennen wir Abweichungen?",
+          "Kennzahlen und Schwellen"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Zielgruppen konkret beschreiben",
+      "body": "„Familien und Kapitalanleger“ hilft niemandem. Beschreiben Sie je Wohnungstyp, welche Frage diese Käufer zuerst stellen. Bei kleinen Einheiten sind das oft Vermietbarkeit und Nebenkosten, bei großen Stauraum, Schulweg und Außenfläche.\n\nAus der Frage folgt das Material: Welche Unterlage beantwortet sie, und wo muss sie stehen? Bei Anlegern gehören dazu etwa Angaben zum Zeitplan, zu den laufenden Kosten und zur Verwaltung."
+    },
+    {
+      "type": "cards",
+      "heading": "Vertriebswege bewusst wählen",
+      "items": [
+        {
+          "title": "Eigener Vertrieb",
+          "text": "Volle Kontrolle über Auskünfte und Daten. Dafür braucht es Kapazität für Anfragen, Termine und Nachfassen."
+        },
+        {
+          "title": "Makler oder Vertriebspartner",
+          "text": "Bringen Kontakte und Erfahrung. Regeln zu Bestand, Reservierung und Provision müssen vorab schriftlich stehen."
+        },
+        {
+          "title": "Mischform",
+          "text": "Teile des Bestands oder Zielgruppen werden aufgeteilt. Ohne gemeinsamen Status drohen Doppelzusagen."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "So erstellen Sie das Konzept",
+      "intro": "Vier Arbeitsschritte, die auch ein kleines Team schafft.",
+      "items": [
+        {
+          "title": "Fakten sammeln",
+          "text": "Flächen, Termine, Ausstattung, Baurecht und Finanzierungsauflagen mit Datum notieren."
+        },
+        {
+          "title": "Annahmen formulieren",
+          "text": "Zum Beispiel: Die Zweizimmerwohnungen werden überwiegend von Anlegern nachgefragt. Jede Annahme erhält ein Prüfdatum."
+        },
+        {
+          "title": "Maßnahmen zuordnen",
+          "text": "Jeder Kanal hat eine Zielgruppe, einen Verantwortlichen und eine Messgröße."
+        },
+        {
+          "title": "Freigeben und datieren",
+          "text": "Das Dokument erhält eine Version. Änderungen werden ergänzt, nicht stillschweigend überschrieben."
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "heading": "Schubladenpapier oder Arbeitsdokument?",
+      "left": {
+        "title": "Papier für die Akte",
+        "items": [
+          "Allgemeine Zielgruppenbeschreibungen",
+          "Liste aller denkbaren Kanäle",
+          "Keine Zuständigkeiten",
+          "Wird nach dem Start nicht mehr geöffnet"
+        ]
+      },
+      "right": {
+        "title": "Steuerbares Konzept",
+        "items": [
+          "Annahmen je Wohnungstyp",
+          "Wenige Kanäle mit Messgröße",
+          "Rollen und Vertretungen benannt",
+          "Fester Prüftermin im Kalender"
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "heading": "Steuerung und Nachsteuern",
+      "body": "Wählen Sie wenige Größen: Anfragen je Wohnungstyp, Anteil beantworteter Anfragen, Termine, Reservierungen und Beurkundungen. Die Definitionen erläutert der Beitrag zu [Vertriebskennzahlen](/blog/neubau-vertriebskennzahlen).\n\nHalten Sie vorab fest, was bei Abweichungen passiert. Kommen Anfragen, aber keine Termine, prüfen Sie Antwortweg und Unterlagen. Kommen Termine, aber keine Reservierungen, prüfen Sie Preis, Grundriss und Finanzierbarkeit."
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Ein Blatt für den Alltag",
+      "body": "Fassen Sie das Konzept auf einer Seite zusammen: Zielgruppen, zugesagte Aussagen, verbotene Zusagen, Ansprechpartner, Reservierungsfrist. Diese Seite liest jeder Partner tatsächlich."
+    },
+    {
+      "type": "text",
+      "heading": "Preise und Vertriebsreihenfolge im Konzept verankern",
+      "body": "Halten Sie fest, wie die Preise je Wohnung zustande kommen, etwa über einen Grundwert und begründete Zu- und Abschläge für Geschoss, Ausrichtung oder Außenfläche. Wie Sie dabei vorgehen, beschreibt der Beitrag zur [Preisstrategie im Neubau](/blog/preisstrategie-neubau).\n\nEntscheiden Sie außerdem, welche Einheiten zuerst angeboten werden. Wer nur die attraktivsten Wohnungen verkauft, behält am Ende einen schwierigen Restbestand. Ein gemischtes erstes Paket liefert zugleich Hinweise, ob die Abschläge für schwächere Lagen ausreichen.\n\nLegen Sie fest, wer Preisänderungen beschließt, mit welcher Begründung und ab wann sie gelten. Bereits zugesagte Reservierungen brauchen eine eigene Regel."
+    },
+    {
+      "type": "text",
+      "heading": "Aussagen und Belege: was der Vertrieb sagen darf",
+      "body": "Ein Konzept sollte eine kurze Liste der zentralen Verkaufsargumente enthalten, jeweils mit Beleg. „Ruhige Lage“ braucht eine Begründung, etwa die Ausrichtung zum Innenhof. „Gute Anbindung“ braucht eine geprüfte Wegangabe. Was sich nicht belegen lässt, fliegt heraus.\n\nErgänzen Sie die bekannten Schwächen des Projekts und den Umgang damit. Wer im Gespräch offen sagt, dass eine Wohnung zur Straße liegt, und die Schallschutzfenster laut Baubeschreibung erklärt, wirkt glaubwürdiger als jemand, der ausweicht.\n\nPartner erhalten dieselbe Liste. Damit sinkt das Risiko, dass unterschiedliche Versprechen kursieren."
+    },
+    {
+      "type": "text",
+      "heading": "Budget und Kapazität realistisch planen",
+      "body": "Planen Sie Geld und Zeit zusammen. Eine Kampagne, die viele Anfragen erzeugt, nützt wenig, wenn niemand sie beantwortet. Schätzen Sie aus eigener Erfahrung, wie lange Antwort, Termin und Nachbereitung je Interessent dauern, und prüfen Sie, wer diese Stunden hat.\n\nFür das Budget listen Sie die Posten einzeln: Darstellung, Website, Anzeigen, Bauschild, Druck, Verkaufsraum, Software und externe Vergütung. Holen Sie eigene Angebote ein und vermerken Sie deren Datum. Pauschale Prozentsätze aus fremden Projekten sind keine Grundlage.\n\nPlanen Sie eine Reserve für die Restvermarktung ein. Sie wird in ersten Fassungen häufig vergessen."
+    },
+    {
+      "type": "text",
+      "heading": "Ein Beispiel für eine prüfbare Annahme",
+      "body": "Beispiel: In einem Projekt mit Zwei- und Vierzimmerwohnungen nimmt der Bauträger an, dass die kleinen Einheiten überwiegend von Anlegern und die großen von Familien aus der Umgebung nachgefragt werden. Daraus folgen zwei Unterlagenpakete und zwei Kanäle. Als Prüfpunkt wird ein Datum einige Wochen nach dem Start gesetzt.\n\nZeigt sich dann, dass vor allem ältere Eigennutzer die kleinen Wohnungen anfragen, ändern sich die Argumente: Aufzug, Wege und Abstellraum werden wichtiger als Mietfragen. Das Konzept wird ergänzt, mit Datum und Begründung. So bleibt nachvollziehbar, weshalb Material und Budget verschoben wurden."
+    },
+    {
+      "type": "text",
+      "heading": "Zeitachse und Meilensteine",
+      "body": "Ergänzen Sie das Konzept um eine Zeitachse mit wenigen Meilensteinen: Unterlagen fertig, Vormerkung offen, Verkaufsstart, Baubeginn, Rohbau, Fertigstellung. Ordnen Sie jedem Meilenstein zu, was der Vertrieb dann zeigen kann und welche Nachricht an Interessenten geht. So entstehen Anlässe für die Ansprache, die sich aus dem Projekt ergeben und nicht erfunden werden müssen."
+    },
+    {
+      "type": "text",
+      "heading": "Daten aus dem laufenden Verkauf nutzen",
+      "body": "Ein Konzept wird besser, wenn Anfragen mit Wohnungsnummer und Herkunft erfasst werden. flatplan.de verbindet beides mit einer UTM-Auswertung und bietet ein Dashboard mit Rollen. Einen Überblick geben die [Funktionen](/features), die Sicht für Entwickler die Seite zur [Projektentwicklung](/branchen/projektentwicklung). Bestehende Systeme lassen sich über [Integrationen](/funktionen/integrationen) anbinden."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Wie lang sollte ein Vertriebskonzept sein?",
+      "a": "So lang, dass jede Aussage eine Entscheidung stützt. Für ein überschaubares Projekt reichen oft wenige Seiten plus Preisliste und Maßnahmenplan."
+    },
+    {
+      "q": "Verlangt die Bank ein Vertriebskonzept?",
+      "a": "Anforderungen sind je Institut verschieden. Fragen Sie früh, welche Angaben zu Vorverkauf und Vermarktung erwartet werden."
+    },
+    {
+      "q": "Wann wird das Konzept geschrieben?",
+      "a": "Vor dem Marketingstart, mit ausreichend Vorlauf für Unterlagen. Eine erste Fassung kann schon während der Planung entstehen."
+    },
+    {
+      "q": "Wie oft sollte es überprüft werden?",
+      "a": "In der Startphase häufig, später in festen Abständen und immer bei Preisänderungen oder neuen Partnern."
+    },
+    {
+      "q": "Gehört der Umgang mit Restwohnungen ins Konzept?",
+      "a": "Ja. Legen Sie fest, wann Sie den verbliebenen Bestand prüfen und welche Schritte dann möglich sind, etwa neue Unterlagen, ein anderer Kanal oder eine Preisentscheidung."
+    }
+  ],
+  "related": [
+    "projektentwicklung-vertriebsplanung",
+    "vertriebsstart-neubau-checkliste",
+    "neubau-vertriebskennzahlen"
+  ],
+  "cta": {
+    "title": "Konzept mit Daten unterlegen",
+    "text": "Sehen Sie, welche Wohnungen und Kanäle Anfragen bringen. Wir zeigen Ihnen flatplan.de an einem Beispielprojekt."
+  }
+}

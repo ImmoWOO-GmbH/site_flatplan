@@ -2,7 +2,7 @@ import { getAllPosts } from "@/lib/posts";
 import { navGroups } from "@/lib/nav";
 import { site } from "@/lib/site";
 
-export const revalidate = 3600;
+export const revalidate = 300;
 
 /** Experimentelle Übersicht für KI-Assistenten (llmstxt.org). Kein Rankingfaktor. */
 export function GET() {

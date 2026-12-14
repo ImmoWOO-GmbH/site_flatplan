@@ -1,0 +1,250 @@
+{
+  "slug": "vertriebsbericht-neubau-bank",
+  "title": "Vertriebsreporting Neubau: Bericht für Bank und Gesellschafter",
+  "seoTitle": "Vertriebsreporting im Neubau für die Bank",
+  "description": "Vertriebsreporting im Neubau: Aufbau eines Berichts für Bank und Gesellschafter, Definitionen, Abweichungen erklären und ein fester Monatsablauf.",
+  "date": "2027-01-02",
+  "category": "Finanzierung",
+  "keyword": "vertriebsreporting neubau",
+  "keywords": [
+    "vertriebsbericht bank",
+    "reporting bauträger",
+    "vorverkaufsstand bericht",
+    "gesellschafterbericht projekt"
+  ],
+  "image": "vertriebsbericht-neubau-bank.webp",
+  "imageAlt": "Ausgedruckte Diagramme und ein Gebäudemodell auf einem Konferenztisch",
+  "intro": "Gutes Vertriebsreporting im Neubau beantwortet drei Fragen: Was ist verkauft, was ist absehbar, und wo weicht das Projekt vom Plan ab. Berichte, die vor allem Aktivitäten aufzählen, lassen genau das offen.\n\nDieser Beitrag beschreibt den Aufbau eines wiederkehrenden Berichts. Welche Kennzahlen es gibt, erklärt der Beitrag zu den Vertriebskennzahlen; hier geht es darum, sie belastbar an Dritte zu berichten.\n\nRichtig angelegt kostet der Bericht nach den ersten Durchläufen wenig Zeit, weil Gliederung, Begriffe und Datenquellen feststehen und nur Stand, Abweichungen und Maßnahmen neu zu bewerten sind.",
+  "takeaways": [
+    "Trennen Sie beurkundet, reserviert und angefragt strikt.",
+    "Definitionen und Stichtag stehen in jedem Bericht und ändern sich nicht stillschweigend.",
+    "Abweichungen vom Plan bekommen Ursache, Maßnahme und Termin.",
+    "Personenbezogene Daten gehören nur hinein, soweit sie erforderlich sind.",
+    "Der Bericht wird zum festen Stichtag aus einem gemeinsamen Datenbestand erstellt und unverändert abgelegt, damit sich Monate vergleichen lassen."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Vertriebsreporting im Neubau: wer liest was",
+      "body": "Die Bank interessiert, ob die Bedingungen der Finanzierung erfüllt sind und die Erlöse wie kalkuliert eingehen. Gesellschafter wollen Ergebnis, Risiko und Entscheidungsbedarf sehen. Das eigene Team braucht Details je Einheit.\n\nAus einem Datenbestand entstehen so drei Ansichten. Klären Sie vorab anhand des Darlehensvertrags, welche Angaben die Bank in welcher Form und Frequenz verlangt. Grundlagen dazu liefert [Bauträgerfinanzierung](/blog/bautraegerfinanzierung-grundlagen)."
+    },
+    {
+      "type": "table",
+      "heading": "Aufbau eines Monatsberichts",
+      "intro": "Eine feste Reihenfolge erleichtert den Vergleich über Monate.",
+      "columns": [
+        "Abschnitt",
+        "Inhalt"
+      ],
+      "rows": [
+        [
+          "Zusammenfassung",
+          "Stand, wichtigste Veränderung, Entscheidungsbedarf"
+        ],
+        [
+          "Bestand",
+          "Einheiten frei, reserviert, beurkundet nach Anzahl, Fläche und Volumen"
+        ],
+        [
+          "Plan und Ist",
+          "Abverkauf und Erlöse gegen Planung"
+        ],
+        [
+          "Pipeline",
+          "offene Reservierungen mit Ablaufdatum, erwartete Beurkundungen"
+        ],
+        [
+          "Preise",
+          "Änderungen und Nachlässe seit dem letzten Bericht"
+        ],
+        [
+          "Risiken",
+          "Stornierungen, schwache Typen, Terminverschiebungen"
+        ],
+        [
+          "Maßnahmen",
+          "Aufgabe, Verantwortlicher, Termin"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Definitionen festlegen",
+      "body": "Die meisten Rückfragen entstehen durch unklare Begriffe. Schreiben Sie in eine Fußzeile, was zählt: Ist eine Reservierung erst mit unterschriebener Vereinbarung gültig? Zählt als verkauft die Beurkundung? Werden Stellplätze mitgerechnet? Ist die Quote auf Einheiten, Fläche oder Volumen bezogen?\n\nÄndert sich eine Definition, weisen Sie das aus und rechnen Vormonate nach. Sonst sieht eine Umstellung wie ein Vertriebserfolg oder Einbruch aus."
+    },
+    {
+      "type": "compare",
+      "heading": "Aktivitätsbericht oder Entscheidungsgrundlage",
+      "left": {
+        "title": "Aktivitätsbericht",
+        "items": [
+          "Zahl der Telefonate und Anzeigen",
+          "Reservierungen ohne Ablaufdatum",
+          "Wechselnde Darstellung je Monat"
+        ]
+      },
+      "right": {
+        "title": "Entscheidungsgrundlage",
+        "items": [
+          "Bestand und Erlös gegen Plan",
+          "Pipeline mit Fristen und Status",
+          "Gleicher Aufbau, erklärte Abweichungen"
+        ]
+      }
+    },
+    {
+      "type": "steps",
+      "heading": "Vertriebsreporting Neubau: der Monatsablauf",
+      "intro": "Mit festen Terminen wird der Bericht zur Routine.",
+      "items": [
+        {
+          "title": "Stichtag setzen",
+          "text": "Zum Beispiel der letzte Werktag des Monats."
+        },
+        {
+          "title": "Daten prüfen",
+          "text": "Status je Einheit, abgelaufene Reservierungen und Preise abgleichen."
+        },
+        {
+          "title": "Belege abgleichen",
+          "text": "Beurkundungen mit Urkundendaten und Zahlungseingänge mit der Buchhaltung vergleichen."
+        },
+        {
+          "title": "Kommentieren",
+          "text": "Abweichungen mit Ursache und Maßnahme versehen."
+        },
+        {
+          "title": "Freigeben und versenden",
+          "text": "Eine verantwortliche Person zeichnet, die Fassung wird unverändert abgelegt."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Beispiel für einen guten Kommentar",
+      "body": "Beispiel: „Geplant waren 12 beurkundete Einheiten, erreicht sind 9. Drei Termine wurden auf den Folgemonat verschoben, weil Darlehenszusagen ausstehen. Maßnahme: Stand je Käufer bis zum 10. klären, Verantwortung Vertriebsleitung.“"
+    },
+    {
+      "type": "text",
+      "heading": "Daten aus einem Bestand ziehen",
+      "body": "Wird der Bericht aus mehreren Listen zusammenkopiert, entstehen Abweichungen. Führen Sie Status und Preis an einer Stelle. flatplan.de bietet Live-Status, Änderungsprotokoll, Dashboard mit Rollen sowie Preisliste als CSV oder Excel und eine lesende REST-API, aus denen sich Auswertungen aufbauen lassen. Siehe [Funktionen](/features) und [Integrationen](/funktionen/integrationen).\n\nWelche Frühindikatoren sinnvoll sind, steht in [Vertriebskennzahlen im Neubau](/blog/neubau-vertriebskennzahlen). Bei Vertriebspartnern vereinbaren Sie denselben Stichtag."
+    },
+    {
+      "type": "checklist",
+      "heading": "Vor dem Versand prüfen",
+      "items": [
+        "Stichtag und Definitionen genannt",
+        "Summen stimmen mit der Einheitenliste überein",
+        "Stornierungen gesondert ausgewiesen",
+        "Abgelaufene Reservierungen bereinigt",
+        "Namen und Kontaktdaten nur bei erforderlichem Zweck",
+        "Frühere Berichte unverändert archiviert"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Wenn es schlecht läuft",
+      "body": "Gerade dann zählt der Bericht. Benennen Sie das Problem früh, trennen Sie Beobachtung und Vermutung und schlagen Sie Optionen mit ihren Folgen vor. Ob Preisänderungen, andere Zielgruppen oder zusätzliche Kampagnen infrage kommen, hängt auch von den Zusagen gegenüber der Bank ab. Hinweise zu den letzten Einheiten gibt die [Restvermarktung](/blog/neubau-restvermarktung). Weitere Informationen für Entwickler finden Sie unter [Projektentwicklung](/branchen/projektentwicklung)."
+    },
+    {
+      "type": "text",
+      "heading": "Die Pipeline ehrlich darstellen",
+      "body": "Zwischen Anfrage und Beurkundung liegen Stufen mit sehr unterschiedlicher Sicherheit. Fassen Sie sie nicht zu einer Zahl zusammen. Sinnvoll ist eine Liste offener Reservierungen mit Datum, Ablauf, Stand der Finanzierung und vorgesehenem Notartermin.\n\nEine Prognose sollte ihre Annahmen nennen: Welche Reservierungen werden als wahrscheinlich gerechnet und warum? Stellen Sie im Folgemonat gegenüber, was aus den erwarteten Abschlüssen geworden ist. So lernt das Team, wie verlässlich die eigene Einschätzung ist, und der Leser ebenfalls. Zum Nachweis beim Käufer siehe [Finanzierungsbestätigung](/blog/finanzierungsbestaetigung-kaeufer-neubau)."
+    },
+    {
+      "type": "table",
+      "heading": "Darstellungsbeispiel für den Bestand",
+      "intro": "Beispiel: Werte für ein Haus mit 20 Wohnungen, nur zur Veranschaulichung der Form.",
+      "columns": [
+        "Status",
+        "Stichtag",
+        "Vormonat",
+        "Plan"
+      ],
+      "rows": [
+        [
+          "beurkundet",
+          "9",
+          "7",
+          "10"
+        ],
+        [
+          "reserviert",
+          "4",
+          "5",
+          "4"
+        ],
+        [
+          "frei",
+          "7",
+          "8",
+          "6"
+        ],
+        [
+          "storniert seit Start",
+          "2",
+          "2",
+          "nicht geplant"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Erlöse getrennt von Einheiten berichten",
+      "body": "Eine hohe Zahl verkaufter Einheiten kann täuschen, wenn vor allem kleine Wohnungen weg sind. Zeigen Sie deshalb auch Fläche und Volumen sowie den erzielten im Verhältnis zum kalkulierten Preis. Nachlässe und Zugaben wie ein kostenloser Stellplatz gehören sichtbar ausgewiesen.\n\nZahlungen nach Baufortschritt sind wiederum etwas anderes als Verkaufsvolumen. Unterscheiden Sie beurkundeten Betrag, fällig gestellte Raten und eingegangene Zahlungen. Wer diese drei Größen vermischt, erzeugt Rückfragen, die sich kaum noch auflösen lassen."
+    },
+    {
+      "type": "text",
+      "heading": "Zahlen für Gesellschafter einordnen",
+      "body": "Gesellschafter brauchen weniger Zeilen und mehr Bewertung. Beginnen Sie mit drei Sätzen: Liegt das Projekt im Plan, was hat sich seit dem letzten Bericht geändert, und welche Entscheidung steht an. Die Tabellen folgen darunter als Beleg.\n\nFormulieren Sie Entscheidungsbedarf konkret. Statt „der Absatz ist schwach“ schreiben Sie, welche Einheiten betroffen sind, welche Optionen es gibt, was jede kostet und bis wann entschieden werden muss. Berichten Sie auch Erledigtes: Maßnahmen aus dem Vormonat erhalten einen Status, sonst entsteht eine Liste, die nur wächst.\n\nHalten Sie das Format stabil und kurz. Ein Bericht, der jedes Mal neu aufgebaut wird, kostet Zeit und erschwert den Vergleich. Sammeln Sie Rückfragen der Empfänger und ergänzen Sie die Vorlage nur, wenn eine Frage wiederholt auftritt. Für die Beschreibung des Projekts gegenüber Dritten kann die Seite [Bauträger](/branchen/bautraeger) als Orientierung zu den Vertriebsfunktionen dienen."
+    },
+    {
+      "type": "list",
+      "heading": "Anlagen, die Rückfragen sparen",
+      "intro": "Hängen Sie nur an, was regelmäßig gebraucht wird.",
+      "items": [
+        "Einheitenliste mit Status und Preis zum Stichtag",
+        "Liste der Beurkundungen seit dem letzten Bericht",
+        "Reservierungen mit Ablaufdatum",
+        "Änderungsübersicht zu Preisen"
+      ],
+      "ordered": false
+    }
+  ],
+  "faq": [
+    {
+      "q": "Wie oft verlangt die Bank einen Vertriebsbericht?",
+      "a": "Das ergibt sich aus Ihrer Finanzierungsvereinbarung. Intern ist in der aktiven Vertriebsphase oft ein kürzerer Rhythmus sinnvoll."
+    },
+    {
+      "q": "Zählen Reservierungen zur Vorverkaufsquote?",
+      "a": "Häufig zählen nur beurkundete Verträge, maßgeblich ist aber die Regelung mit Ihrer Bank. Weisen Sie beides getrennt aus."
+    },
+    {
+      "q": "Gehören Käufernamen in den Bericht?",
+      "a": "Nur wenn dafür ein Zweck und eine Grundlage bestehen. Für die meisten Auswertungen genügen Wohnungsnummern."
+    },
+    {
+      "q": "Wer sollte den Bericht erstellen?",
+      "a": "Eine benannte Person im Vertrieb oder Controlling, mit Abgleich durch die Buchhaltung und Freigabe durch die Geschäftsführung."
+    },
+    {
+      "q": "Was tun, wenn Daten aus Vertrieb und Buchhaltung abweichen?",
+      "a": "Klären Sie die Ursache vor dem Versand. Häufig liegen verschiedene Stichtage oder Definitionen zugrunde. Weisen Sie offene Differenzen ausdrücklich aus."
+    },
+    {
+      "q": "Soll der Bericht eine Prognose enthalten?",
+      "a": "Sie ist hilfreich, wenn Annahmen genannt werden und sie klar vom erreichten Stand getrennt ist."
+    }
+  ],
+  "related": [
+    "neubau-vertriebskennzahlen",
+    "bautraegerfinanzierung-grundlagen",
+    "vorverkaufsquote-steigern"
+  ],
+  "cta": {
+    "title": "Berichte aus einem gemeinsamen Stand",
+    "text": "Sehen Sie, wie Status und Preise an einer Stelle gepflegt werden."
+  }
+}

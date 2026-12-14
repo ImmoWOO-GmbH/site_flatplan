@@ -9,7 +9,7 @@ const groups = [
     title: "Für wen",
     links: [...zielgruppenNav.items, { href: "/use-cases/neubauvertrieb", label: "Ablauf" }, { href: "/referenzen", label: "Referenzen" }],
   },
-  { title: "Wissen", links: [...wissenNav.items, { href: "/kontakt", label: "Kontakt" }] },
+  { title: "Wissen", links: [...wissenNav.items, { href: "/demo-unterlagen", label: "Demo-Unterlagen" }, { href: "/kontakt", label: "Kontakt" }] },
 ];
 
 export default function Footer() {

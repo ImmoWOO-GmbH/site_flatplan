@@ -1,0 +1,219 @@
+{
+  "slug": "google-ads-neubauprojekt",
+  "title": "Google Ads Immobilien Neubau: Suchanzeigen richtig aufsetzen",
+  "seoTitle": "Google Ads für Immobilien im Neubau",
+  "description": "Google Ads für Immobilien im Neubau: Kampagnenstruktur, Suchbegriffe, Zielseiten, Messung und die Targeting-Regeln für Wohnraum in den USA und Kanada.",
+  "date": "2026-12-28",
+  "category": "Marketing",
+  "keyword": "google ads immobilien neubau",
+  "keywords": [
+    "google ads kosten immobilien",
+    "google ads konto bauträger",
+    "suchanzeigen neubau",
+    "google ads manager immobilien"
+  ],
+  "image": "google-ads-neubauprojekt.webp",
+  "imageAlt": "Laptop mit abstrakten Diagrammen auf einem Tisch neben einem Architekturmodell",
+  "intro": "Wer auf Google Ads für Immobilien im Neubau setzt, erreicht Menschen in dem Moment, in dem sie aktiv suchen. Das macht Suchanzeigen nützlich, aber auch anfällig für Streuverlust: Ohne klare Begriffe und Ausschlüsse bezahlen Sie Klicks von Mietsuchenden, Bewerbern oder Handwerkern.\n\nHier geht es um Aufbau, Zielseite, Messung und die Richtlinien, die Google für Wohnimmobilien beschreibt.",
+  "takeaways": [
+    "Kampagnen nach Suchabsicht trennen: Projektname, Ort plus Neubau, angrenzende Begriffe.",
+    "Ausschließende Keywords sind von Beginn an so wichtig wie die gebuchten.",
+    "Die eingeschränkten Targeting-Regeln für Wohnraum gelten laut Google für die USA und Kanada.",
+    "Bewerten Sie Kampagnen nach Gesprächen und Reservierungen, nicht nach Klicks."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Wann Google Ads für Immobilien im Neubau sinnvoll sind",
+      "body": "Suchanzeigen bedienen vorhandene Nachfrage. Wird in Ihrer Gemeinde kaum nach Neubauwohnungen gesucht, lässt sich das Volumen nicht beliebig erhöhen. Prüfen Sie im Keyword-Planer, was für Ort und Umland angezeigt wird, und ergänzen Sie andere Kanäle wie Portale oder [Bauzaun](/blog/digitaler-bauzaun-qr-marketing).\n\nDie Kosten entstehen üblicherweise je Klick und hängen vom Wettbewerb um den jeweiligen Begriff ab. Legen Sie ein Tagesbudget fest und beurteilen Sie es erst nach einer Testphase mit genügend Daten."
+    },
+    {
+      "type": "table",
+      "heading": "Google Ads Neubau: Kampagnenstruktur nach Suchabsicht",
+      "intro": "Jede Gruppe bekommt eigene Anzeigentexte und eine passende Zielseite.",
+      "columns": [
+        "Gruppe",
+        "Beispiel für Begriffe",
+        "Zielseite"
+      ],
+      "rows": [
+        [
+          "Projektname",
+          "Name des Projekts, Name plus Ort",
+          "Projektseite"
+        ],
+        [
+          "Neubau am Ort",
+          "neubauwohnung plus Ortsname",
+          "Wohnungsübersicht"
+        ],
+        [
+          "Wohnungstyp",
+          "penthouse neubau, 3 zimmer neubau plus Ort",
+          "gefilterte Übersicht"
+        ],
+        [
+          "Kapitalanlage",
+          "neubau kapitalanlage plus Region",
+          "Seite für Anleger"
+        ]
+      ]
+    },
+    {
+      "type": "list",
+      "heading": "Ausschließende Keywords zum Start",
+      "intro": "Passen Sie die Liste an und ergänzen Sie sie anhand des Berichts zu den Suchbegriffen.",
+      "items": [
+        "mieten und zur Miete",
+        "Job, Stellenangebot, Ausbildung",
+        "gebraucht, Altbau, Zwangsversteigerung",
+        "Ferienwohnung",
+        "Bauanleitung, Kosten selber bauen",
+        "Städte außerhalb des Einzugsgebiets"
+      ],
+      "ordered": false
+    },
+    {
+      "type": "steps",
+      "heading": "Kampagne in fünf Schritten aufsetzen",
+      "intro": "Legen Sie das Konto auf das eigene Unternehmen an, damit Daten und Historie auch bei einem Agenturwechsel bleiben.",
+      "items": [
+        {
+          "title": "Ziel bestimmen",
+          "text": "Exposé-Anfrage, Terminbuchung oder Eintrag in die Warteliste."
+        },
+        {
+          "title": "Zielseite prüfen",
+          "text": "Sie muss mobil schnell verständlich sein und halten, was die Anzeige ankündigt."
+        },
+        {
+          "title": "Gebiet wählen",
+          "text": "Einzugsgebiet der erwarteten Käufer, getrennt nach Anwesenheit und Interesse prüfen."
+        },
+        {
+          "title": "Messung einrichten",
+          "text": "UTM-Parameter vergeben und die gewählte Messung datenschutzrechtlich prüfen."
+        },
+        {
+          "title": "Wöchentlich pflegen",
+          "text": "Suchbegriffe sichten, Ausschlüsse ergänzen, ausverkaufte Typen abschalten."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Targeting für Wohnraum: was Google vorgibt",
+      "body": "Google führt Immobilien in seiner [Richtlinie für personalisierte Werbung](https://support.google.com/adspolicy/answer/143465?hl=de) als Kategorie des Zugangs zu Chancen. Die daran geknüpften Einschränkungen gelten ausdrücklich für die Vereinigten Staaten und Kanada: Dort darf nicht nach Geschlecht, Alter, Elternstatus, Familienstand oder Postleitzahl ausgerichtet werden; in Kanada bleibt die dreistellige Forward Sortation Area zulässig.\n\nLaut den [Fragen und Antworten von Google](https://support.google.com/adspolicy/answer/9997418?hl=de) zählt Werbung für eine einzelne Wohnimmobilie zum Verkauf dazu, und maßgeblich ist das Zielgebiet der Anzeige, nicht der Sitz des Werbetreibenden. Wer etwa Käufer in den USA anspricht, ist also betroffen. Für Kampagnen in Deutschland gelten daneben die allgemeinen Richtlinien, darunter Grenzen bei sensiblen Interessenkategorien, sowie das geltende Recht."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Richtlinien ändern sich",
+      "body": "Prüfen Sie den aktuellen Stand direkt bei Google, bevor eine Kampagne startet. Dieser Beitrag gibt die verlinkten Seiten zusammengefasst wieder und ist keine Rechtsberatung."
+    },
+    {
+      "type": "compare",
+      "heading": "Anzeigentext: vage oder konkret",
+      "left": {
+        "title": "Vage",
+        "items": [
+          "Traumwohnung sichern",
+          "Exklusives Wohnen mit Lifestyle",
+          "Jetzt zugreifen"
+        ]
+      },
+      "right": {
+        "title": "Konkret",
+        "items": [
+          "Neubauwohnungen in der genannten Gemeinde",
+          "Zimmerzahlen, die wirklich noch frei sind",
+          "Grundrisse und Verfügbarkeit online ansehen"
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "heading": "Zielseite und Auswertung",
+      "body": "Die Anzeige ist nur der Anfang. Auf der Zielseite will der Besucher Lage, verfügbare Wohnungen, Grundrisse und den nächsten Schritt sehen. In flatplan.de sind Wohnungen in der 3D-Ansicht anklickbar, mit Live-Status und Anfragen samt Wohnungsnummer; die UTM-Auswertung zeigt, aus welcher Kampagne Besuche kamen. Siehe [Funktionen](/features) und [3D-Grundrisse](/funktionen/3d-grundrisse).\n\nHalten Sie je Kampagne Ausgaben, Anfragen, Termine und Reservierungen nebeneinander. Wie das ins Gesamtbudget passt, beschreibt der Beitrag zum [Marketingbudget](/blog/vermarktungsbudget-neubau-planen)."
+    },
+    {
+      "type": "text",
+      "heading": "Keyword-Optionen bewusst wählen",
+      "body": "Google Ads unterscheidet weitgehend passende Keywords, Wortgruppen und genau passende Begriffe. Je weiter die Option, desto mehr Suchanfragen werden bedient, auch solche, an die Sie nicht gedacht haben. Für kleine Budgets und enge Gebiete ist ein Start mit Wortgruppen und genauen Begriffen gut kontrollierbar.\n\nLesen Sie in den ersten Wochen den Bericht zu den Suchbegriffen mehrmals. Dort sehen Sie, wonach tatsächlich gesucht wurde. Was nicht passt, kommt auf die Ausschlussliste. Was gut passt, erhält bei Bedarf eine eigene Anzeige."
+    },
+    {
+      "type": "text",
+      "heading": "Standort und Einzugsgebiet",
+      "body": "Käufer kommen nicht nur aus der Gemeinde. Pendlerachsen, Nachbarorte und die nächstgrößere Stadt gehören oft dazu. Fragen Sie bei früheren Projekten nach, woher Käufer kamen, und bilden Sie daraus das Zielgebiet.\n\nPrüfen Sie in den Standortoptionen, ob Anzeigen an Personen ausgeliefert werden sollen, die sich im Gebiet aufhalten, oder auch an solche, die lediglich Interesse daran zeigen. Zweiteres kann Zuzügler erreichen, bringt aber unter Umständen Klicks von weit her. Eine getrennte Kampagne macht den Unterschied messbar."
+    },
+    {
+      "type": "list",
+      "heading": "Anzeigenerweiterungen sinnvoll nutzen",
+      "intro": "Zusätze geben mehr Information, sofern sie stimmen und gepflegt werden.",
+      "items": [
+        "Sitelinks zu Wohnungsübersicht, Lage und Kontakt",
+        "Zusatzinformationen wie Stellplatz oder Balkon, nur wenn zutreffend",
+        "Standort des Verkaufsraums, falls regelmäßig besetzt",
+        "Anrufoption nur zu Zeiten, in denen jemand abnimmt"
+      ],
+      "ordered": false
+    },
+    {
+      "type": "text",
+      "heading": "Die ersten vier Wochen",
+      "body": "In der ersten Woche prüfen Sie, ob Anzeigen ausgeliefert werden, Links funktionieren und Formulare ankommen. In der zweiten und dritten Woche bereinigen Sie Suchbegriffe. In der vierten entscheiden Sie anhand von Anfragen und Gesprächen, welche Gruppe mehr Budget erhält.\n\nÄndern Sie nicht täglich alles zugleich, sonst lässt sich keine Wirkung zuordnen. Notieren Sie Änderungen mit Datum. Beachten Sie auch, dass Klickzahlen im Werbekonto und Besuche in Ihrer eigenen Messung voneinander abweichen können, weil beide unterschiedlich zählen."
+    },
+    {
+      "type": "text",
+      "heading": "Zusammenarbeit mit einer Agentur",
+      "body": "Wenn eine Agentur die Kampagnen betreut, vereinbaren Sie Zugriff auf das Konto, die Trennung von Werbebudget und Honorar und einen festen Bericht. Fragen Sie, welche Änderungen vorgenommen wurden und warum. Ein Bericht, der nur Klicks und Einblendungen nennt, reicht für Entscheidungen nicht.\n\nLiefern Sie der Agentur im Gegenzug aktuelle Verfügbarkeiten und Rückmeldungen zur Qualität der Anfragen. Ohne diese Information optimiert sie auf Formulare, die vielleicht nie zu einem Gespräch führen. Ein kurzer Austausch nach Vertriebsterminen genügt. Sind nur noch wenige Einheiten frei, passen Sie Texte und Begriffe an, damit niemand nach Wohnungstypen sucht und klickt, die es nicht mehr gibt. Für Vertriebspartner gibt die Seite [Immobilienmakler](/branchen/immobilienmakler) einen Überblick."
+    },
+    {
+      "type": "checklist",
+      "heading": "Vor dem Freischalten",
+      "items": [
+        "Konto und Abrechnung auf das eigene Unternehmen",
+        "Angaben in Anzeigen stimmen mit der Zielseite überein",
+        "Pflichtangaben für beworbene Gebäude geprüft, etwa zum [Energieausweis](/blog/energieausweis-neubau-anzeige-vor-fertigstellung)",
+        "Einwilligung und Datenschutzhinweise für das Formular vorhanden",
+        "Zuständigkeit für die schnelle Antwort geklärt",
+        "Enddatum oder Abschaltregel bei Ausverkauf"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Was kosten Google Ads für Immobilien?",
+      "a": "Das hängt von Ort, Begriffen und Wettbewerb ab. Der Keyword-Planer liefert Schätzungen für Ihr Gebiet; belastbar wird es erst mit eigenen Kampagnendaten."
+    },
+    {
+      "q": "Darf ich in Deutschland nach Alter ausrichten?",
+      "a": "Die genannten Wohnraum-Einschränkungen von Google beziehen sich auf die USA und Kanada. Prüfen Sie dennoch die allgemeinen Richtlinien, das Datenschutzrecht und mögliche Benachteiligungen."
+    },
+    {
+      "q": "Braucht jedes Projekt ein eigenes Konto?",
+      "a": "In der Regel genügt ein Konto des Unternehmens mit eigenen Kampagnen je Projekt. So bleiben Budgets und Auswertung getrennt."
+    },
+    {
+      "q": "Wie lange sollte ein Test laufen?",
+      "a": "Lange genug, um mehrere Wochen und genügend Klicks zu sehen. Bei kleinen Zielgebieten dauert das entsprechend länger."
+    },
+    {
+      "q": "Sind Anzeigen auf den Namen von Wettbewerbsprojekten sinnvoll?",
+      "a": "Sie bergen kennzeichen- und wettbewerbsrechtliche Risiken, besonders wenn der fremde Name im Anzeigentext erscheint. Prüfen Sie das vorher rechtlich."
+    },
+    {
+      "q": "Reicht eine Kampagne ohne Conversion-Messung?",
+      "a": "Sie läuft, lässt sich aber kaum steuern. Legen Sie zumindest gekennzeichnete Links an und erfassen Sie im Gespräch, wie Interessenten aufmerksam wurden."
+    }
+  ],
+  "related": [
+    "neubau-kampagnen-utm-tracking",
+    "vermarktungsbudget-neubau-planen",
+    "projektwebseite-neubau"
+  ],
+  "cta": {
+    "title": "Klicks auf eine Seite führen, die Fragen beantwortet",
+    "text": "Sehen Sie, wie Wohnungsauswahl, Verfügbarkeit und Anfrage zusammenspielen."
+  }
+}

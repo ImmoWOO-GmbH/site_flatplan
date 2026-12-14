@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import JsonLd, { breadcrumbs } from "@/components/JsonLd";
-import { formatDate, getAllPosts, getPost, imageUrl, toSummary } from "@/lib/posts";
+import { formatDate, getAllPosts, getPost, postImage, toSummary } from "@/lib/posts";
 import { pageMetadata, site } from "@/lib/site";
 import { faqSchema } from "@/lib/faq";
 import { BlockView, Inline, tocOf } from "@/components/blog/PostBody";
@@ -23,7 +23,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const post = getPost(slug);
   if (!post) return {};
-  const image = { url: imageUrl(post.image), alt: post.imageAlt };
+  const src = postImage(post);
+  const image = src ? { url: src, alt: post.imageAlt } : undefined;
   const meta = pageMetadata({ title: post.seoTitle ?? post.title, description: post.description, path: `/blog/${post.slug}`, image });
   return {
     ...meta,
@@ -51,6 +52,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
     .filter((p, i, arr) => p.slug !== post.slug && arr.findIndex((x) => x.slug === p.slug) === i)
     .slice(0, 3);
   const toc = tocOf(post.sections);
+  const img = postImage(post);
   const mid = Math.ceil(post.sections.length / 2);
 
   const articleSchema = {
@@ -58,7 +60,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
     "@type": "BlogPosting",
     headline: post.title,
     description: post.description,
-    image: `${site.url}${imageUrl(post.image)}`,
+    ...(img ? { image: `${site.url}${img}` } : {}),
     datePublished: post.date,
     dateModified: post.updated ?? post.date,
     inLanguage: "de-DE",
@@ -107,9 +109,11 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
                 ) : null}
               </p>
             </div>
-            <div className="post-hero-img">
-              <Image src={imageUrl(post.image)} alt={post.imageAlt} fill priority sizes="(min-width:1024px) 40rem, 100vw" />
-            </div>
+            {img ? (
+              <div className="post-hero-img">
+                <Image src={img} alt={post.imageAlt} fill priority sizes="(min-width:1024px) 40rem, 100vw" />
+              </div>
+            ) : null}
           </div>
         </div>
       </header>
