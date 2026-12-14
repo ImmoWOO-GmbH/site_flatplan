@@ -16,6 +16,19 @@ export type InquiryInput = {
   fields?: Record<string, unknown>;
 };
 
+// Rate-Limit (429): im Hintergrund erneut versuchen, damit keine Anfrage in ClickUp fehlt.
+function retryLater(url: string, init: RequestInit): void {
+  void (async () => {
+    for (const seconds of [30, 60, 120]) {
+      await new Promise((r) => setTimeout(r, seconds * 1000));
+      const res = await fetch(url, { ...init, signal: AbortSignal.timeout(10000) }).catch(() => null);
+      if (res?.ok) return;
+      if (res && res.status !== 429) break;
+    }
+    console.error("ClickUp: Aufgabe auch nach Wiederholung nicht angelegt.");
+  })();
+}
+
 export async function createInquiryTask(input: InquiryInput): Promise<void> {
   const token = process.env.CLICKUP_TOKEN;
   if (!token) return;
@@ -47,7 +60,8 @@ export async function createInquiryTask(input: InquiryInput): Promise<void> {
     );
 
     const title = (input.titleOverride?.trim() || input.name?.trim() || input.subject?.trim() || "Neue Anfrage").slice(0, 200);
-    const res = await fetch(`https://api.clickup.com/api/v2/list/${listId}/task`, {
+    const url = `https://api.clickup.com/api/v2/list/${listId}/task`;
+    const init = {
       method: "POST",
       headers: { Authorization: token, "Content-Type": "application/json" },
       body: JSON.stringify({
@@ -57,8 +71,9 @@ export async function createInquiryTask(input: InquiryInput): Promise<void> {
         custom_item_id: 0,
         tags: [input.brand.toLowerCase()],
       }),
-      signal: AbortSignal.timeout(5000),
-    });
+    };
+    const res = await fetch(url, { ...init, signal: AbortSignal.timeout(5000) });
+    if (res.status === 429) retryLater(url, init);
     let taskId: string | undefined;
     if (!res.ok) console.error(`ClickUp: Aufgabe nicht angelegt (HTTP ${res.status}).`);
     else taskId = ((await res.json().catch(() => null)) as { id?: string } | null)?.id;
