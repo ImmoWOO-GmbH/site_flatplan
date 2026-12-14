@@ -162,6 +162,19 @@ export default function FeaturesPage() {
       </Section>
 
       <Section id="video" labelledBy="video-title">
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@type": "VideoObject",
+            name: "Der Wohnungsfinder in 70 Sekunden",
+            description: "Vom Gebäude zur Wohnung, zum Grundriss und zur Anfrage. Projekt und Wohnungsdaten im Video sind Beispieldaten.",
+            thumbnailUrl: "https://flatplan.de/videos/flatplan-wohnungsfinder-demo.webp",
+            contentUrl: "https://flatplan.de/videos/flatplan-wohnungsfinder-demo.mp4",
+            uploadDate: "2026-12-14T00:00:00+01:00",
+            duration: "PT1M10S",
+            inLanguage: "de",
+          }}
+        />
         <PanelHead
           id="video-title"
           title="Der Wohnungsfinder in 70 Sekunden."
