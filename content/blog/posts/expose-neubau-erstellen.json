@@ -75,7 +75,7 @@
       "type": "callout",
       "tone": "warning",
       "title": "Rechtliche Angaben sorgfältig prüfen",
-      "body": "Das Gebäudeenergiegesetz (GEG) schreibt für kommerzielle Immobilienanzeigen bestimmte Pflichtangaben aus dem Energieausweis vor. Außerdem müssen Visualisierungen und Möblierungen als solche erkennbar sein, und verbindliche Aussagen gehören in Baubeschreibung und Vertrag. Lassen Sie Ihre Vorlage einmal juristisch prüfen. Dieser Artikel ist keine Rechtsberatung."
+      "body": "Das Gebäudeenergiegesetz (GEG) schreibt für kommerzielle Immobilienanzeigen bestimmte Pflichtangaben aus dem Energieausweis vor. Außerdem müssen Visualisierungen und Möblierungen als solche erkennbar sein, und verbindliche Aussagen gehören in Baubeschreibung und Vertrag. Ab dem 1. Januar 2027 gilt: Für Energieausweise, die ab diesem Tag ausgestellt werden, nennt die Anzeige unter anderem Ausstellungsdatum und Primärenergiebedarf statt der bisherigen Endenergiewerte; für ältere Ausweise bleiben die bisherigen Angaben (BGBl. 2026 I Nr. 226, §§ 87 und 112). Lassen Sie Ihre Vorlage einmal juristisch prüfen. Dieser Artikel ist keine Rechtsberatung."
     },
     {
       "type": "steps",
@@ -150,7 +150,7 @@
   "faq": [
     { "q": "Was gehört in ein Exposé für eine Neubauwohnung?", "a": "Wohnungsnummer, Fläche, Zimmer, Grundriss mit Maßen und Himmelsrichtung, Lage im Gebäude, Kaufpreis, Energiekennwerte, voraussichtliche Fertigstellung, Ausstattungsüberblick und ein klarer Ansprechpartner. Visualisierungen sollten als solche gekennzeichnet sein." },
     { "q": "Muss der Preis im Neubau-Exposé stehen?", "a": "Gesetzlich nicht zwingend, für Interessenten aber entscheidend. Wenn Sie Preise nennen, sollten sie beim Abruf aktuell sein oder ein sichtbares Stand-Datum tragen." },
-    { "q": "Welcher Energieausweis gilt bei Neubauten?", "a": "Für Neubauten wird in der Regel ein Bedarfsausweis auf Basis der Planung erstellt. Die nach GEG geforderten Kennwerte gehören in kommerzielle Anzeigen. Lassen Sie die konkreten Pflichtangaben im Einzelfall prüfen." },
+    { "q": "Welcher Energieausweis gilt bei Neubauten?", "a": "Für Neubauten wird in der Regel ein Bedarfsausweis auf Basis der Planung erstellt. Ab dem 1. Januar 2027 gilt: Für Energieausweise, die ab diesem Tag ausgestellt werden, nennt die Anzeige unter anderem Ausstellungsdatum und Primärenergiebedarf statt der bisherigen Endenergiewerte; für ältere Ausweise bleiben die bisherigen Angaben (BGBl. 2026 I Nr. 226, §§ 87 und 112). Die nach GEG geforderten Kennwerte gehören in kommerzielle Anzeigen. Lassen Sie die konkreten Pflichtangaben im Einzelfall prüfen." },
     { "q": "Warum Exposés nur nach Double-Opt-in versenden?", "a": "Der Double-Opt-in belegt, dass die E-Mail-Adresse dem Interessenten gehört, dokumentiert die Anforderung und liefert dem Vertrieb einen verifizierten Kontakt mit Bezug zu einer bestimmten Wohnung." },
     { "q": "Wie oft sollte ein Neubau-Exposé aktualisiert werden?", "a": "Bei jeder Änderung von Preis, Status oder wesentlichen Planungsdaten. Mit dynamisch erzeugten Exposés geschieht das automatisch, bei statischen PDFs muss es manuell und mit Versionsdatum erfolgen." }
   ],
