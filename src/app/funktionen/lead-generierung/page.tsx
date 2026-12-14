@@ -135,7 +135,11 @@ export default function AnfragenPage() {
             </p>
             <p>
               Das erste Gespräch beginnt damit beim konkreten Objekt. Ihr Vertrieb kann priorisieren, wer eine freie Wohnung angefragt hat und wer eine bereits
-              reservierte. Mehr dazu im Artikel{" "}
+              reservierte, weil der{" "}
+              <Link href="/funktionen/live-status" className="inline-link">
+                Reservierungsstatus
+              </Link>{" "}
+              je Wohnung gepflegt ist. Mehr dazu im Artikel{" "}
               <Link href="/blog/lead-qualitaet-verdoppeln" className="inline-link">
                 Lead-Qualität im Neubau verbessern
               </Link>
