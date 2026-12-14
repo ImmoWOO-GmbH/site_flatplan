@@ -35,7 +35,7 @@ export default function Footer() {
               <p className="footer-title">{g.title}</p>
               <ul>
                 {g.links.map((l) => (
-                  <li key={l.href + l.label}>
+                  <li key={l.label}>
                     <Link href={l.href} className="footer-link">
                       <span className="link-underline">{l.label}</span>
                     </Link>
