@@ -161,6 +161,29 @@ export default function FeaturesPage() {
         </div>
       </Section>
 
+      <Section id="video" labelledBy="video-title">
+        <PanelHead
+          id="video-title"
+          title="Der Wohnungsfinder in 70 Sekunden."
+          aside={<p>Vom Gebäude zur Wohnung, zum Grundriss und zur Anfrage. Projekt und Wohnungsdaten im Video sind Beispieldaten.</p>}
+        />
+        <div className="panel-body">
+          <video
+            controls
+            playsInline
+            preload="none"
+            poster="/videos/flatplan-wohnungsfinder-demo.webp"
+            aria-label="Demo des Wohnungsfinders: Wohnung wählen, Grundriss ansehen, Anfrage senden"
+            style={{ width: "100%", height: "auto", aspectRatio: "16 / 9", borderRadius: "12px", display: "block" }}
+          >
+            <source src="/videos/flatplan-wohnungsfinder-demo.mp4" type="video/mp4" />
+          </video>
+          <p style={{ marginTop: "1.5rem" }}>
+            <ButtonLink href="/demo?utm_source=website&utm_medium=video&utm_campaign=demo-video">Demo für Ihr Projekt anfragen</ButtonLink>
+          </p>
+        </div>
+      </Section>
+
       <Section id="live-demo" tone="page" labelledBy="demo-title">
         <PanelHead
           id="demo-title"
