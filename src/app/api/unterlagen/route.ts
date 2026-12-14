@@ -18,7 +18,7 @@ function limited(key: string, max: number): boolean {
   return recent.length > max;
 }
 
-const clean = (v: unknown, max = 200) => (typeof v === "string" ? v.replace(/[\u0000-\u001f\u007f  ]+/g, " ").trim().slice(0, max) : "");
+const clean = (v: unknown, max = 200) => (typeof v === "string" ? v.replace(/[\u0000-\u001f\u007f\u2028\u2029]+/g, " ").trim().slice(0, max) : "");
 const fail = (error: string, status: number) => NextResponse.json({ error }, { status });
 
 export async function POST(request: Request) {
