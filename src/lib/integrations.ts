@@ -113,10 +113,10 @@ export const integrations: Integration[] = [
     slug: "openimmo",
     name: "OpenImmo",
     kind: "standard",
-    title: "OpenImmo-Export für Neubauprojekte",
+    title: "OpenImmo-XML-Export für Neubauprojekte",
     description:
       "OpenImmo-Export aus dem Wohnungsfinder: Was der Standard ist, wer ihn pflegt und wie Wohnungsdaten aus dem Finder an Portale und Software gehen.",
-    h1: "OpenImmo-Export: Wohnungsdaten aus dem Finder an Portale und Software.",
+    h1: "OpenImmo-XML-Export: Wohnungsdaten aus dem Finder an Portale und Software.",
     lead: "Der Wohnungsfinder kann dieselben Wohnungsdaten als OpenImmo-XML ausgeben. Sie pflegen die Einheiten einmal im Dashboard.",
     facts: [
       {
@@ -135,6 +135,7 @@ export const integrations: Integration[] = [
     ],
     status: "Export verfügbar. Welche Version und welche Felder Ihr Zielsystem erwartet, stimmen wir vorab ab.",
     faq: [
+      { q: "Was ist OpenImmo-XML?", a: "OpenImmo ist ein Standard für den Datenaustausch zwischen Maklersoftware und Portalen, gepflegt vom OpenImmo e.V. Die XML-Version ist weit verbreitet. Der Wohnungsfinder gibt seine Wohnungsdaten in diesem Format aus." },
       { q: "Wohin kann ich den Export senden?", a: "An Portale und Software, die OpenImmo annehmen. Ob und wie ein bestimmtes Portal Dateien akzeptiert, bestimmt das Portal." },
       { q: "Ist der Export zertifiziert?", a: "Wir behaupten keine Zertifizierung. Wir geben die Daten im OpenImmo-Format aus und stimmen Version und Felder mit Ihnen ab." },
       { q: "Was ist mit OpenImmo 2.0?", a: "Laut OpenImmo e.V. ist die endgültige 2.0 für Ende 2026 erwartet. Wir sagen in der Demo, was heute unterstützt wird." },
