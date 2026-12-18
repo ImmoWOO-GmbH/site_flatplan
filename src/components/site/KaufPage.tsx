@@ -5,6 +5,7 @@ import { faqSchema, type FaqItem } from "@/lib/faq";
 import { ButtonLink, CheckList, IconCard, PageHead, PanelHead, Section, StepRail } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import { BedarfsCheck } from "@/components/site/BedarfsCheck";
 
 export type KaufPageProps = {
   name: string;
@@ -19,6 +20,10 @@ export type KaufPageProps = {
   checks: string[];
   links: { href: string; label: string }[];
   faq: FaqItem[];
+  /** Kürze-Box: 2-3 Sätze aus belegten Angaben dieser Seite */
+  summary: string;
+  /** Quellen: Seiten oder Normen, auf die sich die Angaben stützen */
+  sources: { href: string; label: string }[];
 };
 
 export function KaufPage(p: KaufPageProps) {
@@ -34,6 +39,25 @@ export function KaufPage(p: KaufPageProps) {
           </ButtonLink>
         </div>
       </PageHead>
+
+      <Section tone="soft" labelledBy="kurz-title">
+        <div className="kurz-box">
+          <h2 id="kurz-title">Kurz gesagt</h2>
+          <p>{p.summary}</p>
+          <p className="kauf-stand">Stand: 18.12.2026 · Redaktion flatplan.de</p>
+        </div>
+        <nav className="kauf-toc" aria-label="Inhaltsverzeichnis" style={{ marginTop: "1.25rem" }}>
+          <strong>Auf dieser Seite</strong>
+          <ul>
+            <li><a href="#angebot-title">{p.offerTitle.replace(/\.$/, "")}</a></li>
+            <li><a href="#ablauf-title">{p.stepsTitle.replace(/\.$/, "")}</a></li>
+            <li><a href="#check-title">{p.checkTitle.replace(/\.$/, "")}</a></li>
+            <li><a href="#bedarf-title">Bedarfs-Check</a></li>
+            <li><a href="#faq-title">Häufige Fragen</a></li>
+            <li><a href="#quellen-title">Quellen</a></li>
+          </ul>
+        </nav>
+      </Section>
 
       <Section labelledBy="angebot-title">
         <PanelHead id="angebot-title" title={p.offerTitle} />
@@ -72,10 +96,39 @@ export function KaufPage(p: KaufPageProps) {
         </div>
       </Section>
 
+      <Section tone="soft" labelledBy="bedarf-title">
+        <h2 id="bedarf-title" className="type-section">
+          Bedarfs-Check: in drei Fragen zum Terminwunsch.
+        </h2>
+        <div style={{ marginTop: "1.25rem" }}>
+          <BedarfsCheck />
+        </div>
+      </Section>
+
       <Section tone="page" labelledBy="faq-title">
         <PanelHead id="faq-title" title="Häufige Fragen." />
         <div className="panel-body">
           <Faq items={p.faq} />
+        </div>
+      </Section>
+
+      <Section labelledBy="quellen-title">
+        <h2 id="quellen-title" className="type-section">
+          Quellen.
+        </h2>
+        <div className="stack text-body" style={{ marginTop: "1.25rem" }}>
+          <p>
+            Die Angaben dieser Seite stützen sich auf unsere eigenen Seiten:{" "}
+            {p.sources.map((l, i) => (
+              <span key={l.href}>
+                {i > 0 ? ", " : ""}
+                <Link href={l.href} className="inline-link">
+                  {l.label}
+                </Link>
+              </span>
+            ))}
+            . Stand 18.12.2026.
+          </p>
         </div>
       </Section>
 

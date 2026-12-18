@@ -3171,3 +3171,19 @@ a.thumb-row:hover .thumb img {
     padding-bottom: 4.5rem;
   }
 }
+
+/* Kaufabsicht-Seiten: Kürze-Box, Stand, Inhaltsverzeichnis, Bedarfs-Check */
+.kurz-box { border-left: 4px solid var(--brand); background: var(--soft); border-radius: 0 var(--radius-card) var(--radius-card) 0; padding: 1.25rem 1.5rem; }
+.kurz-box h2 { font-size: 1.1rem; margin: 0 0 0.4rem; }
+.kurz-box p { margin: 0; }
+.kauf-stand { font-size: 0.875rem; color: var(--body); margin: 0.9rem 0 0; }
+.kauf-toc ul { list-style: none; padding: 0; margin: 0.5rem 0 0; display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; }
+.kauf-toc a { text-decoration: underline; }
+.bedarfs-check { display: grid; gap: 1.25rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-card); padding: clamp(1.25rem, 3vw, 2rem); box-shadow: var(--shadow-card); }
+.bedarfs-check fieldset { border: 0; padding: 0; margin: 0; }
+.bedarfs-check legend { font-weight: 600; margin-bottom: 0.5rem; padding: 0; }
+.bedarfs-opts { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.bedarfs-opts label { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1.1rem; border: 1px solid var(--line); border-radius: 999px; cursor: pointer; background: var(--surface); }
+.bedarfs-opts label.on { border-color: var(--brand); background: var(--soft); }
+.bedarfs-opts input { position: absolute; opacity: 0; pointer-events: none; }
+.bedarfs-opts label:focus-within { outline: 3px solid var(--brand); outline-offset: 2px; }

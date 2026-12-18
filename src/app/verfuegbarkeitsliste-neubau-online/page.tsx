@@ -46,6 +46,8 @@ export default function Page() {
         { href: "/use-cases/neubauvertrieb", label: "Neubau-Vorverkauf" },
         { href: "/vertriebssoftware-bautraeger", label: "Vertriebssoftware für Bauträger" },
       ]}
+      summary="Statt einer PDF- oder Excel-Liste pflegen Sie Status frei, reserviert und verkauft einmal im Dashboard, und Fassade, Etagenplan, Exposé und QR-Seite zeigen sofort denselben Stand. Eine Preisliste als CSV oder Excel exportieren Sie bei Bedarf aus denselben Daten."
+      sources={[{ href: "/preise", label: "Preise" }, { href: "/funktionen/live-status", label: "Live-Status" }, { href: "/blog/pdf-preisliste-ersetzen", label: "PDF-Preisliste ersetzen" }]}
       faq={[
         { q: "Ersetzt der Finder die Excel-Liste ganz?", a: "Der Status wird im Dashboard gepflegt. Eine Preisliste als CSV oder Excel exportieren Sie bei Bedarf aus denselben Daten." },
         { q: "Wer darf den Status ändern?", a: "Das legen Sie über Rollen im Dashboard fest. Jede Änderung wird protokolliert." },

@@ -56,8 +56,12 @@ export default function DemoFunnel() {
     const q = new URLSearchParams(window.location.search);
     const rolle = q.get("rolle") ?? "";
     const einheiten = q.get("einheiten") ?? "";
+    const check = (q.get("check") ?? "").slice(0, 200);
+    const aktuell = q.get("aktuell") ?? "";
     setV((s) => ({
       ...s,
+      nachricht: check ? `Bedarfs-Check: ${check}` : s.nachricht,
+      aktuell: (currentSheets as readonly string[]).includes(aktuell) ? [aktuell] : s.aktuell,
       rolle: (roles as readonly string[]).includes(rolle) ? rolle : s.rolle,
       einheiten: /^\d{1,5}$/.test(einheiten) ? einheiten : s.einheiten,
     }));

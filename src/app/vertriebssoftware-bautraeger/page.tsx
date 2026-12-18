@@ -47,6 +47,8 @@ export default function Page() {
         { href: "/funktionen/integrationen", label: "Integrationen" },
         { href: "/ablauf", label: "Ablauf und Unterlagen" },
       ]}
+      summary="flatplan.de bündelt den Neubauvertrieb in einem Wohnungsfinder: Status und Preise einmal im Dashboard pflegen, Anfragen mit Wohnungsnummer erhalten, Export per OpenImmo sowie CSV oder Excel. Es gibt ein einmaliges Setup und eine monatliche Lizenz nach Wohneinheiten; eine konkrete Zahl nennen wir nach der Demo."
+      sources={[{ href: "/preise", label: "Preise" }, { href: "/funktionen/integrationen", label: "Integrationen" }, { href: "/ablauf", label: "Ablauf und Unterlagen" }]}
       faq={[
         { q: "Was kostet die Vertriebssoftware?", a: "Es gibt ein einmaliges Setup und eine monatliche Lizenz nach Wohneinheiten, Häusern und Ansichten. Eine konkrete Zahl nennen wir nach der Demo und der Sichtung Ihrer Unterlagen, Details unter Preise." },
         { q: "Brauchen wir zusätzlich ein CRM?", a: "Nein. Anfragen landen im Dashboard. Nutzen Sie onOffice, Propstack oder Flowfact, binden wir es optional an." },
