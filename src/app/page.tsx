@@ -10,8 +10,8 @@ import {
   BrandCard,
   ButtonLink,
   CheckList,
+  IconCard,
   PanelHead,
-  PointList,
   Section,
   ServiceCard,
   SplitImage,
@@ -94,6 +94,38 @@ const features = [
   },
 ];
 
+const overview = [
+  {
+    title: "Für Käufer",
+    links: [
+      { href: "/funktionen/3d-grundrisse", label: "Fassade, Etagenplan und 3D-Grundriss" },
+      { href: "/use-cases/virtuelle-besichtigung", label: "360°-Rundgang aus dem 3D-Modell" },
+      { href: "/funktionen/matterport-rundgang", label: "Matterport-Rundgang je Wohnung" },
+      { href: "/funktionen/sonnenstand", label: "Sonnenstand-Simulation" },
+      { href: "/funktionen/living-configurator", label: "Living Configurator" },
+      { href: "/funktionen/live-status", label: "Live-Status und Merkliste" },
+    ],
+  },
+  {
+    title: "Für den Vertrieb",
+    links: [
+      { href: "/funktionen/lead-generierung", label: "Anfragen mit Wohnungsnummer und Suchagent" },
+      { href: "/funktionen/fragebogen-und-berichte", label: "Fragebogen, Vorab-Link und Wochenbericht" },
+      { href: "/funktionen/pdf-expose", label: "Exposé, Preisliste und QR-Codes" },
+      { href: "/funktionen/ab-tests", label: "A/B-Test für den Einstiegstext" },
+    ],
+  },
+  {
+    title: "Für Projektleitung und IT",
+    links: [
+      { href: "/funktionen/integrationen", label: "Dashboard, CRM und OpenImmo" },
+      { href: "/funktionen/anmeldung-passkey", label: "Anmeldung mit Passkey, Rollen, Protokoll" },
+      { href: "/funktionen/ki-zugriff-mcp", label: "MCP-Zugriff aus Claude und ChatGPT" },
+      { href: "/flatplan-vs-beyonity", label: "flatplan und beyonity im Vergleich" },
+    ],
+  },
+];
+
 const units = [
   { id: "WE 1.02", rooms: "2", area: "58,4 m²", price: "472.000 €", status: "verkauft" },
   { id: "WE 2.03", rooms: "3", area: "84,3 m²", price: "689.000 €", status: "frei" },
@@ -137,6 +169,22 @@ const faq: FaqItem[] = [
   {
     q: "Wer pflegt Status und Preise?",
     a: "Ihr Team, im Dashboard. Eine Änderung erscheint sofort auf Fassade, Etagenplan, Preisliste, Exposé und QR-Seite. Über Rollen legen Sie fest, wer was ändern darf.",
+  },
+  {
+    q: "Können Interessenten die Ausstattung im 3D-Modell wählen?",
+    a: "Ja, mit dem Living Configurator, einer optionalen Erweiterung. Interessenten wählen Möbel, Boden, Wandfarbe oder Küche, sehen jeden Aufpreis und senden die Konfiguration als Anfrage. Er braucht ein vorbereitetes 3D-Modell und wird pro Projekt eingeschaltet.",
+  },
+  {
+    q: "Lässt sich ein Matterport-Rundgang einbinden?",
+    a: "Ja. Link oder Modell-ID des Matterport-Rundgangs im Dashboard eintragen und der Wohnung zuordnen. Im Finder öffnet der Knopf 3D-Rundgang ihn an der Wohnung. Den Rundgang selbst erstellen Sie bei Matterport.",
+  },
+  {
+    q: "Kann ich den Wohnungsfinder aus Claude oder ChatGPT bedienen?",
+    a: "Ja, über den MCP-Zugriff. Sie verbinden Claude oder ChatGPT mit Ihrem Konto und lesen oder pflegen Projekte, Wohnungen und Anfragen. Es gelten Ihre Rollen, kritische Aktionen verlangen eine Bestätigung.",
+  },
+  {
+    q: "Wie unterscheidet sich flatplan von beyonity?",
+    a: "Beides sind Anbieter für digitalen Wohnungsvertrieb mit unterschiedlichem Zuschnitt. Einen sachlichen Vergleich mit Quelle und Stand finden Sie auf der Seite flatplan und beyonity im Vergleich.",
   },
   {
     q: "Wie wird abgerechnet?",
@@ -209,20 +257,24 @@ export default function Home() {
 
       {/* Ausgangslage */}
       <div className="section tone-page">
-        <div className="container split">
+        <div className="container">
           <section aria-labelledby="problem-title">
             <p className="eyebrow">Vorverkauf heute</p>
             <h2 id="problem-title" className="type-section">
               Verkauft wird, bevor es etwas zu sehen gibt.
             </h2>
-            <p className="type-lead mt-s" style={{ marginTop: "1.25rem" }}>
+            <p className="type-lead mt-s" style={{ marginTop: "1.25rem", maxWidth: "56rem" }}>
               Die Bank verlangt eine Vorverkaufsquote, Käufer wollen ihre Wohnung sehen. Beides fällt in eine Phase, in der das Haus nur auf dem Plan existiert.
             </p>
-            <p className="note-box">
-              Der Wohnungsfinder macht aus Plänen eine Ansicht, in der jede Wohnung ihren Platz, ihren Preis und ihren aktuellen Status hat.
-            </p>
           </section>
-          <PointList items={problems} />
+          <div className="grid grid-3" style={{ marginTop: "2.5rem" }}>
+            {problems.map((p) => (
+              <IconCard key={p.title} icon={p.icon} title={p.title} text={p.text} />
+            ))}
+          </div>
+          <p className="note-box" style={{ marginTop: "2rem" }}>
+            Der Wohnungsfinder macht aus Plänen eine Ansicht, in der jede Wohnung ihren Platz, ihren Preis und ihren aktuellen Status hat.
+          </p>
         </div>
       </div>
 
@@ -262,6 +314,40 @@ export default function Home() {
         </div>
       </Section>
 
+      {/* Alle Funktionen */}
+      <Section labelledBy="uebersicht-title">
+        <PanelHead
+          id="uebersicht-title"
+          eyebrow="Funktionsüberblick"
+          title="Für Käufer, Vertrieb und Projektleitung."
+          aside={<p>Jede Funktion hat eine eigene Seite mit Ablauf und ehrlichen Grenzen. Die ganze Liste steht unter Funktionen.</p>}
+        />
+        <div className="panel-body grid grid-3">
+          {overview.map((g) => (
+            <article key={g.title} className="card icon-card reveal">
+              <h3 className="type-card" style={{ marginTop: 0 }}>
+                {g.title}
+              </h3>
+              <ul className="stack" style={{ listStyle: "none", padding: 0, margin: "1rem 0 0" }}>
+                {g.links.map((l) => (
+                  <li key={l.href}>
+                    <Link href={l.href} className="inline-link">
+                      {l.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </article>
+          ))}
+        </div>
+        <div className="section-foot">
+          <p>
+            <strong>Sie wollen es sehen?</strong> Die Demo zeigt Finder und Dashboard an einem laufenden Projekt.
+          </p>
+          <ButtonLink href="/demo?utm_source=website&utm_medium=startseite&utm_campaign=funktionsueberblick">Demo anfragen</ButtonLink>
+        </div>
+      </Section>
+
       {/* Anfragen */}
       <SplitImage
         id="anfragen-title"
@@ -288,13 +374,13 @@ export default function Home() {
 
       {/* Ein Datenstand */}
       <Section labelledBy="stand-title">
-        <div className="split center">
+        <p className="eyebrow">Ein Datenstand</p>
+        <h2 id="stand-title" className="type-section">
+          Einmal gepflegt, überall aktuell.
+        </h2>
+        <div className="split center" style={{ marginTop: "1.75rem" }}>
           <div>
-            <p className="eyebrow">Ein Datenstand</p>
-            <h2 id="stand-title" className="type-section">
-              Einmal gepflegt, überall aktuell.
-            </h2>
-            <p className="type-lead" style={{ marginTop: "1.25rem" }}>
+            <p className="type-lead">
               Preis geändert, Wohnung reserviert: Sie setzen den Stand im Dashboard. Fassade, Etagenplan, Preisliste, Exposé, QR-Seite und der Export an die Portale ziehen
               sofort nach.
             </p>
@@ -546,23 +632,21 @@ export default function Home() {
 
       {/* FAQ */}
       <Section tone="page" labelledBy="faq-title">
-        <div className="split split-4-8">
-          <div>
-            <p className="eyebrow">Häufige Fragen</p>
-            <h2 id="faq-title" className="type-section">
-              Fragen zum Wohnungsfinder.
-            </h2>
-            <p className="text-body" style={{ marginTop: "1rem", lineHeight: 1.7 }}>
-              Mehr zu Technik, Datenschutz und Ablauf finden Sie in den{" "}
-              <Link href="/faq" className="inline-link">
-                ausführlichen FAQ
-              </Link>
-              . Einen Überblick über Funktionen und Auswahlkriterien gibt der Ratgeber{" "}
-              <Link href="/blog/interaktiver-wohnungsfinder-was-ist-das" className="inline-link">
-                Was ist ein interaktiver Wohnungsfinder?
-              </Link>
-            </p>
-          </div>
+        <div>
+          <p className="eyebrow">Häufige Fragen</p>
+          <h2 id="faq-title" className="type-section">
+            Fragen zum Wohnungsfinder.
+          </h2>
+          <p className="text-body" style={{ margin: "1rem 0 2rem", lineHeight: 1.7, maxWidth: "56rem" }}>
+            Mehr zu Technik, Datenschutz und Ablauf finden Sie in den{" "}
+            <Link href="/faq" className="inline-link">
+              ausführlichen FAQ
+            </Link>
+            . Einen Überblick über Funktionen und Auswahlkriterien gibt der Ratgeber{" "}
+            <Link href="/blog/interaktiver-wohnungsfinder-was-ist-das" className="inline-link">
+              Was ist ein interaktiver Wohnungsfinder?
+            </Link>
+          </p>
           <Faq items={faq} />
         </div>
         <div style={{ marginTop: "2.5rem" }}>
