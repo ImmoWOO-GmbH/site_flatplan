@@ -38,6 +38,7 @@ const jump = [
   { href: "#sonnenstand", label: "Sonnenstand-Simulation" },
   { href: "#filter", label: "Filter und Merkliste" },
   { href: "#live-status", label: "Live-Status" },
+  { href: "/funktionen/living-configurator", label: "Living Configurator" },
   { href: "#anfragen", label: "Anfragen mit Wohnungsnummer" },
   { href: "#expose", label: "Exposé und Preisliste" },
   { href: "#suchagent", label: "Suchagent und Preis-Alarm" },

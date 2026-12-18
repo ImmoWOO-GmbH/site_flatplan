@@ -12,6 +12,7 @@ export const produktNav: NavGroup = {
     { href: "/use-cases/virtuelle-besichtigung", label: "360°-Rundgang", desc: "Die Wohnung begehen, bevor sie gebaut ist" },
     { href: "/funktionen/sonnenstand", label: "Sonnenstand", desc: "Licht und Schatten je Wohnung simulieren" },
     { href: "/funktionen/live-status", label: "Live-Status", desc: "Frei, reserviert, verkauft" },
+    { href: "/funktionen/living-configurator", label: "Living Configurator", desc: "Ausstattung im 3D-Modell wählen" },
     { href: "/funktionen/lead-generierung", label: "Anfragen", desc: "Wohnungsnummer, Exposé-Gate, Suchagent" },
     { href: "/funktionen/pdf-expose", label: "Exposé, Preisliste, QR", desc: "Aus denselben Live-Daten erzeugt" },
     { href: "/funktionen/integrationen", label: "Dashboard und CRM", desc: "Pflege, Auswertung, Schnittstellen" },

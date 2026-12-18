@@ -14,6 +14,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/funktionen/integrationen", priority: 0.8, changeFrequency: "monthly" },
     { path: "/funktionen/live-status", priority: 0.8, changeFrequency: "monthly" },
     { path: "/funktionen/sonnenstand", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/funktionen/living-configurator", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/flatplan-vs-beyonity", priority: 0.7, changeFrequency: "monthly" },
     { path: "/branchen/bautraeger", priority: 0.9, changeFrequency: "monthly" },
     { path: "/branchen/immobilienmakler", priority: 0.9, changeFrequency: "monthly" },
     { path: "/branchen/projektentwicklung", priority: 0.9, changeFrequency: "monthly" },

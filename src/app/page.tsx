@@ -87,10 +87,10 @@ const features = [
     href: "/funktionen/sonnenstand",
   },
   {
-    title: "QR-Code am Bauzaun",
-    text: "Ein Code je Wohnung. Wer scannt, landet genau dort, und Sie sehen, woher die Anfrage kam.",
-    image: "/images/neubau-bauzaun.webp",
-    href: "/funktionen/pdf-expose",
+    title: "Living Configurator",
+    text: "Möbel, Boden, Wandfarbe und Küche im 3D-Modell wählen, Aufpreis live, Konfiguration als Anfrage.",
+    image: "/images/neubau-kueche.webp",
+    href: "/funktionen/living-configurator",
   },
 ];
 
