@@ -42,6 +42,8 @@ export default function Page() {
       ]}
       links={[
         { href: "/wohnungsfinder-auswaehlen", label: "Wohnungsfinder auswählen" },
+        { href: "/bautraeger-vertriebssoftware-vergleich", label: "Vertriebssoftware im Vergleich" },
+        { href: "/interaktiver-wohnungsfinder", label: "Interaktiver Wohnungsfinder" },
         { href: "/branchen/bautraeger", label: "Für Bauträger" },
         { href: "/use-cases/neubauvertrieb", label: "Neubau-Vorverkauf" },
         { href: "/funktionen/integrationen", label: "Integrationen" },

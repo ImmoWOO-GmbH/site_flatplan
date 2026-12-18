@@ -24,6 +24,8 @@ export function GET() {
     `- [Ablauf und Unterlagen](${site.url}/ablauf)`,
     `- [Wohnungsfinder auswählen](${site.url}/wohnungsfinder-auswaehlen)`,
     `- [Vertriebssoftware für Bauträger](${site.url}/vertriebssoftware-bautraeger)`,
+    `- [Vertriebssoftware im Vergleich](${site.url}/bautraeger-vertriebssoftware-vergleich)`,
+    `- [Interaktiver Wohnungsfinder](${site.url}/interaktiver-wohnungsfinder)`,
     `- [Verfügbarkeitsliste Neubau online](${site.url}/verfuegbarkeitsliste-neubau-online)`,
     `- [Eigenbau oder Anbieter](${site.url}/wohnungsfinder-eigenbau-oder-anbieter)`,
     `- [Referenzen](${site.url}/referenzen)`,
