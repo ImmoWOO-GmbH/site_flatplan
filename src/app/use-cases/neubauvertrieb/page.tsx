@@ -230,7 +230,7 @@ export default function AblaufPage() {
               <Link href="/blog/neubau-kampagnen-utm-tracking" className="inline-link">
                 UTM-Tracking für Neubau-Kampagnen
               </Link>
-              . Mehr zu Anfragen mit Wohnungsnummer unter{" "}
+              . Software im Überblick: <Link href="/vertriebssoftware-bautraeger" className="inline-link">Vertriebssoftware für Bauträger</Link>, <Link href="/verfuegbarkeitsliste-neubau-online" className="inline-link">Verfügbarkeitsliste online</Link>. Mehr zu Anfragen mit Wohnungsnummer unter{" "}
               <Link href="/funktionen/lead-generierung" className="inline-link">
                 Lead-Generierung
               </Link>

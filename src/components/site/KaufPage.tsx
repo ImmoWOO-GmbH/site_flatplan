@@ -1,0 +1,85 @@
+import Link from "next/link";
+import JsonLd from "@/components/JsonLd";
+import { trail } from "@/lib/crumbs";
+import { faqSchema, type FaqItem } from "@/lib/faq";
+import { ButtonLink, CheckList, IconCard, PageHead, PanelHead, Section, StepRail } from "@/components/site/blocks";
+import { Faq } from "@/components/site/Faq";
+import { CtaSection } from "@/components/site/CtaSection";
+
+export type KaufPageProps = {
+  name: string;
+  path: string;
+  title: string;
+  lead: string;
+  offerTitle: string;
+  offer: { title: string; text: string }[];
+  stepsTitle: string;
+  steps: { title: string; text: string }[];
+  checkTitle: string;
+  checks: string[];
+  links: { href: string; label: string }[];
+  faq: FaqItem[];
+};
+
+export function KaufPage(p: KaufPageProps) {
+  const t = trail([{ name: p.name, path: p.path }]);
+  return (
+    <main>
+      <JsonLd data={[t.schema, faqSchema(p.faq)]} />
+      <PageHead crumbs={t.visible} title={p.title} lead={p.lead}>
+        <div style={{ marginTop: "1.5rem", display: "flex", flexWrap: "wrap", gap: "0.75rem" }}>
+          <ButtonLink href="/demo">Demo anfragen</ButtonLink>
+          <ButtonLink href="/preise" variant="secondary">
+            Tarife ansehen
+          </ButtonLink>
+        </div>
+      </PageHead>
+
+      <Section labelledBy="angebot-title">
+        <PanelHead id="angebot-title" title={p.offerTitle} />
+        <div className="panel-body grid grid-3">
+          {p.offer.map((o) => (
+            <IconCard key={o.title} icon={<span aria-hidden="true">✓</span>} title={o.title} text={o.text} />
+          ))}
+        </div>
+      </Section>
+
+      <Section tone="page" labelledBy="ablauf-title">
+        <PanelHead id="ablauf-title" title={p.stepsTitle} />
+        <div className="panel-body" style={{ marginTop: "2rem" }}>
+          <StepRail steps={p.steps} />
+        </div>
+      </Section>
+
+      <Section labelledBy="check-title">
+        <h2 id="check-title" className="type-section">
+          {p.checkTitle}
+        </h2>
+        <div className="stack text-body" style={{ marginTop: "1.25rem" }}>
+          <CheckList items={p.checks} />
+          <p>
+            Mehr dazu:{" "}
+            {p.links.map((l, i) => (
+              <span key={l.href}>
+                {i > 0 ? ", " : ""}
+                <Link href={l.href} className="inline-link">
+                  {l.label}
+                </Link>
+              </span>
+            ))}
+            .
+          </p>
+        </div>
+      </Section>
+
+      <Section tone="page" labelledBy="faq-title">
+        <PanelHead id="faq-title" title="Häufige Fragen." />
+        <div className="panel-body">
+          <Faq items={p.faq} />
+        </div>
+      </Section>
+
+      <CtaSection />
+    </main>
+  );
+}

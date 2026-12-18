@@ -121,7 +121,10 @@ export default function Page() {
             <Link href="/ablauf" className="inline-link">
               Ablauf und Unterlagen
             </Link>
-            .
+            . Weiter: {" "}
+            <Link href="/wohnungsfinder-eigenbau-oder-anbieter" className="inline-link">Eigenbau oder Anbieter</Link>,{" "}
+            <Link href="/vertriebssoftware-bautraeger" className="inline-link">Vertriebssoftware für Bauträger</Link> und{" "}
+            <Link href="/verfuegbarkeitsliste-neubau-online" className="inline-link">Verfügbarkeitsliste online</Link>.
           </p>
         </div>
       </Section>
