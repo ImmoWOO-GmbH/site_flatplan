@@ -88,20 +88,18 @@ const faqs: FaqItem[] = [
   },
 ];
 
-/** Funktionsabschnitt: Überschrift mit Anker links, Text rechts. */
+/** Funktionsabschnitt: Überschrift und Einleitung über dem Inhalt. */
 function Feature({ id, title, lead, children, tone }: { id: string; title: string; lead: string; children: ReactNode; tone?: "page" }) {
   return (
     <Section id={id} tone={tone} labelledBy={`${id}-title`}>
-      <div className="split">
-        <div>
-          <h2 id={`${id}-title`} className="type-section">
-            {title}
-          </h2>
-          <p className="type-lead" style={{ marginTop: "1.25rem" }}>
-            {lead}
-          </p>
-        </div>
-        <div className="stack text-body">{children}</div>
+      <h2 id={`${id}-title`} className="type-section">
+        {title}
+      </h2>
+      <p className="type-lead" style={{ marginTop: "1.25rem", maxWidth: "56rem" }}>
+        {lead}
+      </p>
+      <div className="stack text-body" style={{ marginTop: "1.75rem", maxWidth: "56rem" }}>
+        {children}
       </div>
     </Section>
   );
@@ -301,12 +299,12 @@ export default function FeaturesPage() {
       </Feature>
 
       <Section tone="page" id="live-status" labelledBy="status-title">
-        <div className="split center">
+        <h2 id="status-title" className="type-section">
+          Live-Status: frei, reserviert, verkauft.
+        </h2>
+        <div className="split center" style={{ marginTop: "1.75rem" }}>
           <div>
-            <h2 id="status-title" className="type-section">
-              Live-Status: frei, reserviert, verkauft.
-            </h2>
-            <p className="type-lead" style={{ marginTop: "1.25rem" }}>
+            <p className="type-lead">
               Sie setzen den Status einmal im Dashboard. Fassade, Etagenplan, Preisliste, Exposé und QR-Seite zeigen sofort denselben Stand.
             </p>
             <p className="text-body" style={{ marginTop: "1rem" }}>
@@ -464,25 +462,21 @@ export default function FeaturesPage() {
       </Section>
 
       <Section labelledBy="faq-title">
-        <div className="split split-4-8">
-          <div>
-            <h2 id="faq-title" className="type-section">
-              Fragen zur Wohnungsfinder-Software.
-            </h2>
-            <p className="text-body" style={{ marginTop: "1rem" }}>
-              Kriterien zur Auswahl:{" "}
-              <Link href="/wohnungsfinder-auswaehlen" className="inline-link">
-                Wohnungsfinder auswählen
-              </Link>
-              . Weitere Antworten im{" "}
-              <Link href="/blog/wohnungsfinder-anbieter-vergleich" className="inline-link">
-                Anbietervergleich
-              </Link>
-              .
-            </p>
-          </div>
-          <Faq items={faqs} />
-        </div>
+        <h2 id="faq-title" className="type-section">
+          Fragen zur Wohnungsfinder-Software.
+        </h2>
+        <p className="text-body" style={{ margin: "1rem 0 2rem" }}>
+          Kriterien zur Auswahl:{" "}
+          <Link href="/wohnungsfinder-auswaehlen" className="inline-link">
+            Wohnungsfinder auswählen
+          </Link>
+          . Weitere Antworten im{" "}
+          <Link href="/blog/wohnungsfinder-anbieter-vergleich" className="inline-link">
+            Anbietervergleich
+          </Link>
+          .
+        </p>
+        <Faq items={faqs} />
       </Section>
 
       <CtaSection />
