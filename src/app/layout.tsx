@@ -58,6 +58,7 @@ const organizationSchema = {
       logo: `${site.url}/logo.png`,
       email: site.company.email,
       telephone: site.company.phone,
+      areaServed: ["DE", "AT", "CH"],
       address: {
         "@type": "PostalAddress",
         streetAddress: site.company.street,

@@ -32,6 +32,7 @@ export function softwareSchema(path = "", description?: string) {
       description ??
       "Wohnungsfinder für den Vorverkauf: Fassade mit Live-Status, 3D-Grundrisse, 360°-Rundgänge, Anfragen mit Wohnungsnummer. Dashboard für Pflege und Auswertung, CRM-Anbindung optional.",
     featureList,
+    areaServed: ["DE", "AT", "CH"],
     audience: { "@type": "BusinessAudience", name: "Bauträger, Projektentwickler und Immobilienmakler" },
     potentialAction: { "@type": "ViewAction", name: "Demo-Projekt ansehen", target: site.demoUrl },
     publisher: { "@id": `${site.url}/#organization` },
