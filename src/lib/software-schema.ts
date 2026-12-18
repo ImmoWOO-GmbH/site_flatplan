@@ -14,6 +14,12 @@ export const featureList = [
   "QR-Codes und UTM-Parameter",
   "Dashboard und Statistik",
   "Schnittstellen und CRM-Anbindung",
+  "Living Configurator: Ausstattung im 3D-Modell wählen",
+  "Matterport-3D-Rundgang je Wohnung",
+  "Fragebogen per Link, Vorab-Link und Wochenbericht",
+  "A/B-Test des Einstiegstexts",
+  "Anmeldung mit Passkey und zweitem Faktor",
+  "MCP-Zugriff aus Claude und ChatGPT",
 ];
 
 /** SoftwareApplication-JSON-LD, einheitlich für Startseite, Funktionen und Landingpage. */

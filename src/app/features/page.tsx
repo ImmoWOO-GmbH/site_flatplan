@@ -39,11 +39,16 @@ const jump = [
   { href: "#filter", label: "Filter und Merkliste" },
   { href: "#live-status", label: "Live-Status" },
   { href: "/funktionen/living-configurator", label: "Living Configurator" },
+  { href: "/funktionen/matterport-rundgang", label: "Matterport-Rundgang je Wohnung" },
   { href: "#anfragen", label: "Anfragen mit Wohnungsnummer" },
   { href: "#expose", label: "Exposé und Preisliste" },
   { href: "#suchagent", label: "Suchagent und Preis-Alarm" },
   { href: "#qr-utm", label: "QR-Codes und UTM" },
   { href: "#dashboard", label: "Dashboard und Statistik" },
+  { href: "/funktionen/fragebogen-und-berichte", label: "Fragebogen, Vorab-Link, Bericht" },
+  { href: "/funktionen/ab-tests", label: "A/B-Tests" },
+  { href: "/funktionen/anmeldung-passkey", label: "Anmeldung mit Passkey" },
+  { href: "/funktionen/ki-zugriff-mcp", label: "MCP-Zugriff (Claude, ChatGPT)" },
   { href: "#verkaufsbuero", label: "Im Verkaufsbüro" },
   { href: "#schnittstellen", label: "Schnittstellen" },
 ];
@@ -458,6 +463,10 @@ export default function FeaturesPage() {
           <ServiceCard title="Anfragen" text="Wohnungsnummer, QR, Suchagent." image="/images/neubau-kueche.webp" href="/funktionen/lead-generierung" />
           <ServiceCard title="Exposé und Preisliste" text="Aus denselben Live-Daten erzeugt." image="/images/neubau-bauzaun.webp" href="/funktionen/pdf-expose" />
           <ServiceCard title="Integrationen" text="CRM, Webhook, OpenImmo." image="/images/neubau-loggien.webp" href="/funktionen/integrationen" />
+          <ServiceCard title="Matterport-Rundgang" text="3D-Rundgang je Wohnung." image="/images/rundgang-tablet-wohnung.webp" href="/funktionen/matterport-rundgang" />
+          <ServiceCard title="Fragebogen und Berichte" text="Fragebogen, Vorab-Link, Wochenbericht." image="/images/expose-preisliste.webp" href="/funktionen/fragebogen-und-berichte" />
+          <ServiceCard title="A/B-Tests" text="Einstiegstext testen." image="/images/dashboard-vertrieb-laptop.webp" href="/funktionen/ab-tests" />
+          <ServiceCard title="MCP und Anmeldung" text="Claude, ChatGPT, Passkey." image="/images/vertriebsteam-buero.webp" href="/funktionen/ki-zugriff-mcp" />
         </div>
       </Section>
 
