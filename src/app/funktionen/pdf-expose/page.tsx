@@ -50,6 +50,10 @@ const items = [
 
 const faqs: FaqItem[] = [
   {
+    q: "Wie erstelle ich ein Exposé für ein Neubauprojekt?",
+    a: "Hinterlegen Sie die Wohnungen einmal im Dashboard: Grundriss, Fläche, Zimmer, Geschoss, Energiedaten, Preis und Status. Daraus erzeugt flatplan je Wohnung ein Exposé als PDF, das beim Download über das Double-Opt-in läuft und bei jeder Änderung automatisch aktuell ist.",
+  },
+  {
     q: "Was macht der Exposé-Generator?",
     a: "Er erzeugt für jede Wohnung ein Exposé aus den Daten im Dashboard: Grundriss, Fläche, Zimmer, Geschoss, Energiedaten, Preis und Status. Ändern Sie einen Wert, ist das nächste Exposé automatisch auf dem neuen Stand.",
   },

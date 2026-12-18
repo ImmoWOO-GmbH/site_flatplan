@@ -22,6 +22,10 @@ export const metadata: Metadata = pageMetadata({
 
 const faqs = [
   {
+    q: "Wie lässt sich ein Grundriss visualisieren?",
+    a: "Aus dem Plan wird eine räumliche, möblierte Darstellung, die Käufer ohne Planlesen verstehen. In flatplan hängt die Visualisierung direkt an der Wohnung im Wohnungsfinder, mit Fläche, Zimmerzahl, Preis und Status. Ändert sich ein Wert im Dashboard, ändert er sich überall.",
+  },
+  {
     q: "Was ist ein 3D-Grundriss online?",
     a: "Ein Grundriss, der nicht als flache Zeichnung im PDF steckt, sondern räumlich im Browser dargestellt wird. Im Wohnungsfinder hängt er an der jeweiligen Wohnung, zusammen mit Fläche, Preis und Status.",
   },
