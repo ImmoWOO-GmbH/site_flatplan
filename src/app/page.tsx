@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   ...pageMetadata({
     title: "Interaktiver Wohnungsfinder für den Neubau | flatplan.de",
     description:
-      "Interaktiver Wohnungsfinder: Wohnungen auf der Fassade wählen, Live-Status, Grundriss, 360° und Anfragen mit Wohnungsnummer. Für Bauträger und Makler.",
+      "Wohnungsfinder für den Neubau: Wohnungen auf der Fassade wählen, Live-Status, Grundriss und 360°-Rundgang, Anfragen mit Wohnungsnummer. Für Bauträger.",
     path: "/",
   }),
   title: { absolute: "Interaktiver Wohnungsfinder für den Neubau | flatplan.de" },
