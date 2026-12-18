@@ -24,6 +24,7 @@ import { faqSchema, type FaqItem } from "@/lib/faq";
 import UnterlagenTeaser from "@/components/site/UnterlagenTeaser";
 import { CtaSection } from "@/components/site/CtaSection";
 import DemoFrame from "@/components/site/DemoFrame";
+import { AppShot, AppShotGrid } from "@/components/site/AppShot";
 import {
   IconBuilding,
   IconChart,
@@ -288,6 +289,22 @@ export default function Home() {
         />
         <div className="panel-body">
           <DemoFrame />
+        </div>
+      </Section>
+
+      {/* App-Ansichten */}
+      <Section labelledBy="app-title">
+        <h2 id="app-title" className="type-section">
+          Living Configurator und Dashboard.
+        </h2>
+        <p className="type-lead" style={{ marginTop: "1.25rem", maxWidth: "56rem" }}>
+          Die Ansichten zeigen ein Beispielprojekt mit Demodaten.
+        </p>
+        <div style={{ marginTop: "2rem" }}>
+          <AppShotGrid>
+            <AppShot name="configurator-konfiguriert" alt="Living Configurator: 3D-Musterwohnung mit Ecksofa, Kücheninsel und Wandfarbe Salbei, daneben die Optionen mit Aufpreisen und der Gesamtpreis" />
+            <AppShot name="dashboard" alt="Dashboard mit Projektübersicht: offene Anfragen, Aufgaben und zuletzt bearbeitete Wohnungen" />
+          </AppShotGrid>
         </div>
       </Section>
 

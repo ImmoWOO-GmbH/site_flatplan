@@ -7,6 +7,7 @@ import { pageMetadata } from "@/lib/site";
 import { trail } from "@/lib/crumbs";
 import { faqSchema, type FaqItem } from "@/lib/faq";
 import { StageHero } from "@/components/site/StageHero";
+import { AppShot, AppShotGrid } from "@/components/site/AppShot";
 import { BrowserShot, ButtonLink, CheckList, IconCard, PanelHead, Section, ServiceCard, SplitImage } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
@@ -413,6 +414,23 @@ export default function FeaturesPage() {
           {team.map((c) => (
             <IconCard key={c.title} {...c} />
           ))}
+        </div>
+      </Section>
+
+      <Section tone="page" labelledBy="ansichten-title">
+        <h2 id="ansichten-title" className="type-section">
+          Finder und Dashboard im Beispielprojekt.
+        </h2>
+        <p className="type-lead" style={{ marginTop: "1.25rem", maxWidth: "56rem" }}>
+          Die Ansichten zeigen ein Beispielprojekt mit Demodaten.
+        </p>
+        <div style={{ marginTop: "2rem" }}>
+          <AppShotGrid>
+            <AppShot name="navigator-buehne" alt="Wohnungsfinder: Außenansicht mit nach Status eingefärbten Wohnungen, links Projektinfos, Baufortschritt und Wohnungsliste" />
+            <AppShot name="navigator-grundriss" alt="Wohnungsfinder: Etagenansicht mit Grundrissen, eingefärbt nach Wohnungsstatus" />
+            <AppShot name="wohnungen" alt="Dashboard: Wohnungsverwaltung mit Vermarktungsstand und Wohnungsliste" />
+            <AppShot name="anfragen" alt="Dashboard: Anfrageverwaltung, eine Anfrage mit der gewählten Konfiguration als Positionsliste und Gesamtsumme" />
+          </AppShotGrid>
         </div>
       </Section>
 

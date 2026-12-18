@@ -4,6 +4,7 @@ import JsonLd from "@/components/JsonLd";
 import { pageMetadata } from "@/lib/site";
 import { trail } from "@/lib/crumbs";
 import { faqSchema, type FaqItem } from "@/lib/faq";
+import { AppShot, AppShotGrid } from "@/components/site/AppShot";
 import { StageHero } from "@/components/site/StageHero";
 import { ButtonLink, CheckList, IconCard, PanelHead, Section, SplitImage, StepRail } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
@@ -74,7 +75,22 @@ export default function LivingConfiguratorPage() {
         </div>
       </Section>
 
-      <Section tone="page" labelledBy="ablauf-title">
+      <Section tone="page" labelledBy="ansichten-title">
+        <h2 id="ansichten-title" className="type-section">Der Configurator im Beispielprojekt.</h2>
+        <p className="type-lead" style={{ marginTop: "1.25rem", maxWidth: "56rem" }}>
+          Die Ansichten zeigen ein Beispielprojekt mit Demodaten.
+        </p>
+        <div style={{ marginTop: "2rem" }}>
+          <AppShotGrid>
+            <AppShot name="configurator-standard" alt="Living Configurator in der Standardausstattung: 3D-Musterwohnung, rechts Optionskarten für Sofa, Küche und Bodenbelag mit Aufpreisen" />
+            <AppShot name="configurator-konfiguriert" alt="Konfigurierte Wohnung mit Ecksofa, Eiche dunkel und Wandfarbe Salbei, der Gesamtpreis hat sich angepasst" />
+            <AppShot name="configurator-perspektive-wohnbereich" alt="Vorbereitete Kameraperspektive Blick Küche mit Kücheninsel im 3D-Modell" />
+            <AppShot name="configurator-anfrage" alt="Preisübersicht mit allen gewählten Optionen und Anfrageformular mit Demo-Eingaben" />
+          </AppShotGrid>
+        </div>
+      </Section>
+
+      <Section labelledBy="ablauf-title">
         <PanelHead id="ablauf-title" title="Vom Modell bis zur Anfrage." />
         <div className="panel-body" style={{ marginTop: "3rem" }}>
           <StepRail
@@ -107,6 +123,15 @@ export default function LivingConfiguratorPage() {
           ]}
         />
       </SplitImage>
+
+      <section className="section tone-page" aria-label="Einrichtung im Dashboard">
+        <div className="container">
+        <AppShotGrid>
+          <AppShot name="einrichtung-uebersicht" alt="Dashboard: Einrichtung des Living Configurators mit Projektschalter, Modell-Upload und Modellliste" />
+          <AppShot name="einrichtung-modell" alt="Dashboard: Modell-Editor mit Strukturbaum, 3D-Vorschau und Objektgruppen" />
+        </AppShotGrid>
+        </div>
+      </section>
 
       <Section labelledBy="vertrieb-title">
         <PanelHead id="vertrieb-title" title="Was Ihr Vertrieb davon hat." />

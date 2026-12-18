@@ -3187,3 +3187,40 @@ a.thumb-row:hover .thumb img {
 .bedarfs-opts label.on { border-color: var(--brand); background: var(--soft); }
 .bedarfs-opts input { position: absolute; opacity: 0; pointer-events: none; }
 .bedarfs-opts label:focus-within { outline: 3px solid var(--brand); outline-offset: 2px; }
+
+/* App-Screenshots (Beispielprojekt) */
+.appshot-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: 1fr;
+}
+@media (min-width: 768px) {
+  .appshot-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.appshot {
+  overflow: hidden;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: var(--shadow-lift);
+  width: 100%;
+  max-width: 22rem;
+  margin-inline: auto;
+  aspect-ratio: 390 / 844;
+}
+@media (min-width: 768px) {
+  .appshot {
+    max-width: none;
+    aspect-ratio: 16 / 10;
+  }
+}
+.appshot picture,
+.appshot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
