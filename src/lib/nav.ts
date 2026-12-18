@@ -48,6 +48,7 @@ export const wissenNav: NavGroup = {
   label: "Wissen",
   items: [
     { href: "/blog", label: "Blog", desc: "Praxisartikel zum Neubauvertrieb" },
+    { href: "/neuigkeiten", label: "Neuigkeiten", desc: "Neue Funktionen und Unterlagen" },
     { href: "/faq", label: "Häufige Fragen", desc: "Technik, Ablauf, Datenschutz" },
     { href: "/wohnungsfinder-auswaehlen", label: "Finder auswählen", desc: "Kriterien und Checkliste" },
     { href: "/wissen/glossar", label: "Glossar", desc: "Begriffe von WE bis OpenImmo" },
