@@ -46,12 +46,36 @@ export const ogImage = {
   alt: "3D-Ansicht eines Wohnprojekts im flatplan.de Wohnungsfinder",
 };
 
+/** Eigenes Vorschaubild je Leistungs-/Produktseite: das Kopfbild der Seite selbst (Originaldatei, mind. 1200 px breit). */
+export const pageOgImages: Record<string, { url: string; width: number; height: number; alt: string }> = {
+  "/features": { url: "/images/finder-3d-fassade.webp", width: 1800, height: 1253, alt: "Wohnungsfinder mit 3D-Ansicht eines Wohnprojekts" },
+  "/funktionen/3d-grundrisse": { url: "/images/grundriss-plaene-tisch.webp", width: 1600, height: 1067, alt: "Ausgedruckte Grundrisspläne eines Neubaus auf einem Besprechungstisch" },
+  "/funktionen/lead-generierung": { url: "/images/bauzaun-qr-scan.webp", width: 1600, height: 1067, alt: "Person scannt mit dem Smartphone einen QR-Code am Bauzaun eines Neubaus" },
+  "/funktionen/pdf-expose": { url: "/images/expose-preisliste.webp", width: 1600, height: 1067, alt: "Gedrucktes Exposé und Preisliste einer Neubauwohnung auf einem Schreibtisch" },
+  "/funktionen/integrationen": { url: "/images/vertriebsteam-buero.webp", width: 1600, height: 1067, alt: "Vertriebsteam bespricht im Büro Anfragen zu einem Neubauprojekt am Bildschirm" },
+  "/funktionen/live-status": { url: "/images/finder-3d-fassade.webp", width: 1800, height: 1253, alt: "Fassade eines Neubaus mit farbig markiertem Wohnungsstatus im Wohnungsfinder" },
+  "/funktionen/sonnenstand": { url: "/images/sonnenstand-loggia.webp", width: 1600, height: 1067, alt: "Sonnige Loggia eines Neubaus mit langen Schatten am Abend" },
+  "/funktionen/living-configurator": { url: "/images/neubau-wohnen.webp", width: 1600, height: 1067, alt: "Wohnbereich einer Neubauwohnung" },
+  "/funktionen/matterport-rundgang": { url: "/images/rundgang-tablet-wohnung.webp", width: 1600, height: 1067, alt: "Tablet mit dem Rundgang durch eine Wohnung" },
+  "/funktionen/ki-zugriff-mcp": { url: "/images/dashboard-vertrieb-laptop.webp", width: 1600, height: 1067, alt: "Laptop mit Dashboard auf einem Schreibtisch" },
+  "/funktionen/ab-tests": { url: "/images/dashboard-vertrieb-laptop.webp", width: 1600, height: 1067, alt: "Laptop mit Dashboard auf einem Schreibtisch" },
+  "/funktionen/anmeldung-passkey": { url: "/images/vertriebsteam-buero.webp", width: 1600, height: 1067, alt: "Vertriebsteam im Büro" },
+  "/funktionen/fragebogen-und-berichte": { url: "/images/expose-preisliste.webp", width: 1600, height: 1067, alt: "Exposé und Preisliste auf einem Tisch" },
+  "/branchen/bautraeger": { url: "/images/dashboard-vertrieb-laptop.webp", width: 1600, height: 1067, alt: "Laptop mit Vertriebsdashboard und Wohnungsstatus eines Neubauprojekts" },
+  "/branchen/immobilienmakler": { url: "/images/makler-praesentation.webp", width: 1600, height: 1067, alt: "Makler präsentiert einem Bauträger ein Neubauprojekt am Bildschirm" },
+  "/branchen/projektentwicklung": { url: "/images/quartier-luftbild.webp", width: 1600, height: 1067, alt: "Luftbild eines Wohnquartiers mit mehreren Neubauten" },
+  "/use-cases/neubauvertrieb": { url: "/images/bauzaun-qr-scan.webp", width: 1600, height: 1067, alt: "Passantin scannt einen QR-Code am Bauzaun eines Neubauprojekts" },
+  "/use-cases/virtuelle-besichtigung": { url: "/images/rundgang-tablet-wohnung.webp", width: 1600, height: 1067, alt: "Tablet mit 360°-Rundgang durch eine Neubauwohnung" },
+  "/wohnungsfinder-fuer-bautraeger": { url: "/images/wohnungsfinder-fuer-bautraeger-hero.webp", width: 1600, height: 900, alt: "Zwei Wohntürme im Wohnungsfinder, Einheiten farbig nach Status markiert" },
+  "/referenzen": { url: "/images/demo-hafentuerme.webp", width: 1600, height: 900, alt: "3D-Ansicht zweier geschwungener Wohntürme am Wasser im Wohnungsfinder" },
+};
+
 /** Einheitliche Page-Metadata mit Canonical & Open Graph. */
 export function pageMetadata({
   title,
   description,
   path,
-  image = ogImage,
+  image = pageOgImages[path] ?? ogImage,
 }: {
   title: string;
   description: string;

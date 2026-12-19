@@ -1,6 +1,11 @@
 import { MetadataRoute } from "next";
 import { getAllPosts } from "@/lib/posts";
 import { site } from "@/lib/site";
+import imageMap from "@/data/sitemap-images.json";
+
+// Bilder-Sitemap: Seite -> Bilder, die im HTML stehen (scripts/build-sitemap-images.py).
+const images = imageMap as Record<string, string[]>;
+const imagesFor = (path: string) => (images[path || "/"] ? { images: images[path || "/"] } : {});
 
 export const revalidate = 300;
 
@@ -57,12 +62,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...staticRoutes.map((route) => ({
       url: `${site.url}${route.path}`,
+      ...imagesFor(route.path),
       ...(route.path === "/blog" && newest ? { lastModified: new Date(`${newest}T12:00:00Z`) } : {}),
       changeFrequency: route.changeFrequency,
       priority: route.priority,
     })),
     ...posts.map((post) => ({
       url: `${site.url}/blog/${post.slug}`,
+      ...imagesFor(`/blog/${post.slug}`),
       lastModified: new Date(`${post.updated ?? post.date}T12:00:00Z`),
       changeFrequency: "monthly" as const,
       priority: 0.6,

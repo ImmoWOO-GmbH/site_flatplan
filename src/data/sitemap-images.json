@@ -1,0 +1,615 @@
+{
+ "/": [
+  "https://flatplan.de/images/finder-3d-fassade.webp",
+  "https://flatplan.de/images/demo-hafentuerme.webp",
+  "https://flatplan.de/images/app/configurator-konfiguriert-mobil.webp",
+  "https://flatplan.de/images/app/dashboard-mobil.webp",
+  "https://flatplan.de/images/neubau-fassade-sued.webp",
+  "https://flatplan.de/images/neubau-wohnen.webp",
+  "https://flatplan.de/images/neubau-abendlicht.webp",
+  "https://flatplan.de/images/neubau-kueche.webp",
+  "https://flatplan.de/images/neubau-loggien.webp",
+  "https://flatplan.de/images/quartier-luftbild.webp",
+  "https://flatplan.de/images/rundgang-tablet-wohnung.webp",
+  "https://flatplan.de/images/neubau-bauzaun.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp",
+  "https://flatplan.de/blog-media/maklerprovision-neubau-bautraeger.webp",
+  "https://flatplan.de/blog-media/energieausweis-neubau-anzeige-vor-fertigstellung.webp"
+ ],
+ "/ablauf": [
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/bautraeger-vertriebssoftware-vergleich": [
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog": [
+  "https://flatplan.de/images/vertriebsteam-buero.webp",
+  "https://flatplan.de/blog-media/maklerprovision-neubau-bautraeger.webp",
+  "https://flatplan.de/blog-media/energieausweis-neubau-anzeige-vor-fertigstellung.webp",
+  "https://flatplan.de/blog-media/bericht-vier-exklusivmandate-in-einem-jahr.webp",
+  "https://flatplan.de/blog-media/bericht-riem-48-wohnungen-vorverkaufsquote.webp",
+  "https://flatplan.de/blog-media/virtuelle-musterwohnung.webp",
+  "https://flatplan.de/blog-media/vertriebskonzept-neubauprojekt.webp",
+  "https://flatplan.de/blog-media/vertriebsstart-neubau-checkliste.webp",
+  "https://flatplan.de/blog-media/praxis-status-am-freitagabend.webp",
+  "https://flatplan.de/blog-media/etagenplan-online-darstellen.webp",
+  "https://flatplan.de/blog-media/wohnflaeche-balkon-neubau.webp",
+  "https://flatplan.de/blog-media/stellplaetze-neubau-verkaufen.webp",
+  "https://flatplan.de/blog-media/sonderwuensche-neubau.webp",
+  "https://flatplan.de/blog-media/renderings-verbindlichkeit-bautraeger.webp",
+  "https://flatplan.de/blog-media/aufteilungsplan-wohnungsnummern.webp",
+  "https://flatplan.de/blog-media/barrierefreiheit-immobilien-website.webp",
+  "https://flatplan.de/blog-media/kapitalanleger-neubau-ansprechen.webp",
+  "https://flatplan.de/blog-media/projektwebseite-neubau.webp",
+  "https://flatplan.de/blog-media/3d-visualisierung-neubau-kosten.webp",
+  "https://flatplan.de/blog-media/digitaler-bauzaun-qr-marketing.webp"
+ ],
+ "/blog/3d-grundriss-erstellen": [
+  "https://flatplan.de/blog-media/3d-grundriss-erstellen.webp",
+  "https://flatplan.de/blog-media/3d-visualisierung-neubau-kosten.webp",
+  "https://flatplan.de/blog-media/baubeschreibung-verstaendlich.webp",
+  "https://flatplan.de/blog-media/virtueller-rundgang-neubau.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/3d-visualisierung-neubau-kosten": [
+  "https://flatplan.de/blog-media/3d-visualisierung-neubau-kosten.webp",
+  "https://flatplan.de/blog-media/3d-grundriss-erstellen.webp",
+  "https://flatplan.de/blog-media/sonnenstand-simulation-wohnung.webp",
+  "https://flatplan.de/blog-media/digitaler-bauzaun-qr-marketing.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/aufteilungsplan-wohnungsnummern": [
+  "https://flatplan.de/blog-media/aufteilungsplan-wohnungsnummern.webp",
+  "https://flatplan.de/blog-media/stellplaetze-neubau-verkaufen.webp",
+  "https://flatplan.de/blog-media/reservierung-neubauwohnung-ablauf.webp",
+  "https://flatplan.de/blog-media/etagenplan-online-darstellen.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/barrierefreiheit-immobilien-website": [
+  "https://flatplan.de/blog-media/barrierefreiheit-immobilien-website.webp",
+  "https://flatplan.de/blog-media/etagenplan-online-darstellen.webp",
+  "https://flatplan.de/blog-media/interaktiver-wohnungsfinder-was-ist-das.webp",
+  "https://flatplan.de/blog-media/projektwebseite-neubau.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/baubeschreibung-verstaendlich": [
+  "https://flatplan.de/blog-media/baubeschreibung-verstaendlich.webp",
+  "https://flatplan.de/blog-media/3d-grundriss-erstellen.webp",
+  "https://flatplan.de/blog-media/expose-neubau-erstellen.webp",
+  "https://flatplan.de/blog-media/bautraegervertrag-ablauf-notar.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/bautraegerfinanzierung-grundlagen": [
+  "https://flatplan.de/blog-media/bautraegerfinanzierung-grundlagen.webp",
+  "https://flatplan.de/blog-media/mabv-ratenplan-erklaert.webp",
+  "https://flatplan.de/blog-media/vorverkaufsquote-steigern.webp",
+  "https://flatplan.de/blog-media/projektentwicklung-vertriebsplanung.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/bautraegervertrag-ablauf-notar": [
+  "https://flatplan.de/blog-media/bautraegervertrag-ablauf-notar.webp",
+  "https://flatplan.de/blog-media/mabv-ratenplan-erklaert.webp",
+  "https://flatplan.de/blog-media/reservierung-neubauwohnung-ablauf.webp",
+  "https://flatplan.de/blog-media/baubeschreibung-verstaendlich.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/bericht-riem-48-wohnungen-vorverkaufsquote": [
+  "https://flatplan.de/blog-media/bericht-riem-48-wohnungen-vorverkaufsquote.webp",
+  "https://flatplan.de/blog-media/lead-qualitaet-verdoppeln.webp",
+  "https://flatplan.de/blog-media/wohnungsfinder-anbieter-vergleich.webp",
+  "https://flatplan.de/blog-media/bericht-vier-exklusivmandate-in-einem-jahr.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/bericht-vier-exklusivmandate-in-einem-jahr": [
+  "https://flatplan.de/blog-media/bericht-vier-exklusivmandate-in-einem-jahr.webp",
+  "https://flatplan.de/blog-media/wohnungsfinder-anbieter-vergleich.webp",
+  "https://flatplan.de/blog-media/lead-qualitaet-verdoppeln.webp",
+  "https://flatplan.de/blog-media/bericht-riem-48-wohnungen-vorverkaufsquote.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/besichtigung-digital-organisieren": [
+  "https://flatplan.de/blog-media/besichtigung-digital-organisieren.webp",
+  "https://flatplan.de/blog-media/virtueller-rundgang-neubau.webp",
+  "https://flatplan.de/blog-media/vertriebsbuero-touchscreen-neubau.webp",
+  "https://flatplan.de/blog-media/reservierung-neubauwohnung-ablauf.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/cookie-banner-vermeiden-messung": [
+  "https://flatplan.de/blog-media/cookie-banner-vermeiden-messung.webp",
+  "https://flatplan.de/blog-media/neubau-kampagnen-utm-tracking.webp",
+  "https://flatplan.de/blog-media/dsgvo-immobilienmarketing.webp",
+  "https://flatplan.de/blog-media/digitaler-bauzaun-qr-marketing.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/crm-integration-neubauvertrieb": [
+  "https://flatplan.de/blog-media/crm-integration-neubauvertrieb.webp",
+  "https://flatplan.de/blog-media/openimmo-schnittstelle-erklaert.webp",
+  "https://flatplan.de/blog-media/makler-neubauvertrieb-zusammenarbeit.webp",
+  "https://flatplan.de/blog-media/wohnungsfinder-einbinden-website.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/digitaler-bauzaun-qr-marketing": [
+  "https://flatplan.de/blog-media/digitaler-bauzaun-qr-marketing.webp",
+  "https://flatplan.de/blog-media/neubau-kampagnen-utm-tracking.webp",
+  "https://flatplan.de/blog-media/warteliste-launch-strategie.webp",
+  "https://flatplan.de/blog-media/cookie-banner-vermeiden-messung.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/double-opt-in-expose": [
+  "https://flatplan.de/blog-media/double-opt-in-expose.webp",
+  "https://flatplan.de/blog-media/expose-neubau-erstellen.webp",
+  "https://flatplan.de/blog-media/dsgvo-immobilienmarketing.webp",
+  "https://flatplan.de/blog-media/warteliste-launch-strategie.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/dsgvo-immobilienmarketing": [
+  "https://flatplan.de/blog-media/dsgvo-immobilienmarketing.webp",
+  "https://flatplan.de/blog-media/double-opt-in-expose.webp",
+  "https://flatplan.de/blog-media/cookie-banner-vermeiden-messung.webp",
+  "https://flatplan.de/blog-media/hosting-deutschland-immobilien-software.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/energieausweis-neubau-anzeige-vor-fertigstellung": [
+  "https://flatplan.de/blog-media/energieausweis-neubau-anzeige-vor-fertigstellung.webp",
+  "https://flatplan.de/blog-media/projektwebseite-neubau.webp",
+  "https://flatplan.de/blog-media/expose-neubau-erstellen.webp",
+  "https://flatplan.de/blog-media/immobilienportale-neubau-projektinsertion.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/etagenplan-online-darstellen": [
+  "https://flatplan.de/blog-media/etagenplan-online-darstellen.webp",
+  "https://flatplan.de/blog-media/3d-grundriss-erstellen.webp",
+  "https://flatplan.de/blog-media/interaktiver-wohnungsfinder-was-ist-das.webp",
+  "https://flatplan.de/blog-media/barrierefreiheit-immobilien-website.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/expose-neubau-erstellen": [
+  "https://flatplan.de/blog-media/expose-neubau-erstellen.webp",
+  "https://flatplan.de/blog-media/double-opt-in-expose.webp",
+  "https://flatplan.de/blog-media/pdf-preisliste-ersetzen.webp",
+  "https://flatplan.de/blog-media/baubeschreibung-verstaendlich.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/grundriss-visualisierung-neubau": [
+  "https://flatplan.de/blog-media/etagenplan-online-darstellen.webp",
+  "https://flatplan.de/blog-media/3d-grundriss-erstellen.webp",
+  "https://flatplan.de/blog-media/aufteilungsplan-wohnungsnummern.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/hosting-deutschland-immobilien-software": [
+  "https://flatplan.de/blog-media/hosting-deutschland-immobilien-software.webp",
+  "https://flatplan.de/blog-media/dsgvo-immobilienmarketing.webp",
+  "https://flatplan.de/blog-media/cookie-banner-vermeiden-messung.webp",
+  "https://flatplan.de/blog-media/crm-integration-neubauvertrieb.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/immobilienportale-neubau-projektinsertion": [
+  "https://flatplan.de/blog-media/immobilienportale-neubau-projektinsertion.webp",
+  "https://flatplan.de/blog-media/projektwebseite-neubau.webp",
+  "https://flatplan.de/blog-media/openimmo-schnittstelle-erklaert.webp",
+  "https://flatplan.de/blog-media/neubau-vermarkten-leitfaden.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/interaktiver-wohnungsfinder-was-ist-das": [
+  "https://flatplan.de/blog-media/interaktiver-wohnungsfinder-was-ist-das.webp",
+  "https://flatplan.de/blog-media/wohnungsfinder-anbieter-vergleich.webp",
+  "https://flatplan.de/blog-media/wohnungsfinder-einbinden-website.webp",
+  "https://flatplan.de/blog-media/pdf-preisliste-ersetzen.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/kapitalanleger-neubau-ansprechen": [
+  "https://flatplan.de/blog-media/kapitalanleger-neubau-ansprechen.webp",
+  "https://flatplan.de/blog-media/expose-neubau-erstellen.webp",
+  "https://flatplan.de/blog-media/makler-neubauvertrieb-zusammenarbeit.webp",
+  "https://flatplan.de/blog-media/preisstrategie-neubau.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/ki-immobilienvertrieb-mcp": [
+  "https://flatplan.de/blog-media/ki-immobilienvertrieb-mcp.webp",
+  "https://flatplan.de/blog-media/crm-integration-neubauvertrieb.webp",
+  "https://flatplan.de/blog-media/openimmo-schnittstelle-erklaert.webp",
+  "https://flatplan.de/blog-media/dsgvo-immobilienmarketing.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/lead-qualitaet-verdoppeln": [
+  "https://flatplan.de/blog-media/lead-qualitaet-verdoppeln.webp",
+  "https://flatplan.de/blog-media/suchagent-neubau-nachruecker.webp",
+  "https://flatplan.de/blog-media/neubau-kampagnen-utm-tracking.webp",
+  "https://flatplan.de/blog-media/crm-integration-neubauvertrieb.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/mabv-ratenplan-erklaert": [
+  "https://flatplan.de/blog-media/mabv-ratenplan-erklaert.webp",
+  "https://flatplan.de/blog-media/bautraegervertrag-ablauf-notar.webp",
+  "https://flatplan.de/blog-media/bautraegerfinanzierung-grundlagen.webp",
+  "https://flatplan.de/blog-media/reservierung-neubauwohnung-ablauf.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/makler-neubauvertrieb-zusammenarbeit": [
+  "https://flatplan.de/blog-media/makler-neubauvertrieb-zusammenarbeit.webp",
+  "https://flatplan.de/blog-media/reservierung-neubauwohnung-ablauf.webp",
+  "https://flatplan.de/blog-media/crm-integration-neubauvertrieb.webp",
+  "https://flatplan.de/blog-media/neubau-vertriebskennzahlen.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/maklerprovision-neubau-bautraeger": [
+  "https://flatplan.de/blog-media/maklerprovision-neubau-bautraeger.webp",
+  "https://flatplan.de/blog-media/makler-neubauvertrieb-zusammenarbeit.webp",
+  "https://flatplan.de/blog-media/bautraegervertrag-ablauf-notar.webp",
+  "https://flatplan.de/blog-media/vertriebskonzept-neubauprojekt.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/neubau-kampagnen-utm-tracking": [
+  "https://flatplan.de/blog-media/neubau-kampagnen-utm-tracking.webp",
+  "https://flatplan.de/blog-media/digitaler-bauzaun-qr-marketing.webp",
+  "https://flatplan.de/blog-media/lead-qualitaet-verdoppeln.webp",
+  "https://flatplan.de/blog-media/neubau-vertriebskennzahlen.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/neubau-restvermarktung": [
+  "https://flatplan.de/blog-media/neubau-restvermarktung.webp",
+  "https://flatplan.de/blog-media/preisstrategie-neubau.webp",
+  "https://flatplan.de/blog-media/suchagent-neubau-nachruecker.webp",
+  "https://flatplan.de/blog-media/neubau-vertriebskennzahlen.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/neubau-vermarkten-leitfaden": [
+  "https://flatplan.de/blog-media/neubau-vermarkten-leitfaden.webp",
+  "https://flatplan.de/blog-media/projektwebseite-neubau.webp",
+  "https://flatplan.de/blog-media/warteliste-launch-strategie.webp",
+  "https://flatplan.de/blog-media/neubau-restvermarktung.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/neubau-vertriebskennzahlen": [
+  "https://flatplan.de/blog-media/neubau-vertriebskennzahlen.webp",
+  "https://flatplan.de/blog-media/vorverkaufsquote-steigern.webp",
+  "https://flatplan.de/blog-media/projektentwicklung-vertriebsplanung.webp",
+  "https://flatplan.de/blog-media/neubau-kampagnen-utm-tracking.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/openimmo-schnittstelle-erklaert": [
+  "https://flatplan.de/blog-media/openimmo-schnittstelle-erklaert.webp",
+  "https://flatplan.de/blog-media/crm-integration-neubauvertrieb.webp",
+  "https://flatplan.de/blog-media/immobilienportale-neubau-projektinsertion.webp",
+  "https://flatplan.de/blog-media/wohnungsfinder-einbinden-website.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/pdf-preisliste-ersetzen": [
+  "https://flatplan.de/blog-media/pdf-preisliste-ersetzen.webp",
+  "https://flatplan.de/blog-media/reservierung-neubauwohnung-ablauf.webp",
+  "https://flatplan.de/blog-media/expose-neubau-erstellen.webp",
+  "https://flatplan.de/blog-media/suchagent-neubau-nachruecker.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/praxis-abendsonne-auf-der-loggia": [
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/praxis-besichtigung-aus-der-ferne": [
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/praxis-expose-am-sonntagabend": [
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/praxis-qr-code-am-bauzaun": [
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/praxis-status-am-freitagabend": [
+  "https://flatplan.de/blog-media/praxis-status-am-freitagabend.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/preisstrategie-neubau": [
+  "https://flatplan.de/blog-media/preisstrategie-neubau.webp",
+  "https://flatplan.de/blog-media/vorverkaufsquote-steigern.webp",
+  "https://flatplan.de/blog-media/pdf-preisliste-ersetzen.webp",
+  "https://flatplan.de/blog-media/sonnenstand-simulation-wohnung.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/projektentwicklung-vertriebsplanung": [
+  "https://flatplan.de/blog-media/projektentwicklung-vertriebsplanung.webp",
+  "https://flatplan.de/blog-media/neubau-vertriebskennzahlen.webp",
+  "https://flatplan.de/blog-media/neubau-restvermarktung.webp",
+  "https://flatplan.de/blog-media/vorverkaufsquote-steigern.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/projektwebseite-neubau": [
+  "https://flatplan.de/blog-media/projektwebseite-neubau.webp",
+  "https://flatplan.de/blog-media/neubau-vermarkten-leitfaden.webp",
+  "https://flatplan.de/blog-media/wohnungsfinder-einbinden-website.webp",
+  "https://flatplan.de/blog-media/barrierefreiheit-immobilien-website.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/renderings-verbindlichkeit-bautraeger": [
+  "https://flatplan.de/blog-media/renderings-verbindlichkeit-bautraeger.webp",
+  "https://flatplan.de/blog-media/3d-visualisierung-neubau-kosten.webp",
+  "https://flatplan.de/blog-media/baubeschreibung-verstaendlich.webp",
+  "https://flatplan.de/blog-media/virtueller-rundgang-neubau.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/reservierung-neubauwohnung-ablauf": [
+  "https://flatplan.de/blog-media/reservierung-neubauwohnung-ablauf.webp",
+  "https://flatplan.de/blog-media/bautraegervertrag-ablauf-notar.webp",
+  "https://flatplan.de/blog-media/pdf-preisliste-ersetzen.webp",
+  "https://flatplan.de/blog-media/suchagent-neubau-nachruecker.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/sonderwuensche-neubau": [
+  "https://flatplan.de/blog-media/sonderwuensche-neubau.webp",
+  "https://flatplan.de/blog-media/mabv-ratenplan-erklaert.webp",
+  "https://flatplan.de/blog-media/baubeschreibung-verstaendlich.webp",
+  "https://flatplan.de/blog-media/wohnflaeche-balkon-neubau.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/sonnenstand-simulation-wohnung": [
+  "https://flatplan.de/blog-media/sonnenstand-simulation-wohnung.webp",
+  "https://flatplan.de/blog-media/3d-visualisierung-neubau-kosten.webp",
+  "https://flatplan.de/blog-media/virtueller-rundgang-neubau.webp",
+  "https://flatplan.de/blog-media/preisstrategie-neubau.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/stellplaetze-neubau-verkaufen": [
+  "https://flatplan.de/blog-media/stellplaetze-neubau-verkaufen.webp",
+  "https://flatplan.de/blog-media/aufteilungsplan-wohnungsnummern.webp",
+  "https://flatplan.de/blog-media/neubau-restvermarktung.webp",
+  "https://flatplan.de/blog-media/preisstrategie-neubau.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/suchagent-neubau-nachruecker": [
+  "https://flatplan.de/blog-media/suchagent-neubau-nachruecker.webp",
+  "https://flatplan.de/blog-media/reservierung-neubauwohnung-ablauf.webp",
+  "https://flatplan.de/blog-media/warteliste-launch-strategie.webp",
+  "https://flatplan.de/blog-media/neubau-restvermarktung.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/vertriebsbuero-touchscreen-neubau": [
+  "https://flatplan.de/blog-media/vertriebsbuero-touchscreen-neubau.webp",
+  "https://flatplan.de/blog-media/virtueller-rundgang-neubau.webp",
+  "https://flatplan.de/blog-media/besichtigung-digital-organisieren.webp",
+  "https://flatplan.de/blog-media/sonnenstand-simulation-wohnung.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/vertriebskonzept-neubauprojekt": [
+  "https://flatplan.de/blog-media/vertriebskonzept-neubauprojekt.webp",
+  "https://flatplan.de/blog-media/projektentwicklung-vertriebsplanung.webp",
+  "https://flatplan.de/blog-media/vertriebsstart-neubau-checkliste.webp",
+  "https://flatplan.de/blog-media/neubau-vertriebskennzahlen.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/vertriebsstart-neubau-checkliste": [
+  "https://flatplan.de/blog-media/vertriebsstart-neubau-checkliste.webp",
+  "https://flatplan.de/blog-media/warteliste-launch-strategie.webp",
+  "https://flatplan.de/blog-media/neubau-vermarkten-leitfaden.webp",
+  "https://flatplan.de/blog-media/reservierung-neubauwohnung-ablauf.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/virtuelle-musterwohnung": [
+  "https://flatplan.de/blog-media/virtuelle-musterwohnung.webp",
+  "https://flatplan.de/blog-media/virtueller-rundgang-neubau.webp",
+  "https://flatplan.de/blog-media/besichtigung-digital-organisieren.webp",
+  "https://flatplan.de/blog-media/renderings-verbindlichkeit-bautraeger.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/virtueller-rundgang-neubau": [
+  "https://flatplan.de/blog-media/virtueller-rundgang-neubau.webp",
+  "https://flatplan.de/blog-media/3d-visualisierung-neubau-kosten.webp",
+  "https://flatplan.de/blog-media/besichtigung-digital-organisieren.webp",
+  "https://flatplan.de/blog-media/sonnenstand-simulation-wohnung.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/vorverkaufsquote-steigern": [
+  "https://flatplan.de/blog-media/vorverkaufsquote-steigern.webp",
+  "https://flatplan.de/blog-media/warteliste-launch-strategie.webp",
+  "https://flatplan.de/blog-media/preisstrategie-neubau.webp",
+  "https://flatplan.de/blog-media/bautraegerfinanzierung-grundlagen.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/warteliste-launch-strategie": [
+  "https://flatplan.de/blog-media/warteliste-launch-strategie.webp",
+  "https://flatplan.de/blog-media/vorverkaufsquote-steigern.webp",
+  "https://flatplan.de/blog-media/digitaler-bauzaun-qr-marketing.webp",
+  "https://flatplan.de/blog-media/double-opt-in-expose.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/wohnflaeche-balkon-neubau": [
+  "https://flatplan.de/blog-media/wohnflaeche-balkon-neubau.webp",
+  "https://flatplan.de/blog-media/preisstrategie-neubau.webp",
+  "https://flatplan.de/blog-media/baubeschreibung-verstaendlich.webp",
+  "https://flatplan.de/blog-media/aufteilungsplan-wohnungsnummern.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/wohnungsfinder-anbieter-vergleich": [
+  "https://flatplan.de/blog-media/wohnungsfinder-anbieter-vergleich.webp",
+  "https://flatplan.de/blog-media/interaktiver-wohnungsfinder-was-ist-das.webp",
+  "https://flatplan.de/blog-media/3d-visualisierung-neubau-kosten.webp",
+  "https://flatplan.de/blog-media/crm-integration-neubauvertrieb.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/blog/wohnungsfinder-einbinden-website": [
+  "https://flatplan.de/blog-media/wohnungsfinder-einbinden-website.webp",
+  "https://flatplan.de/blog-media/projektwebseite-neubau.webp",
+  "https://flatplan.de/blog-media/interaktiver-wohnungsfinder-was-ist-das.webp",
+  "https://flatplan.de/blog-media/cookie-banner-vermeiden-messung.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/branchen/bautraeger": [
+  "https://flatplan.de/images/dashboard-vertrieb-laptop.webp",
+  "https://flatplan.de/images/bank-finanzierung-gespraech.webp",
+  "https://flatplan.de/images/neubau-abendlicht.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/branchen/immobilienmakler": [
+  "https://flatplan.de/images/makler-praesentation.webp",
+  "https://flatplan.de/images/vertriebsteam-buero.webp",
+  "https://flatplan.de/images/neubau-fassade-sued.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/branchen/projektentwicklung": [
+  "https://flatplan.de/images/quartier-luftbild.webp",
+  "https://flatplan.de/images/architekturmodell-buero.webp",
+  "https://flatplan.de/images/finder-3d-fassade.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/demo": [
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp",
+  "https://flatplan.de/images/demo-projekt-screenshot.webp"
+ ],
+ "/faq": [
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/features": [
+  "https://flatplan.de/images/finder-3d-fassade.webp",
+  "https://flatplan.de/images/demo-hafentuerme.webp",
+  "https://flatplan.de/images/sonnenstand-loggia.webp",
+  "https://flatplan.de/images/finder-3d-oberflaeche.webp",
+  "https://flatplan.de/images/app/navigator-buehne-mobil.webp",
+  "https://flatplan.de/images/app/navigator-grundriss-mobil.webp",
+  "https://flatplan.de/images/app/wohnungen-mobil.webp",
+  "https://flatplan.de/images/app/anfragen-mobil.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp",
+  "https://flatplan.de/images/neubau-fassade-sued.webp",
+  "https://flatplan.de/images/neubau-kueche.webp",
+  "https://flatplan.de/images/neubau-bauzaun.webp",
+  "https://flatplan.de/images/neubau-loggien.webp",
+  "https://flatplan.de/images/rundgang-tablet-wohnung.webp",
+  "https://flatplan.de/images/expose-preisliste.webp",
+  "https://flatplan.de/images/dashboard-vertrieb-laptop.webp",
+  "https://flatplan.de/images/vertriebsteam-buero.webp"
+ ],
+ "/flatplan-vs-beyonity": [
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/funktionen/3d-grundrisse": [
+  "https://flatplan.de/images/grundriss-plaene-tisch.webp",
+  "https://flatplan.de/images/finder-3d-oberflaeche.webp",
+  "https://flatplan.de/images/neubau-loggien.webp",
+  "https://flatplan.de/images/architekturmodell-buero.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/funktionen/ab-tests": [
+  "https://flatplan.de/images/dashboard-vertrieb-laptop.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/funktionen/anmeldung-passkey": [
+  "https://flatplan.de/images/vertriebsteam-buero.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/funktionen/fragebogen-und-berichte": [
+  "https://flatplan.de/images/expose-preisliste.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/funktionen/integrationen": [
+  "https://flatplan.de/images/vertriebsteam-buero.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/funktionen/ki-zugriff-mcp": [
+  "https://flatplan.de/images/dashboard-vertrieb-laptop.webp",
+  "https://flatplan.de/images/vertriebsteam-buero.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/funktionen/lead-generierung": [
+  "https://flatplan.de/images/bauzaun-qr-scan.webp",
+  "https://flatplan.de/images/neubau-loggien.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/funktionen/live-status": [
+  "https://flatplan.de/images/finder-3d-fassade.webp",
+  "https://flatplan.de/images/dashboard-vertrieb-laptop.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/funktionen/living-configurator": [
+  "https://flatplan.de/images/neubau-wohnen.webp",
+  "https://flatplan.de/images/app/configurator-standard-mobil.webp",
+  "https://flatplan.de/images/app/configurator-konfiguriert-mobil.webp",
+  "https://flatplan.de/images/app/configurator-perspektive-wohnbereich-mobil.webp",
+  "https://flatplan.de/images/app/configurator-anfrage-mobil.webp",
+  "https://flatplan.de/images/dashboard-vertrieb-laptop.webp",
+  "https://flatplan.de/images/app/einrichtung-uebersicht-mobil.webp",
+  "https://flatplan.de/images/app/einrichtung-modell-mobil.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/funktionen/matterport-rundgang": [
+  "https://flatplan.de/images/rundgang-tablet-wohnung.webp",
+  "https://flatplan.de/images/grundriss-plaene-tisch.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/funktionen/pdf-expose": [
+  "https://flatplan.de/images/expose-preisliste.webp",
+  "https://flatplan.de/images/neubau-fassade-sued.webp",
+  "https://flatplan.de/images/neubau-bauzaun.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/funktionen/sonnenstand": [
+  "https://flatplan.de/images/sonnenstand-loggia.webp",
+  "https://flatplan.de/images/neubau-abendlicht.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/integrationen/flowfact": [
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/integrationen/onoffice": [
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/integrationen/openimmo": [
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/integrationen/propstack": [
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/interaktiver-wohnungsfinder": [
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/kontakt": [
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/preise": [
+  "https://flatplan.de/images/grundriss-plaene-tisch.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/referenzen": [
+  "https://flatplan.de/images/demo-hafentuerme.webp",
+  "https://flatplan.de/images/neubau-abendlicht.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp",
+  "https://flatplan.de/images/neubau-fassade-sued.webp"
+ ],
+ "/ueber-uns": [
+  "https://flatplan.de/images/neubau-loggien.webp",
+  "https://flatplan.de/images/neubau-bauzaun.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/use-cases/neubauvertrieb": [
+  "https://flatplan.de/images/bauzaun-qr-scan.webp",
+  "https://flatplan.de/images/expose-preisliste.webp",
+  "https://flatplan.de/images/neubau-loggien.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/use-cases/virtuelle-besichtigung": [
+  "https://flatplan.de/images/rundgang-tablet-wohnung.webp",
+  "https://flatplan.de/images/neubau-wohnen.webp",
+  "https://flatplan.de/images/sonnenstand-loggia.webp",
+  "https://flatplan.de/images/neubau-kueche.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/verfuegbarkeitsliste-neubau-online": [
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/vertriebssoftware-bautraeger": [
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/vorteile": [
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp",
+  "https://flatplan.de/images/finder-3d-oberflaeche.webp",
+  "https://flatplan.de/images/dashboard-vertrieb-laptop.webp"
+ ],
+ "/wissen/glossar": [
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/wohnungsfinder-auswaehlen": [
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/wohnungsfinder-eigenbau-oder-anbieter": [
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/wohnungsfinder-fuer-bautraeger": [
+  "https://flatplan.de/images/wohnungsfinder-fuer-bautraeger-hero.webp",
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ]
+}
