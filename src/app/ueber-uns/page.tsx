@@ -53,8 +53,15 @@ export default function UeberUnsPage() {
         title="Wir kommen aus dem Rendering und haben die Software dazu gebaut."
         lead={
           <p>
-            Die Immowoo Group in Grünwald bei München erstellt 3D-Modelle und Renderings für Neubauprojekte. Dazu entwickeln wir den Wohnungsfinder, der aus diesen
-            Bildern eine Verkaufsansicht mit Live-Status je Wohnung macht.
+            Die{" "}
+            <a href="https://immowoo-group.de" className="inline-link">
+              Immowoo Group
+            </a>{" "}
+            in Grünwald bei München erstellt 3D-Modelle und Renderings für Neubauprojekte, die Visualisierung läuft unter{" "}
+            <a href="https://maxvisions.de" className="inline-link">
+              MaxVisions
+            </a>
+            . Dazu entwickeln wir den Wohnungsfinder, der aus diesen Bildern eine Verkaufsansicht mit Live-Status je Wohnung macht.
           </p>
         }
         actions={<ButtonLink href="/kontakt">Kontakt aufnehmen</ButtonLink>}
