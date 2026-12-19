@@ -109,6 +109,7 @@ export default function Kontakt() {
                 </span>
               </li>
             </ul>
+            <p style={{ marginTop: "1.5rem" }}>Support-Zeiten: täglich 8 bis 20 Uhr. Antwort durch das Team von flatplan.</p>
           </div>
           <LeadForm />
         </div>
