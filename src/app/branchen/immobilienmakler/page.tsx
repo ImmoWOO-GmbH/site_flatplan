@@ -268,6 +268,10 @@ export default function MaklerPage() {
               <Link href="/blog/neubau-vermarkten-leitfaden" className="inline-link">
                 Leitfaden Neubau vermarkten
               </Link>
+              . Weitere Leistungen für Makler, von Fotografie bis Vermietung, bündelt{" "}
+              <a href="https://fotoestate.de/leistungen-fuer-makler?utm_source=flatplan&utm_medium=referral&utm_campaign=makler-buendel" className="inline-link">
+                FotoEstate auf einer Seite
+              </a>
               .
             </p>
           }
