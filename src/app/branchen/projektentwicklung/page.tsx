@@ -109,7 +109,7 @@ export default function ProjektentwicklungPage() {
             im Dashboard ab.
           </p>
         }
-        actions={<ButtonLink href="/kontakt">Demo anfragen</ButtonLink>}
+        actions={<ButtonLink href="/demo">Demo anfragen</ButtonLink>}
         scene="/images/quartier-luftbild.webp"
         sceneAlt="Luftbild eines Wohnquartiers mit mehreren Neubauten"
         cards={[

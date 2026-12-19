@@ -160,7 +160,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
                       <p className="pb-callout-title">Wohnungsfinder in Aktion sehen</p>
                       <p>Grundriss, Preis und Live-Status direkt auf der Fassade. In 30 Minuten an einem laufenden Projekt gezeigt.</p>
                     </div>
-                    <ButtonLink href="/kontakt">Demo anfragen</ButtonLink>
+                    <ButtonLink href="/demo">Demo anfragen</ButtonLink>
                   </aside>
                 ) : null}
               </div>
@@ -200,7 +200,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
             <div className="post-aside-cta">
               <p className="type-card">{post.cta?.title ?? "Ihr Projekt mit Wohnungsfinder"}</p>
               <p>{post.cta?.text ?? "Käufer wählen die Wohnung direkt auf der Fassade. Anfragen kommen mit Wohnungsnummer."}</p>
-              <ButtonLink href="/kontakt" className="btn-block">
+              <ButtonLink href="/demo" className="btn-block">
                 Demo anfragen
               </ButtonLink>
             </div>

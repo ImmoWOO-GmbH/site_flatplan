@@ -63,7 +63,7 @@ export default function LiveStatusPage() {
         }
         actions={
           <>
-            <ButtonLink href="/kontakt">Demo anfragen</ButtonLink>
+            <ButtonLink href="/demo">Demo anfragen</ButtonLink>
             <ButtonLink href="/features" variant="secondary">
               Alle Funktionen
             </ButtonLink>

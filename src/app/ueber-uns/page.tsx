@@ -34,7 +34,7 @@ const steps = [
 const contactWays = [
   { icon: <IconMail size={20} />, title: "E-Mail", text: <a href={`mailto:${site.company.email}`} className="inline-link">{site.company.email}</a> },
   { icon: <IconPhone size={20} />, title: "Telefon", text: <a href={site.company.phoneHref} className="inline-link">{site.company.phone}</a> },
-  { icon: <IconCalendar size={20} />, title: "Demo-Termin", text: <Link href="/kontakt" className="inline-link">Über das Kontaktformular einen Termin anfragen</Link> },
+  { icon: <IconCalendar size={20} />, title: "Demo-Termin", text: <Link href="/demo" className="inline-link">Demo-Termin direkt wählen</Link> },
 ];
 
 export default function UeberUnsPage() {

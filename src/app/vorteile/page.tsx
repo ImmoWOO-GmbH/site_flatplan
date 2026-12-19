@@ -111,7 +111,7 @@ export default function VorteilePage() {
             Status und Zahlen liegen im Dashboard.
           </p>
         }
-        actions={<ButtonLink href="/kontakt">Demo anfragen</ButtonLink>}
+        actions={<ButtonLink href="/demo">Demo anfragen</ButtonLink>}
         scene="/images/verkaufsgespraech-tablet.webp"
         sceneAlt="Vertriebsgespräch am Tablet mit der Fassade eines Neubaus"
         scenePosition="60% center"

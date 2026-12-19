@@ -128,7 +128,7 @@ export default function FeaturesPage() {
         }
         actions={
           <>
-            <ButtonLink href="/kontakt">Demo anfragen</ButtonLink>
+            <ButtonLink href="/demo">Demo anfragen</ButtonLink>
             <ButtonLink href="#live-demo" variant="secondary">
               Live-Demo ansehen
             </ButtonLink>

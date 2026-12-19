@@ -53,7 +53,7 @@ export default function LeadForm() {
   return (
     <form onSubmit={handleSubmit} className="card form-card" noValidate={false}>
       <h2 className="type-card" style={{ fontSize: "1.3rem" }}>
-        Demo anfragen
+        Nachricht senden
       </h2>
       <p className="small text-body" style={{ marginTop: "0.4rem", marginBottom: "1.5rem" }}>
         Pflichtfelder sind mit * markiert.

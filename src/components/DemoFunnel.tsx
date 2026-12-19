@@ -3,7 +3,7 @@ import Link from "next/link";
 import { track } from "@/lib/track";
 import { useEffect, useRef, useState } from "react";
 import { IconCheck, IconLoader } from "@/components/icons";
-import { channels, crms, currentSheets, dateProblem, documents, durations, features, formatDate, forms, roles, slotParts, stages, todayBerlin } from "@/lib/demo";
+import { channels, crms, currentSheets, dateProblem, documents, durations, features, dayLabel, forms, roles, stages, timeSlots, todayBerlin, wishDays } from "@/lib/demo";
 
 type Slot = { datum: string; zeit: string };
 type State = {
@@ -33,7 +33,7 @@ type State = {
 const empty: State = {
   rolle: "", firma: "", projektname: "", ort: "", einheiten: "", stand: "", vertriebsstart: "", vermarktung: "",
   aktuell: [], unterlagen: [], funktionen: [], crm: "", herausforderung: "",
-  termine: [{ datum: "", zeit: "Vormittag" }, { datum: "", zeit: "Vormittag" }, { datum: "", zeit: "Vormittag" }],
+  termine: [{ datum: "", zeit: "" }, { datum: "", zeit: "" }],
   dauer: "30", kanal: "Videocall", name: "", email: "", telefon: "", nachricht: "", einwilligung: false,
 };
 
@@ -46,6 +46,7 @@ export default function DemoFunnel() {
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
   const [serverError, setServerError] = useState("");
   const [today, setToday] = useState("");
+  const [second, setSecond] = useState(false);
   const heading = useRef<HTMLHeadingElement>(null);
   const hp = useRef<HTMLInputElement>(null);
 
@@ -85,8 +86,9 @@ export default function DemoFunnel() {
     if (s === 1 && v.einheiten && !/^\d{1,5}$/.test(v.einheiten.trim())) e.einheiten = "Bitte eine ganze Zahl angeben.";
     if (s === 2) {
       const filled = v.termine.map((t, i) => ({ t, i })).filter(({ t }) => t.datum);
-      if (filled.length === 0) e.termin0 = "Bitte geben Sie mindestens einen Wunschtermin an.";
+      if (filled.length === 0) e.termin0 = "Bitte wählen Sie mindestens einen Wunschtermin.";
       for (const { t, i } of filled) {
+        if (!t.zeit) e[`termin${i}`] = "Bitte eine Uhrzeit wählen.";
         const p = dateProblem(t.datum, today || todayBerlin());
         if (p) e[`termin${i}`] = p;
       }
@@ -291,24 +293,39 @@ export default function DemoFunnel() {
         <section aria-labelledby="funnel-h">
           <h2 id="funnel-h" className="type-card" tabIndex={-1} ref={heading}>Ihr Terminwunsch</h2>
           <p className="small text-body" style={{ marginTop: "0.4rem" }}>
-            Nennen Sie uns bis zu drei Wunschtermine, mindestens einen. Zeiten in Europe/Berlin, Werktage ohne bayerische Feiertage. Das ist ein Wunsch, wir bestätigen den Termin persönlich.
+            Wählen Sie Tag und Uhrzeit aus den nächsten zehn Werktagen, auf Wunsch mit einem Alternativtermin. Zeiten in Europe/Berlin. Das ist ein Terminwunsch, wir bestätigen den Termin persönlich.
           </p>
           <div className="slots">
-            {v.termine.map((t, i) => (
-              <div key={i} className="slot">
-                <div className="field">
-                  <label htmlFor={`f-d${i}`}>Wunschtermin {i + 1}{i === 0 ? " *" : ""}</label>
-                  <input id={`f-d${i}`} type="date" min={today || undefined} value={t.datum} onChange={(e) => setSlot(i, { datum: e.target.value })} {...inv(`termin${i}`)} />
-                </div>
-                <div className="field">
-                  <label htmlFor={`f-z${i}`}>Zeitfenster</label>
-                  <select id={`f-z${i}`} value={t.zeit} onChange={(e) => setSlot(i, { zeit: e.target.value })}>
-                    {slotParts.map((z) => <option key={z} value={z}>{z === "Vormittag" ? "Vormittag (9 bis 12 Uhr)" : "Nachmittag (13 bis 17 Uhr)"}</option>)}
-                  </select>
-                </div>
+            {v.termine.slice(0, second ? 2 : 1).map((t, i) => (
+              <div key={i} style={{ display: "grid", gap: "1rem" }}>
+                <fieldset className="field" style={{ border: 0, padding: 0, margin: 0 }} {...inv(`termin${i}`)}>
+                  <legend>{i === 0 ? "Tag wählen *" : "Alternativer Tag"}</legend>
+                  <div className="choice-row">
+                    {(today ? wishDays(today) : []).map((d) => (
+                      <label key={d} className="choice">
+                        <input type="radio" name={`tag${i}`} value={d} checked={t.datum === d} onChange={() => setSlot(i, { datum: d })} />
+                        <span>{dayLabel(d)}</span>
+                      </label>
+                    ))}
+                  </div>
+                </fieldset>
+                <fieldset className="field" style={{ border: 0, padding: 0, margin: 0 }}>
+                  <legend>{i === 0 ? "Uhrzeit wählen *" : "Alternative Uhrzeit"}</legend>
+                  <div className="choice-row">
+                    {timeSlots.map((z) => (
+                      <label key={z} className="choice">
+                        <input type="radio" name={`zeit${i}`} value={z} checked={t.zeit === z} onChange={() => setSlot(i, { zeit: z })} />
+                        <span>{z}</span>
+                      </label>
+                    ))}
+                  </div>
+                </fieldset>
                 {err(`termin${i}`)}
               </div>
             ))}
+            {!second ? (
+              <p><button type="button" className="btn btn-text" onClick={() => setSecond(true)}>Alternativtermin ergänzen</button></p>
+            ) : null}
           </div>
           <div className="form-grid" style={{ marginTop: "1.25rem" }}>
             <fieldset className="field" style={{ border: 0, padding: 0, margin: 0 }}>

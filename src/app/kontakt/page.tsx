@@ -34,7 +34,7 @@ export default function Kontakt() {
       <StageHero
         id="kontakt-title"
         crumbs={[{ name: "Start", href: "/" }, { name: "Kontakt" }]}
-        eyebrow="Demo anfragen"
+        eyebrow="Kontakt"
         title="Sehen Sie den Finder an einem laufenden Projekt."
         lead={
           <p>
@@ -51,7 +51,7 @@ export default function Kontakt() {
               <IconPhone size={18} className="text-brand" /> {site.company.phone}
             </a>
             <a href="/demo" className="btn btn-secondary">
-              Terminwunsch in vier Schritten
+              Demo-Termin wählen
             </a>
           </>
         }

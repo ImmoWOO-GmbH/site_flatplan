@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import nodemailer from "nodemailer";
 import { createInquiryTask } from "@/lib/clickup";
 import { sendConfirmation } from "@/lib/confirmation";
-import { channels, dateProblem, durations, formatDate, slotParts } from "@/lib/demo";
+import { channels, dateProblem, durations, formatDate, slotParts, timeSlots } from "@/lib/demo";
 
 export const runtime = "nodejs";
 
@@ -63,14 +63,14 @@ export async function POST(request: Request) {
   }
 
   const slots: string[] = [];
-  for (const s of (Array.isArray(data.termine) ? data.termine : []).slice(0, 3)) {
+  for (const s of (Array.isArray(data.termine) ? data.termine : []).slice(0, 2)) {
     const d = clean(s?.datum, 10);
     if (!d) continue;
     const part = clean(s?.zeit, 20);
-    if (dateProblem(d) || !(slotParts as readonly string[]).includes(part)) {
+    if (dateProblem(d) || !(timeSlots.includes(part) || (slotParts as readonly string[]).includes(part))) {
       return NextResponse.json({ error: "Ein Wunschtermin ist ungültig. Bitte prüfen Sie Datum und Zeitfenster." }, { status: 400 });
     }
-    slots.push(`${formatDate(d)} ${part}`);
+    slots.push(timeSlots.includes(part) ? `${formatDate(d)} ${part} Uhr` : `${formatDate(d)} ${part}`);
   }
   if (slots.length === 0) {
     return NextResponse.json({ error: "Bitte mindestens einen Wunschtermin angeben." }, { status: 400 });

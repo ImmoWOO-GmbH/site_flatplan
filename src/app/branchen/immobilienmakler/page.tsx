@@ -104,7 +104,7 @@ export default function MaklerPage() {
             Sie, den Bauträger und jeden weiteren Vertriebspartner.
           </p>
         }
-        actions={<ButtonLink href="/kontakt">Demo anfragen</ButtonLink>}
+        actions={<ButtonLink href="/demo">Demo anfragen</ButtonLink>}
         scene="/images/makler-praesentation.webp"
         sceneAlt="Makler präsentiert einem Bauträger ein Neubauprojekt am Bildschirm"
         scenePosition="60% center"

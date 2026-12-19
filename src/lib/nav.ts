@@ -63,7 +63,7 @@ export const wissenNav: NavGroup = {
   aside: {
     title: "Fragen zu Ihrem Projekt?",
     text: "In der Demo klären wir Material, Zeitplan und Schnittstellen direkt an Ihrem Vorhaben.",
-    links: [{ href: "/kontakt", label: "Demo anfragen" }],
+    links: [{ href: "/demo", label: "Demo anfragen" }],
   },
 };
 

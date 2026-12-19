@@ -106,7 +106,7 @@ export default function RundgangPage() {
             Wer auf der Fassade eine Wohnung wählt, geht weiter in die Räume. Die Panoramen hängen an der Wohnungsnummer und sind kein Video, das irgendwo im Netz liegt.
           </p>
         }
-        actions={<ButtonLink href="/kontakt">Demo anfragen</ButtonLink>}
+        actions={<ButtonLink href="/demo">Demo anfragen</ButtonLink>}
         scene="/images/rundgang-tablet-wohnung.webp"
         sceneAlt="Tablet mit 360°-Rundgang durch eine Neubauwohnung"
         cards={[

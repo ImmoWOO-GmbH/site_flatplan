@@ -137,7 +137,7 @@ export default function AblaufPage() {
             für Ihr Bauvorhaben ein, auf Ihrer Website oder unter eigener Domain.
           </p>
         }
-        actions={<ButtonLink href="/kontakt">Projekt besprechen</ButtonLink>}
+        actions={<ButtonLink href="/demo">Projekt besprechen</ButtonLink>}
         scene="/images/bauzaun-qr-scan.webp"
         sceneAlt="Passantin scannt einen QR-Code am Bauzaun eines Neubauprojekts"
         scenePosition="center 35%"

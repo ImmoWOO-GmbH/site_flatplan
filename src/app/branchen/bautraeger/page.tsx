@@ -115,7 +115,7 @@ export default function BautraegerPage() {
             ab dem Tag, an dem die Pläne stehen.
           </p>
         }
-        actions={<ButtonLink href="/kontakt">Demo anfragen</ButtonLink>}
+        actions={<ButtonLink href="/demo">Demo anfragen</ButtonLink>}
         scene="/images/dashboard-vertrieb-laptop.webp"
         sceneAlt="Laptop mit Vertriebsdashboard und Wohnungsstatus eines Neubauprojekts"
         cards={[

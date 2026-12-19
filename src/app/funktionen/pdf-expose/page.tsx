@@ -98,7 +98,7 @@ export default function ExposePage() {
             jemand ein PDF neu baut.
           </p>
         }
-        actions={<ButtonLink href="/kontakt">Demo anfragen</ButtonLink>}
+        actions={<ButtonLink href="/demo">Demo anfragen</ButtonLink>}
         scene="/images/expose-preisliste.webp"
         sceneAlt="Gedrucktes Exposé und Preisliste einer Neubauwohnung auf einem Schreibtisch"
         cards={[

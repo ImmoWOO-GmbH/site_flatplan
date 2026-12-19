@@ -8,6 +8,9 @@ export const documents = ["Grundrisse", "Renderings", "Aufteilungsplan", "Preisl
 export const features = ["Wohnungsfinder", "3D-Grundrisse", "Sonnenstand", "Lead-Formular", "PDF-Exposé", "Schnittstelle"] as const;
 export const crms = ["onOffice", "Propstack", "Flowfact", "Anderes", "Keines"] as const;
 export const slotParts = ["Vormittag", "Nachmittag"] as const;
+/** Uhrzeit-Vorschläge 09:00 bis 16:30 in 30-Minuten-Schritten. */
+export const timeSlots: string[] = [];
+for (let m = 9 * 60; m < 17 * 60; m += 30) timeSlots.push(`${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`);
 export const durations = ["30", "60"] as const;
 export const channels = ["Videocall", "Telefon", "Vor Ort"] as const;
 
@@ -60,4 +63,20 @@ export function dateProblem(value: string, today: string = todayBerlin()): strin
 export function formatDate(value: string): string {
   const [y, m, d] = value.split("-");
   return `${d}.${m}.${y}`;
+}
+
+/** Die nächsten 10 Werktage ab morgen (ohne bayerische Feiertage) als YYYY-MM-DD. */
+export function wishDays(today: string = todayBerlin(), count = 10): string[] {
+  const out: string[] = [];
+  let d = new Date(`${today}T00:00:00Z`);
+  while (out.length < count) {
+    d = addDays(d, 1);
+    const v = iso(d);
+    if (!dateProblem(v, today)) out.push(v);
+  }
+  return out;
+}
+
+export function dayLabel(value: string): string {
+  return new Intl.DateTimeFormat("de-DE", { weekday: "short", day: "numeric", month: "numeric", timeZone: "UTC" }).format(new Date(`${value}T00:00:00Z`));
 }

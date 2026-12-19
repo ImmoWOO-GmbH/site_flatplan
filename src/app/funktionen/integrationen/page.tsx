@@ -112,7 +112,7 @@ export default function IntegrationenPage() {
             ist keine dieser Schnittstellen.
           </p>
         }
-        actions={<ButtonLink href="/kontakt">Demo anfragen</ButtonLink>}
+        actions={<ButtonLink href="/demo">Demo anfragen</ButtonLink>}
         scene="/images/vertriebsteam-buero.webp"
         sceneAlt="Vertriebsteam bespricht im Büro Anfragen zu einem Neubauprojekt am Bildschirm"
         cards={[

@@ -93,7 +93,7 @@ export default function AnfragenPage() {
             Wer anfragt, hatte eine bestimmte Wohnung offen, und genau diese steht im Datensatz. Ihr Vertrieb ruft zurück und weiß, worüber er spricht.
           </p>
         }
-        actions={<ButtonLink href="/kontakt">Demo anfragen</ButtonLink>}
+        actions={<ButtonLink href="/demo">Demo anfragen</ButtonLink>}
         scene="/images/bauzaun-qr-scan.webp"
         sceneAlt="Person scannt mit dem Smartphone einen QR-Code am Bauzaun eines Neubaus"
         cards={[
