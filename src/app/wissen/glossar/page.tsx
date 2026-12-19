@@ -4,6 +4,13 @@ import JsonLd, { breadcrumbs } from "@/components/JsonLd";
 import { pageMetadata, site } from "@/lib/site";
 import { PageHead } from "@/components/site/blocks";
 import { CtaSection } from "@/components/site/CtaSection";
+import { getPost } from "@/lib/posts";
+
+/** Linktext aus dem Artikeltitel (Teil vor dem Doppelpunkt), damit der Anker das Thema nennt. */
+function articleLabel(href: string): string {
+  const title = getPost(href.replace(/^\/blog\//, ""))?.title ?? "";
+  return title.split(":")[0].trim() || title;
+}
 
 export const metadata: Metadata = pageMetadata({
   title: "Glossar Neubauvertrieb: Begriffe erklärt",
@@ -402,8 +409,9 @@ export default function GlossarPage() {
                       {t.more ? (
                         <>
                           {" "}
+                          Im Artikel{" "}
                           <Link href={t.more} className="inline-link">
-                            Mehr dazu
+                            {articleLabel(t.more)}
                           </Link>
                         </>
                       ) : null}
