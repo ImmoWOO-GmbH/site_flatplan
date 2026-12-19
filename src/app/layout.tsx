@@ -56,13 +56,23 @@ const organizationSchema = {
     {
       "@type": "Organization",
       "@id": `${site.url}/#organization`,
-      name: site.company.brand,
+      name: site.name,
+      alternateName: "flatplan",
       legalName: site.company.legalName,
       url: site.url,
       logo: `${site.url}/logo.png`,
       sameAs: ["https://www.linkedin.com/company/flatplan-de/"],
       email: site.company.email,
       telephone: site.company.phone,
+      contactPoint: [
+        {
+          "@type": "ContactPoint",
+          contactType: "customer service",
+          email: site.company.email,
+          telephone: site.company.phone,
+          availableLanguage: ["de"],
+        },
+      ],
       areaServed: ["DE", "AT", "CH"],
       address: {
         "@type": "PostalAddress",
@@ -77,6 +87,7 @@ const organizationSchema = {
       "@id": `${site.url}/#website`,
       url: site.url,
       name: site.name,
+      alternateName: "flatplan",
       inLanguage: "de-DE",
       publisher: { "@id": `${site.url}/#organization` },
     },
