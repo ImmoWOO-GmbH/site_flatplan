@@ -53,6 +53,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/blog", priority: 0.8, changeFrequency: "weekly" },
     { path: "/neuigkeiten", priority: 0.6, changeFrequency: "weekly" },
     { path: "/wissen/glossar", priority: 0.6, changeFrequency: "monthly" },
+    { path: "/sicherheit", priority: 0.5, changeFrequency: "monthly" },
     { path: "/ueber-uns", priority: 0.5, changeFrequency: "monthly" },
     { path: "/demo-unterlagen", priority: 0.7, changeFrequency: "monthly" },
     { path: "/demo", priority: 0.9, changeFrequency: "monthly" },

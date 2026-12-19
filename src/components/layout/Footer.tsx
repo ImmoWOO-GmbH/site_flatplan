@@ -81,6 +81,9 @@ export default function Footer() {
             <li>
               <Link href="/datenschutz">Datenschutz</Link>
             </li>
+            <li>
+              <Link href="/sicherheit">Sicherheit</Link>
+            </li>
           </ul>
         </div>
       </div>
