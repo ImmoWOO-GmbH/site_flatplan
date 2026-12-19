@@ -78,6 +78,11 @@
     },
     {
       "type": "text",
+      "heading": "Österreich und Schweiz: andere Begriffe, andere Regeln",
+      "body": "Dieser Beitrag beschreibt die deutsche WoFlV. In Österreich und in der Schweiz gelten andere Grundlagen; die Zahl aus einer deutschen Berechnung lässt sich nicht einfach übernehmen. Wir benennen hier nur Unterschiede, die eine öffentlich lesbare amtliche Quelle belegt. Die Normen ÖNORM B 1800 und SIA 416 sind kostenpflichtig und wurden nicht herangezogen.\n\n**Österreich:** Das Mietrechtsgesetz spricht von der Nutzfläche, nicht von der Wohnfläche. Nach [§ 17 Abs. 2 MRG](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002531&Paragraf=17) ist das die gesamte Bodenfläche abzüglich der Wandstärken; offene Balkone und Terrassen sowie Treppen sind bei der Berechnung nicht zu berücksichtigen. Die deutsche WoFlV rechnet Balkone und Terrassen dagegen in der Regel zu einem Viertel an. Die Regel im MRG gilt für das Mietrecht und die Betriebskostenverteilung. Für Kaufverträge und Förderungen kann etwas anderes vereinbart sein.\n\n**Schweiz:** Das Gebäude- und Wohnungsregister des Bundesamts für Statistik definiert die Wohnungsfläche als Summe der Flächen von Zimmern, Küchen, Bädern, Toiletten, Abstellräumen, Gängen und Veranden; offene Balkone und Terrassen fallen ausser Betracht ([Merkmalskatalog GWR, Merkmal WAREA](https://www.bfs.admin.ch/bfsstatic/dam/assets/346493/master)). Das ist eine Registerdefinition für die Statistik. Welche Fläche in einem Kaufvertrag oder Plan steht, richtet sich nach der vereinbarten Berechnung.\n\nFür Projekte in Österreich oder der Schweiz gilt daher: Die Berechnungsgrundlage im Exposé nennen und die Zahlen vom Planer oder Vermesser vor dem Vertrieb bestätigen lassen. Stand: 19.12.2026. Keine Rechtsberatung."
+    },
+    {
+      "type": "text",
       "heading": "Gemessen wird zweimal: auf dem Plan und im fertigen Raum",
       "body": "Im Vorverkauf existiert nur die Zeichnung. [§ 3 WoFlV](https://www.gesetze-im-internet.de/woflv/__3.html) lässt die Ermittlung aus einer Bauzeichnung zu, wenn diese für das bauordnungsrechtliche Verfahren gefertigt oder dafür geeignet ist und die lichten Maße erkennen lässt. Wird abweichend gebaut, ist neu zu ermitteln, entweder durch Aufmaß oder anhand einer berichtigten Zeichnung.\n\nLichte Maße heißt: von der Vorderkante der Bekleidung aus. Putz, Fliesen und Vorsatzschalen verkleinern die Fläche gegenüber dem Rohbau. Pfeiler und Vormauerungen werden unter den in der Verordnung genannten Größen nicht abgezogen, Treppen mit mehr als drei Steigungen zählen nicht mit.\n\nDas Risiko einer Abweichung ist real. Bereits 2004 hat der BGH (VII ZR 181/02, [Fundstellen bei dejure](https://dejure.org/dienste/vernetzung/rechtsprechung?Gericht=BGH&Datum=08.01.2004&Aktenzeichen=VII%20ZR%20181%2F02)) über eine zu kleine Bauträgerwohnung entschieden, obwohl der Vertrag selbst keine Flächenangabe enthielt: Die über den Vermittler genannte Wohnfläche musste sich der Bauträger zurechnen lassen. Wer Flächen in Anzeigen nennt, sollte also nicht darauf bauen, dass nur der Notartext zählt."
     },
@@ -117,6 +122,10 @@
     {
       "q": "Zählt der Keller mit?",
       "a": "Nein. Kellerräume sind nach § 2 Absatz 3 WoFlV Zubehörräume und gehören nicht zur Wohnfläche."
+    },
+    {
+      "q": "Gilt die WoFlV auch in Österreich und der Schweiz?",
+      "a": "Nein, sie ist eine deutsche Verordnung. Österreich kennt im Mietrecht die Nutzfläche nach § 17 Abs. 2 MRG, bei der offene Balkone und Terrassen nicht zählen. In der Schweiz definiert das Bundesamt für Statistik die Wohnungsfläche für das Gebäude- und Wohnungsregister, ebenfalls ohne offene Balkone und Terrassen. Keine Rechtsberatung, Stand 19.12.2026."
     }
   ],
   "related": [
@@ -126,5 +135,5 @@
   ],
   "date": "2026-12-05",
   "image": "wohnflaeche-balkon-neubau.webp",
-  "updated": "2026-12-07"
+  "updated": "2026-12-19"
 }
