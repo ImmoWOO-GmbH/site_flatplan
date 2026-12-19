@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import JsonLd, { breadcrumbs } from "@/components/JsonLd";
 import { pageMetadata, site } from "@/lib/site";
+import TerminWidget from "@/components/site/TerminWidget";
 import LeadForm from "@/components/LeadForm";
 import { StageHero } from "@/components/site/StageHero";
 import { Section, StepRail } from "@/components/site/blocks";
@@ -114,6 +115,8 @@ export default function Kontakt() {
           <LeadForm />
         </div>
       </Section>
+
+      <TerminWidget />
 
       <Section tone="page" labelledBy="ablauf-kontakt-title">
         <h2 id="ablauf-kontakt-title" className="type-section">

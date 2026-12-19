@@ -4,6 +4,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import Logo from "@/components/Logo";
 import { site } from "@/lib/site";
+import { TERMIN_HREF } from "@/lib/termin";
 import { directNav, produktNav, wissenNav, zielgruppenNav, type NavGroup } from "@/lib/nav";
 
 const isActive = (pathname: string, href: string) => pathname === href || pathname.startsWith(`${href}/`);
@@ -147,6 +148,9 @@ export default function Header() {
         </a>
 
         <div className="header-cta">
+          <a href={TERMIN_HREF} className="btn btn-secondary btn-sm header-cta-termin">
+            Termin buchen
+          </a>
           <Link href="/demo" className="btn btn-primary btn-sm">
             Demo anfragen <span aria-hidden="true" className="arrow-nudge">→</span>
           </Link>
@@ -184,6 +188,9 @@ export default function Header() {
               {i.label}
             </Link>
           ))}
+          <a href={TERMIN_HREF} className="btn btn-secondary">
+            Termin buchen
+          </a>
           <Link href="/demo" className="btn btn-primary">
             Demo anfragen <span aria-hidden="true">→</span>
           </Link>

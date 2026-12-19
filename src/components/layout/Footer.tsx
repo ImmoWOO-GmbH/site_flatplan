@@ -1,3 +1,4 @@
+import { TERMIN_HREF } from "@/lib/termin";
 import Link from "next/link";
 import Logo from "@/components/Logo";
 import { site } from "@/lib/site";
@@ -27,6 +28,9 @@ export default function Footer() {
               →
             </span>
           </Link>
+          <a href={TERMIN_HREF} className="btn btn-text">
+            <span className="link-underline">Termin buchen</span>
+          </a>
         </div>
 
         <nav aria-label="Footer" className="footer-nav">

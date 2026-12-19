@@ -3224,3 +3224,36 @@ a.thumb-row:hover .thumb img {
   object-fit: cover;
   object-position: top;
 }
+
+/* Termin-Widget (immowoo-group.de) */
+.termin-widget {
+  --tw-accent: var(--brand);
+  --tw-bg: var(--surface);
+  --tw-fg: var(--ink);
+  --tw-radius: var(--radius-card);
+  --tw-font: var(--font-text);
+  max-width: 46rem;
+  margin-top: 2rem;
+}
+.termin-note {
+  max-width: 46rem;
+  margin-top: 1.25rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--body);
+}
+.header-cta-termin {
+  display: none;
+}
+@media (min-width: 1280px) {
+  .header-cta {
+    display: flex;
+    gap: 0.5rem;
+  }
+  .header-cta-termin {
+    display: inline-flex;
+  }
+}
+.footer-about .btn-text + .btn-text {
+  margin-left: 1.5rem;
+}
