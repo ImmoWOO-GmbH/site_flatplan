@@ -6,6 +6,8 @@ export type InquiryInput = {
   domain: string;
   formName: string;
   pageUrl?: string;
+  // Button/Formularquelle (z. B. quelle=hero, utm_*), nur unkritische Kennungen, keine Personendaten
+  source?: string;
   name?: string;
   email?: string;
   phone?: string;
@@ -15,6 +17,29 @@ export type InquiryInput = {
   titleOverride?: string;
   fields?: Record<string, unknown>;
 };
+
+// Seite ohne Query/Fragment (keine Personendaten in URLs); Pfade und Freitext bleiben unveraendert.
+export function cleanPage(v?: string): string | undefined {
+  const t = v?.trim();
+  if (!t) return undefined;
+  return t.split(/[?#]/)[0].slice(0, 300) || undefined;
+}
+
+// Erlaubte Quell-Parameter aus einer URL (Referer/Query): nur diese Schluessel, nie Personendaten.
+export function sourceFromUrl(v?: string | null): string | undefined {
+  if (!v) return undefined;
+  try {
+    const sp = new URL(v, "https://x.invalid").searchParams;
+    const out: string[] = [];
+    for (const k of ["quelle", "cta", "utm_source", "utm_medium", "utm_campaign"]) {
+      const x = sp.get(k)?.replace(/[^\p{L}\p{N}_.:\/ -]/gu, "").slice(0, 60);
+      if (x) out.push(`${k}=${x}`);
+    }
+    return out.join(", ") || undefined;
+  } catch {
+    return undefined;
+  }
+}
 
 // Rate-Limit (429): im Hintergrund erneut versuchen, damit keine Anfrage in ClickUp fehlt.
 function retryLater(url: string, init: RequestInit): void {
@@ -54,7 +79,8 @@ export async function createInquiryTask(input: InquiryInput): Promise<void> {
       "",
       `- **Marke:** ${input.brand}`,
       `- **Domain:** ${input.domain}`,
-      `- **Seite:** ${input.pageUrl || "unbekannt"}`,
+      `- **Seite:** ${cleanPage(input.pageUrl) || "unbekannt"}`,
+      `- **Button/Quelle:** ${input.source?.trim().slice(0, 200) || "unbekannt"}`,
       `- **Formular:** ${input.formName}`,
       `- **Zeitpunkt:** ${new Date().toISOString()}`
     );

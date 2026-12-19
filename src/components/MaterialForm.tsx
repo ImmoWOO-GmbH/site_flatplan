@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { getEntry } from "@/components/EntryTracker";
 import { useState } from "react";
 import { IconLoader } from "@/components/icons";
 import { site } from "@/lib/site";
@@ -19,7 +20,8 @@ export default function MaterialForm() {
         body: JSON.stringify({
           ...Object.fromEntries(data.entries()),
           einwilligung: data.get("einwilligung") === "on",
-          seite: window.location.href,
+          seite: window.location.pathname,
+          ...getEntry(),
         }),
       });
       if (!res.ok) {

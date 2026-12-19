@@ -13,9 +13,16 @@ type LeadPayload = {
   projekt?: string;
   einheiten?: string;
   nachricht?: string;
+  einstieg?: string;
+  button?: string;
+  seite?: string;
   // Honeypot – von Menschen nie ausgefüllt
   website?: string;
 };
+
+const pathUrl = (v?: string) => (typeof v === "string" && v.startsWith("/") ? `https://flatplan.de${v.split(/[?#]/)[0].slice(0, 200)}` : undefined);
+const entrySource = (button?: string, seite?: string) =>
+  [button ? `Button „${String(button).replace(/[\u0000-\u001f]+/g, " ").slice(0, 60)}“` : "", seite ? `Formular auf ${String(seite).split(/[?#]/)[0].slice(0, 100)}` : ""].filter(Boolean).join(", ") || undefined;
 
 function esc(value: string): string {
   return value
@@ -110,7 +117,8 @@ export async function POST(request: Request) {
     brand: "Flatplan",
     domain: "flatplan.de",
     formName: "Lead-Formular",
-    pageUrl: request.headers.get("referer") || undefined,
+    pageUrl: pathUrl(data.einstieg) || pathUrl(data.seite) || request.headers.get("referer") || undefined,
+    source: entrySource(data.button, data.seite),
     name,
     email,
     phone: data.telefon,

@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Manrope } from "next/font/google";
 import "./globals.css";
+import { EntryTracker } from "@/components/EntryTracker";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import JsonLd from "@/components/JsonLd";
@@ -94,6 +95,7 @@ export default function RootLayout({
       <body suppressHydrationWarning>
         <Script defer data-domain="flatplan.de" src="https://s.immowoo-group.de/js/script.js" strategy="afterInteractive" />
         <ClickTracker />
+        <EntryTracker />
         <JsonLd data={organizationSchema} />
         <Header />
         <div id="main" tabIndex={-1}>

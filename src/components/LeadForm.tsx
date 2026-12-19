@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { getEntry } from "@/components/EntryTracker";
 import { useState } from "react";
 import { IconCheck, IconLoader } from "@/components/icons";
 import { track } from "@/lib/track";
@@ -14,7 +15,7 @@ export default function LeadForm() {
     setErrorMsg("");
 
     const form = e.currentTarget;
-    const payload = Object.fromEntries(new FormData(form).entries());
+    const payload = { ...Object.fromEntries(new FormData(form).entries()), ...getEntry(), seite: window.location.pathname };
 
     try {
       const res = await fetch("/api/kontakt", {

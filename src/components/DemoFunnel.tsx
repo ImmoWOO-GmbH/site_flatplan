@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { track } from "@/lib/track";
+import { getEntry } from "@/components/EntryTracker";
 import { useEffect, useRef, useState } from "react";
 import { IconCheck, IconLoader } from "@/components/icons";
 import { channels, crms, currentSheets, dateProblem, documents, durations, features, dayLabel, forms, roles, stages, timeSlots, todayBerlin, wishDays } from "@/lib/demo";
@@ -128,7 +129,7 @@ export default function DemoFunnel() {
           },
           termine: v.termine.filter((t) => t.datum),
           dauer: v.dauer, kanal: v.kanal, name: v.name, email: v.email, telefon: v.telefon, nachricht: v.nachricht,
-          einwilligung: v.einwilligung, utm, website: hp.current?.value ?? "",
+          einwilligung: v.einwilligung, utm, ...getEntry(), website: hp.current?.value ?? "",
         }),
       });
       if (!res.ok) {

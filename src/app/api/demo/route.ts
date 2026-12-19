@@ -20,6 +20,8 @@ type DemoPayload = {
   nachricht?: string;
   einwilligung?: boolean;
   utm?: Record<string, string>;
+  einstieg?: string;
+  button?: string;
   seite?: string;
   website?: string; // Honeypot
 };
@@ -94,6 +96,10 @@ export async function POST(request: Request) {
     .join(", ");
   const firma = clean(data.firma, 200);
 
+  const einstiegRaw = clean(data.einstieg, 200);
+  const einstieg = einstiegRaw.startsWith("/") ? einstiegRaw.split(/[?#]/)[0] : "";
+  const button = clean(data.button, 60).replace(/[\u0000-\u001f]+/g, " ");
+
   const sections: { title: string; rows: [string, string][] }[] = [
     { title: "Wer", rows: [["Rolle", clean(data.rolle, 60)], ["Firma", firma]] },
     {
@@ -114,7 +120,7 @@ export async function POST(request: Request) {
     },
     { title: "Terminwunsch (Europe/Berlin)", rows: [...slots.map((s, i): [string, string] => [`Wunsch ${i + 1}`, s]), ["Dauer", `${dauer} Minuten`], ["Kanal", kanal]] },
     { title: "Kontakt", rows: [["Name", name], ["E-Mail", email], ["Telefon", clean(data.telefon, 60)], ["Nachricht", clean(data.nachricht, 3000)], ["Einwilligung", "ja (Datenschutz)"]] },
-    { title: "Quelle", rows: [["Seite", "/demo (Schritt-Funnel)"], ["UTM", utm]] },
+    { title: "Quelle", rows: [["Seite", "/demo (Schritt-Funnel)"], ["Einstiegsseite", einstieg], ["Button", button], ["UTM", utm]] },
   ];
   const shown = sections.map((s) => ({ ...s, rows: s.rows.filter(([, v]) => v) })).filter((s) => s.rows.length);
 
@@ -159,7 +165,8 @@ export async function POST(request: Request) {
     brand: "Flatplan",
     domain: "flatplan.de",
     formName: "Demo-Funnel (Seite /demo, Schritt-Funnel)",
-    pageUrl: `https://flatplan.de/demo${utm ? "?" + utm.replaceAll(", ", "&") : ""}`,
+    pageUrl: einstieg ? `https://flatplan.de${einstieg}` : "https://flatplan.de/demo",
+    source: [button && `Button „${button}“`, utm].filter(Boolean).join(", ") || undefined,
     name,
     email,
     phone: clean(data.telefon, 60),
