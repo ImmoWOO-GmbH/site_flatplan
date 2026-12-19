@@ -61,7 +61,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
     "@type": "BlogPosting",
     headline: post.title,
     description: post.description,
-    ...(img ? { image: `${site.url}${img}` } : {}),
+    image: `${site.url}${img || "/images/og-flatplan.jpg"}`,
     datePublished: post.date,
     dateModified: post.updated ?? post.date,
     inLanguage: "de-DE",
