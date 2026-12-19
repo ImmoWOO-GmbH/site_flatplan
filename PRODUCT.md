@@ -32,7 +32,7 @@ Marketing-Hype — Zahlen, Wohnungsnummern, echter Ablauf.
 - Demo-URL: `https://app.flatplan.de/project/2` (zeitweise TLS-Probleme;
   iframe wird trotzdem eingebaut).
 - Kontakt: Immowoo Group GmbH, Nördliche Münchner Str. 9 c, 82031 Grünwald,
-  +49 931 30194458, info@flatplan.de.
+  +49 89 248820190, info@flatplan.de.
 - Bestand: ~33 Routen (Blog mit 12 Artikeln, Branchen, Funktionen,
   Use-Cases, Wissen/Glossar, Preise, FAQ, Referenzen, Über uns, Kontakt).
 

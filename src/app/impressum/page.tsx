@@ -18,7 +18,7 @@ export default function Impressum() {
       <section className="section">
         <div className="container">
           <div className="prose">
-            <h2>Angaben gemäß § 5 TMG</h2>
+            <h2>Angaben gemäß § 5 DDG</h2>
             <p>
               <strong>Immowoo Group GmbH</strong>
             </p>
@@ -66,9 +66,9 @@ export default function Impressum() {
 
             <h2>Haftung für Inhalte</h2>
             <p>
-              Als Diensteanbieter sind wir gemäß § 7 Abs. 1 TMG für eigene
+              Als Diensteanbieter sind wir gemäß § 7 Abs. 1 DDG für eigene
               Inhalte auf diesen Seiten nach den allgemeinen Gesetzen
-              verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter
+              verantwortlich. Nach §§ 8 bis 10 DDG sind wir als Diensteanbieter
               jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde
               Informationen zu überwachen.
             </p>

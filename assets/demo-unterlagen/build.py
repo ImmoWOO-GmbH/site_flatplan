@@ -58,7 +58,7 @@ html=f'''<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Flatp
 <h3>Woraus sich die Kosten zusammensetzen</h3><p>Aus einem einmaligen Setup (3D-Modell, Renderings, Grundrisse, Einrichtung) und einer monatlichen Lizenz für Hosting, Betrieb und Updates. Die Lizenz richtet sich nach Wohneinheiten, Häusern und Ansichten, nicht nach Besuchern oder Anfragen. Neu zu zeichnendes Material, etwa nach einer Umplanung, wird gesondert berechnet. Ein konkretes Angebot folgt nach Demo und Sichtung.</p></section>
 <section><h2>Zehn Fragen an jeden Anbieter</h2><p>Stellen Sie allen dieselben Fragen, auch uns. So werden Angebote vergleichbar.</p>
 {table(['Kriterium','Prüffrage','Anbieter A','Anbieter B'],[[f'<strong>{a}</strong>',b,'',''] for a,b in crit],'fill',[19,47,17,17])}
-<div class="note"><h3 style="margin-top:0">Nächster Schritt</h3><p>Demo am eigenen Vorhaben anfragen: <a href="https://flatplan.de/demo">flatplan.de/demo</a><br>Immowoo Group GmbH, Nördliche Münchner Str. 9 c, 82031 Grünwald<br>+49 931 30194458, info@flatplan.de</p></div></section>
+<div class="note"><h3 style="margin-top:0">Nächster Schritt</h3><p>Demo am eigenen Vorhaben anfragen: <a href="https://flatplan.de/demo">flatplan.de/demo</a><br>Immowoo Group GmbH, Nördliche Münchner Str. 9 c, 82031 Grünwald<br>+49 89 248820190, info@flatplan.de</p></div></section>
 </body></html>'''
 import subprocess, tempfile
 tmp=pathlib.Path(tempfile.mkdtemp())/'u.html'; tmp.write_text(html)
