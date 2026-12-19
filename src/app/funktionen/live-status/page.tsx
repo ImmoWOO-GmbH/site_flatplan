@@ -138,6 +138,10 @@ export default function LiveStatusPage() {
             </p>
           </IconCard>
         </div>
+        <p className="text-body" style={{ marginTop: "2rem" }}>
+          So ändern Sie Status und Preise im Dashboard:{" "}
+          <Link href="/anleitungen/wohnungen-und-verfuegbarkeit-pflegen" className="inline-link">Anleitung zu Wohnungen und Verfügbarkeit</Link>.
+        </p>
       </Section>
 
       <Section tone="page" labelledBy="faq-title">

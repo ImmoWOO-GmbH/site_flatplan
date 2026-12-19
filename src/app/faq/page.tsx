@@ -210,7 +210,8 @@ export default function FaqPage() {
             Begriffe wie WE, Exposé-Gate oder OpenImmo erklärt das{" "}
             <Link href="/wissen/glossar" className="inline-link">Glossar</Link>. Was enthalten ist, steht unter{" "}
             <Link href="/preise" className="inline-link">Preise</Link>. Den Weg ins Projekt beschreibt der{" "}
-            <Link href="/ablauf" className="inline-link">Ablauf mit Unterlagen</Link>. Vertiefend:{" "}
+            <Link href="/ablauf" className="inline-link">Ablauf mit Unterlagen</Link>. Schritt für Schritt zeigen die{" "}
+            <Link href="/anleitungen" className="inline-link">Anleitungen</Link>. Vertiefend:{" "}
             <Link href="/blog/wohnungsfinder-einbinden-website" className="inline-link">Wohnungsfinder einbinden</Link>,{" "}
             <Link href="/blog/crm-integration-neubauvertrieb" className="inline-link">CRM-Integration</Link>,{" "}
             <Link href="/blog/dsgvo-immobilienmarketing" className="inline-link">DSGVO im Immobilienmarketing</Link> und{" "}

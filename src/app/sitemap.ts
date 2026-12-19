@@ -1,6 +1,7 @@
 import { MetadataRoute } from "next";
 import { getAllPosts } from "@/lib/posts";
 import { site } from "@/lib/site";
+import { ANLEITUNGEN } from "@/content/anleitungen";
 import imageMap from "@/data/sitemap-images.json";
 
 // Bilder-Sitemap: Seite -> Bilder, die im HTML stehen (scripts/build-sitemap-images.py).
@@ -47,6 +48,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/referenzen", priority: 0.8, changeFrequency: "monthly" },
     { path: "/vorteile", priority: 0.7, changeFrequency: "monthly" },
     { path: "/faq", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/anleitungen", priority: 0.6, changeFrequency: "monthly" },
+    ...ANLEITUNGEN.map((a) => ({ path: `/anleitungen/${a.slug}`, priority: 0.6, changeFrequency: "monthly" as const })),
     { path: "/blog", priority: 0.8, changeFrequency: "weekly" },
     { path: "/neuigkeiten", priority: 0.6, changeFrequency: "weekly" },
     { path: "/wissen/glossar", priority: 0.6, changeFrequency: "monthly" },

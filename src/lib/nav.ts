@@ -56,6 +56,7 @@ export const wissenNav: NavGroup = {
     { href: "/blog", label: "Blog", desc: "Praxisartikel zum Neubauvertrieb" },
     { href: "/neuigkeiten", label: "Neuigkeiten", desc: "Neue Funktionen und Unterlagen" },
     { href: "/faq", label: "Häufige Fragen", desc: "Technik, Ablauf, Datenschutz" },
+    { href: "/anleitungen", label: "Anleitungen", desc: "Einbinden, pflegen, anbinden" },
     { href: "/wohnungsfinder-auswaehlen", label: "Finder auswählen", desc: "Kriterien und Checkliste" },
     { href: "/wissen/glossar", label: "Glossar", desc: "Begriffe von WE bis OpenImmo" },
     { href: "/ueber-uns", label: "Über uns", desc: "Immowoo Group GmbH, Grünwald" },

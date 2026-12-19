@@ -659,6 +659,10 @@ export default function Home() {
             <Link href="/faq" className="inline-link">
               ausführlichen FAQ
             </Link>
+            , Schritt für Schritt in den{" "}
+            <Link href="/anleitungen" className="inline-link">
+              Anleitungen
+            </Link>
             . Einen Überblick über Funktionen und Auswahlkriterien gibt der Ratgeber{" "}
             <Link href="/blog/interaktiver-wohnungsfinder-was-ist-das" className="inline-link">
               Was ist ein interaktiver Wohnungsfinder?

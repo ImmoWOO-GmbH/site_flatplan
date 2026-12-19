@@ -471,6 +471,10 @@ export default function FeaturesPage() {
           <Link href="/funktionen/integrationen" className="inline-link">
             Mehr zu CRM-Anbindung und Integrationen
           </Link>
+          {" · "}
+          <Link href="/anleitungen" className="inline-link">
+            Anleitungen zu Einbindung und Pflege
+          </Link>
         </p>
       </Feature>
 

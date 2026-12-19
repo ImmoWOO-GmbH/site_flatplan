@@ -203,6 +203,18 @@ export default function IntegrationenPage() {
               <Link href="/blog/openimmo-schnittstelle-erklaert" className="inline-link">
                 OpenImmo-Schnittstelle erklärt
               </Link>
+              . Die Schritte im Dashboard stehen in den Anleitungen{" "}
+              <Link href="/anleitungen/openimmo-export-erstellen" className="inline-link">
+                OpenImmo-Export erstellen
+              </Link>
+              ,{" "}
+              <Link href="/anleitungen/crm-anbindung-einrichten" className="inline-link">
+                CRM-Anbindung einrichten
+              </Link>{" "}
+              und{" "}
+              <Link href="/anleitungen/webhook-und-api-nutzen" className="inline-link">
+                Webhook und API-Schlüssel nutzen
+              </Link>
               . Wie Neubauprojekte auf Portalen auftreten, beschreibt{" "}
               <Link href="/blog/immobilienportale-neubau-projektinsertion" className="inline-link">
                 Projektinsertion auf Immobilienportalen

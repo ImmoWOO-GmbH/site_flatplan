@@ -75,6 +75,16 @@ export default async function IntegrationPage({ params }: { params: Promise<{ sl
           <Faq items={i.faq} />
         </div>
         <p className="text-body" style={{ marginTop: "1.5rem" }}>
+          Die Schritte im Dashboard:{" "}
+          <Link
+            href={i.slug === "openimmo" ? "/anleitungen/openimmo-export-erstellen" : "/anleitungen/crm-anbindung-einrichten"}
+            className="inline-link"
+          >
+            {i.slug === "openimmo" ? "OpenImmo-Export erstellen" : "CRM-Anbindung einrichten"}
+          </Link>
+          .
+        </p>
+        <p className="text-body" style={{ marginTop: "1rem" }}>
           Weitere Schnittstellen:{" "}
           {others.map((o, n) => (
             <span key={o.slug}>
