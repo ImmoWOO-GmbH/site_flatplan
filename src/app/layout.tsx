@@ -56,6 +56,7 @@ const organizationSchema = {
       legalName: site.company.legalName,
       url: site.url,
       logo: `${site.url}/logo.png`,
+      sameAs: ["https://www.linkedin.com/company/flatplan-de/"],
       email: site.company.email,
       telephone: site.company.phone,
       areaServed: ["DE", "AT", "CH"],
