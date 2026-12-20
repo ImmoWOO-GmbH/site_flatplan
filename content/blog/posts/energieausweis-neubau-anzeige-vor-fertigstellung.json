@@ -130,7 +130,7 @@
     {
       "type": "text",
       "heading": "Mehrere Gebäude und Bauabschnitte",
-      "body": "Ein Energieausweis wird nach [§ 79 Absatz 2 GModG](https://www.gesetze-im-internet.de/geg/__79.html) für ein Gebäude ausgestellt, unter bestimmten Voraussetzungen für Gebäudeteile. In einem Projekt mit mehreren Häusern kann deshalb für Haus A bereits ein Ausweis vorliegen, während Haus B noch im Rohbau steht.\n\nFür die Werbung bedeutet das: Eine Sammelanzeige für das ganze Projekt darf die Werte eines Hauses nicht so darstellen, als gälten sie für alle. Führen Sie Angaben getrennt je Haus und ordnen Sie jede Anzeige dem betroffenen Gebäude zu.\n\nDie Gültigkeitsdauer beträgt laut § 79 Absatz 3 zehn Jahre, kann aber in den dort genannten Fällen früher enden."
+      "body": "Ein Energieausweis wird nach [§ 79 Absatz 2 GModG](https://www.gesetze-im-internet.de/geg/__79.html) für ein Gebäude ausgestellt, unter bestimmten Voraussetzungen für Gebäudeteile. In einem Projekt mit mehreren Häusern kann deshalb für Haus A bereits ein Ausweis vorliegen, während Haus B noch im Rohbau steht.\n\nFür die Werbung bedeutet das: Eine Sammelanzeige für das ganze Projekt darf die Werte eines Hauses nicht so darstellen, als gälten sie für alle. Führen Sie Angaben getrennt je Haus und ordnen Sie jede Anzeige dem betroffenen Gebäude zu.\n\nDie Gültigkeitsdauer beträgt laut § 79 Absatz 3 zehn Jahre, kann aber in den dort genannten Fällen früher enden.\n\nWelche weiteren Nachweise für Neubauten ab 2028 und 2030 vorgesehen sind, erklärt der Beitrag [Ökobilanz und Energieausweis im Neubau: was ab 2027, 2028 und 2030 gilt](/blog/oekobilanz-energieausweis-neubau-2027-2028-2030)."
     },
     {
       "type": "text",
@@ -184,5 +184,6 @@
   "cta": {
     "title": "Angaben an einer Stelle",
     "text": "Pflegen Sie Projektdaten einmal und nutzen Sie sie für Website, Exposé und Export. Wir zeigen Ihnen, wie."
-  }
+  },
+  "updated": "2026-12-20"
 }
