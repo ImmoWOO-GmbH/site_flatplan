@@ -3,7 +3,7 @@ import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import { trail } from "@/lib/crumbs";
 import { faqSchema, type FaqItem } from "@/lib/faq";
-import { pageMetadata } from "@/lib/site";
+import { pageMetadata, site } from "@/lib/site";
 import { ButtonLink, CheckList, PageHead, PanelHead, Section } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
@@ -39,7 +39,22 @@ const faqs: FaqItem[] = [
 export default function Page() {
   return (
     <main>
-      <JsonLd data={[t.schema, faqSchema(faqs)]} />
+      <JsonLd
+        data={[
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "@id": `${site.url}/bautraeger-vertriebssoftware-vergleich#webpage`,
+            name: "Bauträger-Vertriebssoftware im Vergleich: Vesturium und flatplan",
+            url: `${site.url}/bautraeger-vertriebssoftware-vergleich`,
+            inLanguage: "de-DE",
+            datePublished: "2026-12-18",
+            dateModified: "2026-12-18",
+          },
+          t.schema,
+          faqSchema(faqs),
+        ]}
+      />
       <PageHead
         crumbs={t.visible}
         title="Bauträger-Vertriebssoftware im Vergleich: Reservierung oder 3D-Verfügbarkeit?"
