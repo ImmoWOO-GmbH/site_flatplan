@@ -3,6 +3,20 @@ export type Neuigkeit = { datum: string; titel: string; text: string; href: stri
 // Neueste zuerst. Nur Dinge, die auf der Seite bereits nutzbar sind.
 export const NEUIGKEITEN: Neuigkeit[] = [
   {
+    datum: "2026-12-19",
+    titel: "Kurzanleitungen zum Wohnungsfinder",
+    text: "Sechs Anleitungen führen durch die Einbindung auf der Website, die Pflege von Wohnungen und Verfügbarkeit, Grundrisse und Bilder, die CRM-Anbindung, den OpenImmo-Export sowie Webhook und API.",
+    href: "/anleitungen",
+    linkText: "Anleitungen ansehen",
+  },
+  {
+    datum: "2026-12-19",
+    titel: "Neue Seite: Sicherheit und Datenschutz bei flatplan",
+    text: "Hosting, Verschlüsselung, Zugriff mit Passkey und Rollen, Sicherung und Datenschutz auf einer Seite, jeweils mit Stand.",
+    href: "/sicherheit",
+    linkText: "Zur Sicherheitsseite",
+  },
+  {
     datum: "2026-12-14",
     titel: "Demo-Unterlagen zum Wohnungsfinder als PDF",
     text: "Neu per E-Mail: ein Selbsttest am Demo-Projekt, eine Checkliste der Unterlagen für den Start, eine Vorlage für die Wohnungsliste (zusätzlich als CSV für Excel) und zehn Prüffragen, mit denen Sie Anbieter nebeneinander vergleichen.",
