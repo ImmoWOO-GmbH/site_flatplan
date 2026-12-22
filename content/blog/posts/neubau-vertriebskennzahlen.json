@@ -2,7 +2,7 @@
   "slug": "neubau-vertriebskennzahlen",
   "title": "Vertriebskennzahlen für Immobilien: Was Geschäftsführung und Bank sehen wollen",
   "seoTitle": "Vertriebskennzahlen Immobilien: KPIs im Neubauvertrieb",
-  "description": "Vertriebskennzahlen für Immobilien im Neubau: Trichter, KPIs je Wohnung und Kanal, Frühindikatoren und eine Vorlage für Ihr wöchentliches Dashboard.",
+  "description": "Vertriebskennzahlen für Immobilien im Neubau: Trichter mit Rechenbeispiel von 300 Anfragen bis zum Notar, Kosten je Kanal und Dashboard-Vorlage.",
   "date": "2026-08-19",
   "category": "Vertrieb",
   "keyword": "vertriebskennzahlen immobilien",
@@ -18,6 +18,7 @@
   "imageAlt": "Großer Wandmonitor in einem Besprechungsraum mit abstrakten farbigen Balkendiagrammen, Tisch und Stühle unscharf im Vordergrund",
   "intro": "Vertriebskennzahlen für Immobilien sind im Neubau mehr als eine Pflichtübung für das Monatsmeeting. Die Geschäftsführung will wissen, ob der Vertrieb im Plan liegt, die finanzierende Bank achtet auf den Fortschritt der Vorverkaufsquote, und das Vertriebsteam braucht frühe Hinweise darauf, welche Wohnungen und Kanäle funktionieren. Wer nur die Zahl der Beurkundungen kennt, erfährt von Problemen erst, wenn es spät ist.\n\nDieser Beitrag beschreibt den Vertriebstrichter von Besuch bis Beurkundung, die wichtigsten Kennzahlen je Wohnung und Kanal, Frühindikatoren wie Abrufe und Exposé-Anforderungen, ein schlankes wöchentliches Reporting und die Frage, wie Sie die Datenqualität sichern. Zum Schluss finden Sie eine Vorlage für ein Vertriebsdashboard.\n\nDie Kennzahlen sind bewusst so gewählt, dass sie auch ohne aufwendiges Business-Intelligence-System erhoben werden können.",
   "takeaways": [
+    "Rechnen Sie den Trichter mit eigenen Zahlen durch, dann sehen Sie, welche Stufe den größten Hebel hat.",
     "Der Vertriebstrichter im Neubau reicht vom Besuch über Anfrage, Termin und Reservierung bis zur Beurkundung.",
     "Kennzahlen je Wohnung und je Kanal zeigen, wo Nachfrage entsteht und wo sie verloren geht.",
     "Abrufe, Exposé-Anforderungen und Suchagenten sind Frühindikatoren, die Wochen vor der Reservierung sichtbar werden.",
@@ -108,6 +109,89 @@
           "Abgleich mit Bau- und Finanzierungsplan"
         ]
       ]
+    },
+    {
+      "type": "table",
+      "heading": "Rechenbeispiel: von der Anfrage bis zum Notartermin",
+      "intro": "Ein erdachtes Projekt mit 40 Wohnungen, betrachtet über sechs Monate. Die Quoten sind Annahmen und kein Branchenwert.",
+      "columns": [
+        "Stufe",
+        "Anzahl",
+        "Quote zur vorigen Stufe"
+      ],
+      "rows": [
+        [
+          "Anfragen mit Wohnungsnummer",
+          "300",
+          ""
+        ],
+        [
+          "Geführte Telefonate",
+          "210",
+          "70 %"
+        ],
+        [
+          "Beratungstermine",
+          "84",
+          "40 %"
+        ],
+        [
+          "Reservierungen",
+          "21",
+          "25 %"
+        ],
+        [
+          "Beurkundungen",
+          "16",
+          "76 %"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Was Sie aus dem Beispiel ablesen",
+      "body": "Auf eine Beurkundung kommen 300 ÷ 16, also knapp 19 Anfragen. Es bleiben 24 Wohnungen. Verkauft das Projekt im selben Tempo weiter, werden dafür rund 450 Anfragen und neun Monate gebraucht. Damit lässt sich über Budget und Termine sprechen, ohne zu raten.\n\nWo ansetzen? Rechnen Sie eine Stufe durch. Werden statt 70 Prozent 85 Prozent der Anfragenden telefonisch erreicht und bleiben alle folgenden Quoten gleich, sind es 255 Telefonate, 102 Termine, gut 25 Reservierungen und etwa 19 Beurkundungen. Drei zusätzliche Verkäufe entstehen allein durch bessere Erreichbarkeit, ohne einen Euro mehr Werbung."
+    },
+    {
+      "type": "table",
+      "heading": "Kosten je Beurkundung nach Kanal",
+      "intro": "Dieselbe Logik gilt für Werbung. Die Beträge sind erfunden, die Rechnung ist übertragbar: Ausgaben geteilt durch Beurkundungen des Kanals.",
+      "columns": [
+        "Kanal",
+        "Ausgaben",
+        "Anfragen",
+        "Beurkundungen",
+        "Kosten je Beurkundung"
+      ],
+      "rows": [
+        [
+          "Portal",
+          "12.000 €",
+          "180",
+          "7",
+          "1.714 €"
+        ],
+        [
+          "Suchanzeigen",
+          "9.000 €",
+          "75",
+          "5",
+          "1.800 €"
+        ],
+        [
+          "Bauschild mit QR-Code",
+          "2.500 €",
+          "45",
+          "4",
+          "625 €"
+        ]
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Kleine Zahlen vorsichtig lesen",
+      "body": "Vier Verkäufe über das Bauschild sind kein Beweis. Ein einziger weniger, und die Kosten je Beurkundung steigen auf 833 €. Treffen Sie Budgetentscheidungen erst, wenn sich eine Richtung über mehrere Monate hält."
     },
     {
       "type": "callout",
@@ -284,5 +368,6 @@
   "cta": {
     "title": "Kennzahlen je Wohnung auf einen Blick",
     "text": "flatplan.de bündelt Status, Anfragen mit Wohnungsnummer, Abrufe und UTM-Quellen in einem Dashboard. So sehen Vertrieb und Geschäftsführung früh, wo das Projekt steht."
-  }
+  },
+  "updated": "2027-03-09"
 }
