@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
+    "start": "node scripts/patch-next-image.mjs; next start",
     "lint": "eslint"
   },
   "dependencies": {
