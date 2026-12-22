@@ -1,0 +1,172 @@
+{
+  "slug": "erstvermietung-neubau-planen",
+  "title": "Erstvermietung im Neubau: 40 Mietwohnungen geordnet vergeben",
+  "seoTitle": "Erstvermietung Neubau: Ablauf und Zeitplan",
+  "description": "Erstvermietung im Neubau planen: Tempo je Woche berechnen, Leerstand beziffern, Auskunft nach § 556g BGB geben und den Status jeder Wohnung sauber führen.",
+  "date": "2027-01-12",
+  "category": "Vertrieb",
+  "keyword": "erstvermietung neubau",
+  "keywords": [
+    "erstvermietung neubau",
+    "mietpreisbremse neubau erstvermietung",
+    "neubau mietwohnungen vermarkten",
+    "vermietungsstart neubau"
+  ],
+  "image": "erstvermietung-neubau-planen.webp",
+  "imageAlt": "Leerer heller Wohnraum mit Balkontür in einem neuen Mietshaus kurz vor dem Einzug",
+  "intro": "Bei der Erstvermietung eines Neubaus werden alle Wohnungen am selben Tag bezugsfertig. Für die Mieter ist das schön, für den Vermieter teuer: Jede Einheit, die an diesem Tag keinen Vertrag hat, steht leer, während die Finanzierung läuft.\n\nDie Aufgabe ähnelt dem Verkauf eines Bauträgerprojekts, das Tempo ist aber höher und die Zahl der Anfragen auch. Wer die Vermietung wie ein Projekt plant, weiß jede Woche, ob er im Plan liegt.",
+  "takeaways": [
+    "Rechnen Sie rückwärts vom Bezugstermin: Kündigungsfristen der Mieter bestimmen den Start.",
+    "Leerstand lässt sich vorab beziffern. Das hilft bei der Entscheidung über Personal und Werbung.",
+    "Für Wohnungen, die nach dem 1. Oktober 2014 erstmals genutzt und vermietet werden, gilt § 556d BGB nicht. Der Vermieter muss darüber aber vor Vertragsschluss unaufgefordert Auskunft geben.",
+    "Eine Quelle für den Status verhindert, dass zwei Interessenten dieselbe Zusage erhalten."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Warum fünf Monate Vorlauf sinnvoll sind",
+      "body": "Wer zur Miete wohnt, kündigt in der Regel mit rund drei Monaten Frist. Ein Interessent, der heute zusagt, kann also oft erst in drei Monaten einziehen. Dazu kommen zwei bis vier Wochen für Anfrage, Besichtigung und Unterlagen. Beginnt die Vermietung erst bei Fertigstellung, zahlen Sie dieses Vierteljahr selbst.\n\nZu früh ist ebenfalls ungünstig. Ein Jahr vor Bezug kann kaum jemand verbindlich planen, und verschiebt sich der Bau, müssen Sie Zusagen zurücknehmen. Fünf bis sechs Monate vor dem erwarteten Bezug sind für viele Projekte ein brauchbarer Start, sofern der Bautenstand dazu passt."
+    },
+    {
+      "type": "text",
+      "heading": "Beispielrechnung: Wie viele Verträge pro Woche?",
+      "body": "Angenommen, 40 Wohnungen sollen in 20 Wochen vergeben sein. Das sind im Schnitt **zwei Verträge je Woche**. Führt jede fünfte Besichtigung zum Vertrag, brauchen Sie zehn Besichtigungen je Woche. Kommt nach jeder dritten Anfrage eine Besichtigung zustande, sind es **30 passende Anfragen je Woche**.\n\nDie Quoten sind Annahmen und in jeder Stadt anders. Ersetzen Sie sie nach drei Wochen durch Ihre eigenen Werte. Liegen Sie dann bei 15 Anfragen, wissen Sie es im Januar und nicht erst im Mai."
+    },
+    {
+      "type": "table",
+      "heading": "Was Leerstand kostet: ein Rechenbeispiel",
+      "intro": "Angenommen sind 14 Euro Kaltmiete je Quadratmeter, 65 Quadratmeter je Wohnung und 3 Euro nicht umlegbare Betriebskosten je Quadratmeter.",
+      "columns": [
+        "Nicht vermietet bei Bezug",
+        "Ausfall je Monat",
+        "Ausfall nach drei Monaten"
+      ],
+      "rows": [
+        [
+          "4 Wohnungen",
+          "4.420 Euro",
+          "13.260 Euro"
+        ],
+        [
+          "8 Wohnungen",
+          "8.840 Euro",
+          "26.520 Euro"
+        ],
+        [
+          "15 Wohnungen",
+          "16.575 Euro",
+          "49.725 Euro"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Mietpreisbremse: Ausnahme ja, Auskunft auch",
+      "body": "Nach [§ 556f BGB](https://www.gesetze-im-internet.de/bgb/__556f.html) ist § 556d nicht anzuwenden auf eine Wohnung, die nach dem 1. Oktober 2014 erstmals genutzt und vermietet wird. Ein klassischer Neubau fällt darunter.\n\nLeicht übersehen wird die Pflicht daneben. [§ 556g Absatz 1a BGB](https://www.gesetze-im-internet.de/bgb/__556g.html) verlangt, dass der Vermieter vor der Vertragserklärung des Mieters unaufgefordert Auskunft darüber gibt, dass die Wohnung nach dem 1. Oktober 2014 erstmals genutzt und vermietet wurde. Ohne diese Auskunft kann er sich auf die Ausnahme nicht berufen. Nehmen Sie den Satz deshalb in die Unterlagen auf, die jeder Interessent vor dem Vertrag erhält.\n\nBei geförderten Wohnungen gelten eigene Miet- und Belegungsregeln. Das ist eine Einordnung und keine Rechtsberatung; lassen Sie Ihr Vertragsmuster prüfen."
+    },
+    {
+      "type": "steps",
+      "heading": "Der Ablauf von der Mietliste bis zum Einzug",
+      "items": [
+        {
+          "title": "Mietliste festlegen",
+          "text": "Je Wohnung Fläche, Kaltmiete, Nebenkosten, Kaution, Stellplatz und Bezugstermin. Mieten nach Lage im Haus staffeln, nicht nur nach Quadratmetern."
+        },
+        {
+          "title": "Status für alle sichtbar machen",
+          "text": "Frei, reserviert, vermietet. Mehr Zustände braucht die Öffentlichkeit nicht."
+        },
+        {
+          "title": "Anfragen an die Wohnung binden",
+          "text": "Wer auf Wohnung 1.03 anfragt, wird zu 1.03 eingeladen. Sammelanfragen kosten Rückrufe."
+        },
+        {
+          "title": "Besichtigungen blocken",
+          "text": "Zwei Termine je Woche mit festen Zeitfenstern statt Einzelfahrten zur Baustelle."
+        },
+        {
+          "title": "Entscheiden und absagen",
+          "text": "Kriterien vorher festlegen, Rückmeldung innerhalb einer Woche, Absagen freundlich und ohne Begründungsketten."
+        },
+        {
+          "title": "Übergaben takten",
+          "text": "Drei bis vier Wohnungen je Tag, mit Aufzug-Reservierung und Ansprechpartner für Mängel."
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "heading": "Vermietung und Verkauf unterscheiden sich",
+      "items": [
+        {
+          "title": "Tempo",
+          "text": "Mieter entscheiden in Tagen. Wer am Freitag anfragt und am Mittwoch Antwort bekommt, hat oft schon zugesagt."
+        },
+        {
+          "title": "Menge",
+          "text": "Mehr Anfragen, kürzere Gespräche. Pflichtangaben und Grundriss müssen ohne Rückfrage klar sein."
+        },
+        {
+          "title": "Provision",
+          "text": "Beauftragt der Vermieter einen Wohnungsvermittler, darf dieser vom Wohnungssuchenden kein Entgelt verlangen. Grundlage ist § 2 Absatz 1a WoVermRG."
+        },
+        {
+          "title": "Nach dem Start",
+          "text": "Im Verkauf ist die letzte Wohnung das Ende. In der Vermietung beginnt der normale Wechsel nach etwa einem Jahr."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "heading": "Vor dem Vermietungsstart bereithalten",
+      "items": [
+        "Mietliste mit Freigabe des Eigentümers",
+        "Grundriss je Wohnung mit Maßen und Himmelsrichtung",
+        "Energieangaben für die Anzeige",
+        "Realistischer Bezugstermin mit Puffer",
+        "Auskunft nach § 556g Absatz 1a BGB als fester Textbaustein",
+        "Kriterien für die Auswahl, dokumentiert und für alle gleich",
+        "Zuständigkeit für den Status, einschließlich Vertretung",
+        "Plan für Übergaben und Schlüssel"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Status und Anfragen im Wohnungsfinder",
+      "body": "Der Wohnungsfinder von flatplan.de kennt neben frei, reserviert und verkauft auch den Status vermietet. Interessenten sehen Haus, Etage und Grundriss, öffnen eine Wohnung und fragen genau zu dieser an. Besichtigungstermine lassen sich mit begrenzter Platzzahl anbieten, und wer leer ausgeht, kann einen Suchagenten hinterlegen. Vermieten Sie nur einen Teil des Hauses und verkaufen den Rest, steht beides in einer Ansicht.\n\nDen Mietvertrag, die Prüfung der Unterlagen und die laufende Verwaltung übernimmt der Finder nicht. Dafür nutzen Sie Ihr Verwaltungsprogramm, die Anfragen lassen sich [an ein CRM übergeben](/anleitungen/crm-anbindung-einrichten). Wie Sie den Stand pflegen, steht unter [Live-Status](/funktionen/live-status)."
+    },
+    {
+      "type": "text",
+      "heading": "Wenn es langsamer läuft als geplant",
+      "body": "Schauen Sie zuerst, an welcher Stelle es hakt. Viele Anfragen und wenige Besichtigungen deuten auf Termine zur falschen Zeit oder zu späte Antworten hin. Viele Besichtigungen ohne Vertrag sprechen für ein Problem mit Miete, Zuschnitt oder Nebenkosten. Kommen kaum Anfragen, fehlt Sichtbarkeit.\n\nErst danach ist die Miete an der Reihe. Prüfen Sie einzelne Wohnungen statt des ganzen Hauses: Oft hängen drei Einheiten im Erdgeschoss, während der Rest vergeben ist. Dieselbe Logik beschreibt der Beitrag zur [Restvermarktung im Neubau](/blog/neubau-restvermarktung) für den Verkauf."
+    },
+    {
+      "type": "text",
+      "heading": "Quellen",
+      "body": "[§ 556d](https://www.gesetze-im-internet.de/bgb/__556d.html), [§ 556f](https://www.gesetze-im-internet.de/bgb/__556f.html) und [§ 556g BGB](https://www.gesetze-im-internet.de/bgb/__556g.html), [§ 2 WoVermRG](https://www.gesetze-im-internet.de/wovermrg/__2.html), alle abgerufen am 22.12.2026."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Gilt die Mietpreisbremse bei der Erstvermietung im Neubau?",
+      "a": "§ 556d BGB ist nicht anzuwenden, wenn die Wohnung nach dem 1. Oktober 2014 erstmals genutzt und vermietet wird. Der Vermieter muss darüber vor Vertragsschluss unaufgefordert Auskunft geben, sonst kann er sich nicht darauf berufen."
+    },
+    {
+      "q": "Wann sollte die Vermietung beginnen?",
+      "a": "Etwa fünf bis sechs Monate vor dem erwarteten Bezug. So können Interessenten ihre alte Wohnung mit der üblichen Frist kündigen."
+    },
+    {
+      "q": "Kann man Mietwohnungen über einen Wohnungsfinder anbieten?",
+      "a": "Ja. In flatplan.de gibt es den Status vermietet und Anfragen laufen je Wohnung ein. Vertrag und Verwaltung bleiben in Ihrem Programm."
+    }
+  ],
+  "related": [
+    "neubau-restvermarktung",
+    "warteliste-launch-strategie",
+    "kapitalanleger-neubau-ansprechen"
+  ],
+  "cta": {
+    "title": "Vermietungsstart mit klarem Stand je Wohnung",
+    "text": "Zeigen Sie uns Ihre Mietliste. In der Demo sehen Sie, wie Haus, Grundriss und Status zusammenkommen."
+  }
+}

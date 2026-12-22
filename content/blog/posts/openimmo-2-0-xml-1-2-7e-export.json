@@ -1,0 +1,198 @@
+{
+  "slug": "openimmo-2-0-xml-1-2-7e-export",
+  "title": "OpenImmo 2.0 und XML 1.2.7e: Was sich beim Export 2027 ändert",
+  "seoTitle": "OpenImmo 2.0 und XML 1.2.7e: Was 2027 gilt",
+  "description": "OpenImmo 2.0 liegt als REST-API vor, die XML-Version 1.2.7e kennt den Energieausweis 2027. Was Bauträger jetzt prüfen sollten und wie der Test geht.",
+  "date": "2027-01-05",
+  "category": "Technik",
+  "keyword": "openimmo 2.0",
+  "keywords": [
+    "openimmo xml",
+    "openimmo 1.2.7e",
+    "openimmo rest api",
+    "openimmo xml beispiel",
+    "openimmo xsd prüfen"
+  ],
+  "image": "openimmo-2-0-xml-1-2-7e-export.webp",
+  "imageAlt": "Schreibtisch mit Laptop und ausgebreiteten Wohnungsgrundrissen neben einem Stapel sortierter Karteikarten",
+  "intro": "OpenImmo hat im November 2026 gleich zwei Neuerungen bekommen: Die Beschreibung von OpenImmo 2.0 ist endgültig, und die bekannte XML-Version gibt es in der Fassung 1.2.7e. Für Bauträger klingt das nach einem Umbau aller Portalexporte. Das ist es im Januar 2027 nicht.\n\nWichtiger ist ein kleines Feld im Energieausweis-Block, das je nach Software falsch gefüllt sein kann. Wir haben Schema und Beispieldatei des Vereins heruntergeladen und gegeneinander geprüft. Das Ergebnis zeigt, wo Exporte in den nächsten Monaten hängen bleiben können.",
+  "takeaways": [
+    "Ihr XML-Export bleibt nutzbar. Der OpenImmo e.V. geht davon aus, dass XML noch einige Zeit exportiert und importiert wird.",
+    "OpenImmo 2.0 ist kein XML mehr, sondern eine REST-API mit JSON und zur alten Version nicht kompatibel.",
+    "In 1.2.7e gibt es beim Energieausweis den Jahrgang 2027. Der zwischenzeitliche Wert 2026 ist gestrichen.",
+    "Eine Testdatei lässt sich mit dem Schema des Vereins in wenigen Minuten prüfen."
+  ],
+  "sections": [
+    {
+      "type": "table",
+      "heading": "XML 1.2.7e und OpenImmo 2.0 nebeneinander",
+      "intro": "Beide tragen denselben Namen, technisch haben sie wenig gemeinsam. Angaben nach der Website des OpenImmo e.V. und der veröffentlichten API-Beschreibung.",
+      "columns": [
+        "Merkmal",
+        "XML 1.2.7e",
+        "OpenImmo 2.0"
+      ],
+      "rows": [
+        [
+          "Format",
+          "XML-Datei, meist mit Bildern in einem ZIP",
+          "JSON"
+        ],
+        [
+          "Übertragung",
+          "Datei, klassisch per FTP",
+          "REST-API mit Rückmeldung je Aufruf"
+        ],
+        [
+          "Sprache der Felder",
+          "Deutsch, etwa kaufpreis und wohnflaeche",
+          "Englisch"
+        ],
+        [
+          "Stand",
+          "November 2026",
+          "endgültige Beschreibung seit Mitte November 2026"
+        ],
+        [
+          "Wer etwas tun muss",
+          "Software, die den Energieausweis überträgt",
+          "Hersteller von CRM, Vertriebssoftware und Portalen"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Was OpenImmo 2.0 für Ihr Projekt bedeutet",
+      "body": "Beim XML-Weg schickt die Software eine Datei los, und das Portal liest sie später ein. Ob eine Wohnung angekommen ist, steht im Importprotokoll oder fällt erst auf, wenn jemand sie vermisst. Bei OpenImmo 2.0 antwortet das empfangende System sofort. Laut [API-Beschreibung](https://openimmoapi.github.io/openimmo2/latest/) meldet es 202, wenn das Format stimmt, und 400 mit den Gründen, wenn nicht.\n\nDas ist ein echter Fortschritt für Projekte, in denen sich Preise und Status oft ändern. Nutzen können Sie ihn aber erst, wenn beide Seiten die API sprechen: Ihre Software und das Portal. Der Verein schreibt, dass mehrere Mitglieder an der Umsetzung arbeiten oder sie gerade abgeschlossen haben. Eine Liste, welches Portal wann umstellt, haben wir dort nicht gefunden.\n\nWer im ersten Halbjahr 2027 in den Verkauf geht, plant deshalb mit XML und fragt nach der API."
+    },
+    {
+      "type": "text",
+      "heading": "Die Änderung, die Sie jetzt betrifft: der Jahrgang des Energieausweises",
+      "body": "Im Block energiepass gibt es das Feld jahrgang. Es sagt dem Portal, nach welchen Regeln der Ausweis ausgestellt wurde. Der Verein hatte 2026 zunächst den Wert 2026 aufgenommen und am 18. November 2026 wieder entfernt, weil die Gesetzesänderung erst 2027 in Kraft tritt. Erlaubt ist jetzt 2027.\n\nDas hat eine unangenehme Folge. Software, die im Sommer schnell nachgezogen hat, schreibt womöglich noch 2026 in die Datei. Ein Portal, das streng gegen 1.2.7e prüft, darf den Datensatz zurückweisen. Neu ist außerdem das Feld primaerenergiebedarf, das eine Zahl mit Punkt statt Komma erwartet.\n\nWas der neue Ausweis inhaltlich verlangt, steht im Beitrag [Ökobilanz und Energieausweis im Neubau](/blog/oekobilanz-energieausweis-neubau-2027-2028-2030)."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Sogar die Beispieldatei fällt durch",
+      "body": "Das Paket 1.2.7e enthält neben dem Schema eine Beispiel-XML. Bei unserer Prüfung am 22.12.2026 meldete der Validator genau zwei Fehler: Der Jahrgang steht dort noch auf 2026, und der Primärenergiebedarf ist mit Komma geschrieben (2500,5). Wer die Beispieldatei als Vorlage nimmt, übernimmt beide Fehler."
+    },
+    {
+      "type": "steps",
+      "heading": "OpenImmo-XML selbst prüfen: so geht es",
+      "intro": "Den Test kann jede technisch halbwegs sichere Person im Team machen. Er ersetzt nicht den Testimport beim Portal, findet aber Formfehler vorher.",
+      "items": [
+        {
+          "title": "Schema laden",
+          "text": "Das Paket 1.2.7e steht kostenfrei im Download-Bereich des OpenImmo e.V. Darin liegt die Datei openimmo_127e.xsd."
+        },
+        {
+          "title": "Export mit zwei Wohnungen erzeugen",
+          "text": "Eine freie, eine reservierte. Mit einer kleinen Datei finden Sie Fehler schneller als mit 60 Einheiten."
+        },
+        {
+          "title": "Validator starten",
+          "text": "Unter Linux und macOS genügt der Befehl xmllint --noout --schema openimmo_127e.xsd export.xml. Er nennt Zeile und Feld."
+        },
+        {
+          "title": "Fehler zuordnen",
+          "text": "Meldungen zu fehlenden Attributen oder unbekannten Werten gehören zum Hersteller der Software. Fehlende Flächen, Preise oder Energiewerte ergänzen Sie selbst."
+        },
+        {
+          "title": "Testimport beim Portal",
+          "text": "Portale haben eigene Zusatzregeln. Bitten Sie um das Importprotokoll der Testdatei, bevor alle Einheiten laufen."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Meldungen, die im Neubau häufig vorkommen",
+      "intro": "Die Pflichtangaben sind dem Schema 1.2.7e entnommen.",
+      "columns": [
+        "Meldung betrifft",
+        "Was dahintersteckt",
+        "Wer es behebt"
+      ],
+      "rows": [
+        [
+          "jahrgang",
+          "Wert 2026 oder ein eigener Text statt eines erlaubten Werts",
+          "Softwarehersteller"
+        ],
+        [
+          "epart",
+          "Erlaubt sind nur BEDARF und VERBRAUCH",
+          "Softwarehersteller"
+        ],
+        [
+          "stand_vom",
+          "Datum der letzten Änderung fehlt oder steht in deutscher Schreibweise statt JJJJ-MM-TT",
+          "Softwarehersteller"
+        ],
+        [
+          "objektnr_extern",
+          "Objektnummer fehlt; auf sie bezieht sich die Anfrage des Interessenten",
+          "Vertrieb, einmal festlegen"
+        ],
+        [
+          "primaerenergiebedarf",
+          "Komma statt Punkt",
+          "Softwarehersteller oder Eingabe"
+        ]
+      ]
+    },
+    {
+      "type": "checklist",
+      "heading": "Sechs Fragen an Software und Portal",
+      "items": [
+        "Welche OpenImmo-Version schreibt die Software heute in die Datei?",
+        "Ist der Energieausweis-Jahrgang 2027 schon umgesetzt und der Wert 2026 entfernt?",
+        "Was passiert mit einer Wohnung, der Energieangaben fehlen: Wird sie weggelassen oder unvollständig übertragen?",
+        "Schickt der Export jedes Mal den vollen Bestand oder nur Änderungen?",
+        "Gibt es einen Zeitplan für OpenImmo 2.0, und läuft XML parallel weiter?",
+        "Wer bekommt das Importprotokoll und liest es auch?"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Energieangaben: Lieber eine Wohnung weniger im Export",
+      "body": "Liegt ein Energieausweis vor, verlangt [§ 87 GModG](https://www.gesetze-im-internet.de/geg/__87.html) in Immobilienanzeigen bestimmte Angaben, darunter Art des Ausweises, Endenergiewert, Energieträger, Baujahr und Effizienzklasse. Fehlen sie, ist der saubere Weg, die Wohnung erst nach der Ergänzung zu exportieren.\n\nIm Dashboard von flatplan.de zeigt eine Vorprüfung vor jedem Export, welche Wohnungen wegen fehlender Energieangaben draußen bleiben und was fehlt. Jeder Export steht mit Zeitpunkt und Anzahl im Verlauf. Die Struktur wird dabei nur teilweise geprüft, eine Prüfung gegen das offizielle Schema ist das nicht. Welche Version Ihr Portal erwartet, stimmen wir deshalb vor dem ersten Export ab. Die Schritte stehen in der Anleitung [OpenImmo-Export erstellen](/anleitungen/openimmo-export-erstellen)."
+    },
+    {
+      "type": "text",
+      "heading": "Wann sich die Umstellung lohnt",
+      "body": "Für ein Projekt, das 2027 startet und 2028 verkauft ist, zählt ein verlässlicher Export mehr als das neuere Format. Halten Sie an XML fest, solange Ihr wichtigstes Portal es annimmt und Status und Preis täglich stimmen. Ein Wechsel mitten im Verkauf bringt das Risiko doppelter Inserate, weil Objektnummern neu zugeordnet werden.\n\nAnders sieht es aus, wenn Sie ohnehin Software auswählen. Dann gehört die Frage nach OpenImmo 2.0 in den Katalog, zusammen mit den Punkten aus dem [Vergleich der Wohnungsfinder-Anbieter](/blog/wohnungsfinder-anbieter-vergleich). Grundlagen zum Standard und zum Aufbau der Datei erklärt [OpenImmo-Schnittstelle erklärt](/blog/openimmo-schnittstelle-erklaert), unser Export ist unter [OpenImmo-Integration](/integrationen/openimmo) beschrieben."
+    },
+    {
+      "type": "text",
+      "heading": "Quellen",
+      "body": "[Download-Bereich des OpenImmo e.V.](https://www.openimmo.de/go.php/p/24/download.htm) mit den Änderungen vom 18.11.2026 und dem Paket 1.2.7e, [API-Beschreibung OpenImmo 2.0](https://openimmoapi.github.io/openimmo2/latest/), [§ 87 GModG](https://www.gesetze-im-internet.de/geg/__87.html). Alle abgerufen und geprüft am 22.12.2026. Dieser Beitrag ist keine Rechtsberatung."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Muss ich 2027 von OpenImmo XML auf 2.0 umsteigen?",
+      "a": "Nein. Der OpenImmo e.V. schreibt, dass das XML-Format künftig von der REST-API abgelöst wird, die Mitgliedsfirmen es aber noch einige Zeit weiter exportieren und importieren. Ein festes Enddatum nennt er dort nicht."
+    },
+    {
+      "q": "Ist OpenImmo 2.0 mit 1.2.7 kompatibel?",
+      "a": "Nein. Version 2 nutzt JSON, englische Feldnamen und eine REST-API. Software muss dafür angepasst werden."
+    },
+    {
+      "q": "Kostet OpenImmo etwas?",
+      "a": "XML-Beschreibung und API können laut Verein kostenfrei genutzt werden. Kosten entstehen bei der Software und beim Portal."
+    },
+    {
+      "q": "Kann flatplan.de OpenImmo 2.0?",
+      "a": "Der Export aus dem Wohnungsfinder erzeugt heute eine OpenImmo-XML. Ob für Ihr Zielsystem etwas anderes nötig ist, klären wir in der Demo."
+    }
+  ],
+  "related": [
+    "openimmo-schnittstelle-erklaert",
+    "immobilienportale-neubau-projektinsertion",
+    "oekobilanz-energieausweis-neubau-2027-2028-2030"
+  ],
+  "cta": {
+    "title": "Export an Ihrem Projekt besprechen",
+    "text": "In der Demo sehen Sie die Vorprüfung und wir klären, welche Version und Felder Ihre Portale erwarten."
+  }
+}

@@ -218,7 +218,7 @@
     {
       "type": "text",
       "heading": "OpenImmo-Export im Neubau mit Wohnungsfinder und CRM",
-      "body": "Ob der Export aus dem CRM oder aus dem Wohnungsfinder kommt, hängt davon ab, wo Status und Preise geführt werden. Entscheidend ist, dass Portale denselben Stand zeigen wie die eigene Projektseite. Mehr zur Aufgabenteilung lesen Sie in unserem Beitrag zum [CRM im Neubauvertrieb](/blog/crm-integration-neubauvertrieb).\n\nflatplan.de bietet einen OpenImmo-Export, der Einheiten mit Preis, Status, Grundriss und Bildern an Portale übergibt. Ergänzend gibt es CRM-Anbindungen, einen Webhook und eine lesende REST-API, beschrieben unter [Integrationen](/funktionen/integrationen). Für Bauträger, die ihr Projekt auf mehreren Kanälen vermarkten, lohnt zudem ein Blick auf unseren Beitrag zur [Projektinsertion auf Immobilienportalen](/blog/immobilienportale-neubau-projektinsertion) und auf den gesamten Ablauf im [Neubauvertrieb](/use-cases/neubauvertrieb).\n\nWie der Export im Wohnungsfinder in die Systemlandschaft passt, zeigt die [Demo](/demo); die Anbindung an Maklersoftware beschreibt die Seite [OpenImmo-Integration](/integrationen/openimmo)."
+      "body": "Ob der Export aus dem CRM oder aus dem Wohnungsfinder kommt, hängt davon ab, wo Status und Preise geführt werden. Entscheidend ist, dass Portale denselben Stand zeigen wie die eigene Projektseite. Mehr zur Aufgabenteilung lesen Sie in unserem Beitrag zum [CRM im Neubauvertrieb](/blog/crm-integration-neubauvertrieb).\n\nflatplan.de bietet einen OpenImmo-Export, der Einheiten mit Preis, Status, Fläche und Energieangaben als XML ausgibt; Bilder und Grundrisse sind darin nicht enthalten. Ergänzend gibt es CRM-Anbindungen, einen Webhook und eine lesende REST-API, beschrieben unter [Integrationen](/funktionen/integrationen). Für Bauträger, die ihr Projekt auf mehreren Kanälen vermarkten, lohnt zudem ein Blick auf unseren Beitrag zur [Projektinsertion auf Immobilienportalen](/blog/immobilienportale-neubau-projektinsertion) und auf den gesamten Ablauf im [Neubauvertrieb](/use-cases/neubauvertrieb).\n\nWie der Export im Wohnungsfinder in die Systemlandschaft passt, zeigt die [Demo](/demo); die Anbindung an Maklersoftware beschreibt die Seite [OpenImmo-Integration](/integrationen/openimmo)."
     }
   ],
   "faq": [
@@ -256,5 +256,5 @@
     "title": "Ein Bestand für Website und Portale",
     "text": "Pflegen Sie Wohnungen, Preise und Status an einer Stelle und exportieren Sie per OpenImmo an Portale. Wir zeigen Ihnen, wie der Export mit flatplan.de für Ihr Projekt aussieht."
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-22"
 }

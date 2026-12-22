@@ -124,7 +124,7 @@ export const integrations: Integration[] = [
         source: { label: "OpenImmo e.V.", url: "https://www.openimmo.de" },
       },
       {
-        text: "Die XML-Version ist weit verbreitet; als Nachfolger ist OpenImmo 2.x mit JSON und REST-API in Entwicklung, die endgültige Fassung wird laut Verein Ende 2026 erwartet.",
+        text: "Die XML-Version ist weit verbreitet, aktuell ist 1.2.7e vom November 2026. Der Nachfolger OpenImmo 2.0 mit JSON und REST-API liegt laut Verein seit Mitte November 2026 in der endgültigen Beschreibung vor.",
         source: { label: "OpenImmo e.V.", url: "https://www.openimmo.de" },
       },
     ],
@@ -138,7 +138,7 @@ export const integrations: Integration[] = [
       { q: "Was ist OpenImmo-XML?", a: "OpenImmo ist ein Standard für den Datenaustausch zwischen Maklersoftware und Portalen, gepflegt vom OpenImmo e.V. Die XML-Version ist weit verbreitet. Der Wohnungsfinder gibt seine Wohnungsdaten in diesem Format aus." },
       { q: "Wohin kann ich den Export senden?", a: "An Portale und Software, die OpenImmo annehmen. Ob und wie ein bestimmtes Portal Dateien akzeptiert, bestimmt das Portal." },
       { q: "Ist der Export zertifiziert?", a: "Wir behaupten keine Zertifizierung. Wir geben die Daten im OpenImmo-Format aus und stimmen Version und Felder mit Ihnen ab." },
-      { q: "Was ist mit OpenImmo 2.0?", a: "Laut OpenImmo e.V. ist die endgültige 2.0 für Ende 2026 erwartet. Wir sagen in der Demo, was heute unterstützt wird." },
+      { q: "Was ist mit OpenImmo 2.0?", a: "Die Beschreibung der REST-API ist laut OpenImmo e.V. seit Mitte November 2026 endgültig, Hersteller setzen sie nach und nach um. Unser Export erzeugt heute eine XML-Datei." },
     ],
   },
 ];
