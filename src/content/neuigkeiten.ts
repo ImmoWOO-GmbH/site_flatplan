@@ -3,6 +3,20 @@ export type Neuigkeit = { datum: string; titel: string; text: string; href: stri
 // Neueste zuerst. Nur Dinge, die auf der Seite bereits nutzbar sind.
 export const NEUIGKEITEN: Neuigkeit[] = [
   {
+    datum: "2026-12-22",
+    titel: "Vertriebsstand mit Vorverkaufsquote und Nachrückliste",
+    text: "Das Dashboard zeigt Verkaufsvolumen und Vorverkaufsquote eines Projekts, zum Drucken oder als CSV. Je Wohnung listet es passende Interessenten aus Anfragen und Fragebogen.",
+    href: "/funktionen/vertriebsstand",
+    linkText: "Vertriebsstand ansehen",
+  },
+  {
+    datum: "2026-12-22",
+    titel: "Ausstattungswahl auch ohne 3D-Modell",
+    text: "Der Living Configurator führt Interessenten jetzt wahlweise Raum für Raum durch die Ausstattung, mit Mehrpreisen und Anfrage.",
+    href: "/funktionen/living-configurator#ohne-3d",
+    linkText: "Ausstattungswahl ansehen",
+  },
+  {
     datum: "2026-12-19",
     titel: "Kurzanleitungen zum Wohnungsfinder",
     text: "Sechs Anleitungen führen durch die Einbindung auf der Website, die Pflege von Wohnungen und Verfügbarkeit, Grundrisse und Bilder, die CRM-Anbindung, den OpenImmo-Export sowie Webhook und API.",

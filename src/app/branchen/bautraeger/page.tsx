@@ -49,7 +49,7 @@ const questions = [
   {
     icon: <IconChart size={20} />,
     title: "Wie weit ist der Vorverkauf?",
-    text: "Das Dashboard zeigt je Haus und Bauabschnitt, wie viele Einheiten frei, reserviert und verkauft sind. Die Zahl ergibt sich aus dem gepflegten Status, nicht aus einer separaten Tabelle.",
+    text: "Der Vertriebsstand zeigt Verkaufsvolumen und Quote, je Haus und im Verlauf. Die Zahlen ergeben sich aus dem gepflegten Status, nicht aus einer separaten Tabelle.",
   },
   {
     icon: <IconLeads size={20} />,
@@ -80,7 +80,7 @@ const faq: FaqItem[] = [
   },
   {
     q: "Können wir den Verkaufsstand der Bank zeigen?",
-    a: "Ja. Die Preisliste mit Status exportieren Sie als CSV oder Excel und legen sie Ihrer üblichen Berichterstattung bei. Die Werte stammen aus denselben Daten, die Käufer im Finder sehen.",
+    a: "Ja. Den Vertriebsstand mit Volumen und Vorverkaufsquote speichern Sie als PDF oder CSV und legen ihn Ihrer üblichen Berichterstattung bei. Er beruht auf den gepflegten Angaben und ist nicht gegen die Kaufverträge geprüft.",
   },
   {
     q: "Wann können wir mit dem Vertrieb starten?",
@@ -154,10 +154,13 @@ export default function BautraegerPage() {
           zweierlei: schnell dorthin kommen und den Stand jederzeit belegen können.
         </p>
         <p>
-          Im Finder ist der Status jeder Wohnung die eine Quelle. Was der Vertrieb reserviert oder verkauft, sehen Käufer sofort auf der Fassade, und die Preisliste mit Status
-          exportieren Sie als CSV oder Excel für den Bericht an die Bank.
+          Im Finder ist der Status jeder Wohnung die eine Quelle. Was der Vertrieb reserviert oder verkauft, sehen Käufer sofort auf der Fassade, und der{" "}
+          <Link href="/funktionen/vertriebsstand" className="inline-link">
+            Vertriebsstand
+          </Link>{" "}
+          rechnet daraus die Quote für den Termin mit der Bank.
         </p>
-        <CheckList items={["Stand je Haus und Bauabschnitt", "Preisliste mit Status als CSV oder Excel", "Änderungsprotokoll für jede Statusänderung"]} />
+        <CheckList items={["Quote mit Zielwert und fehlendem Betrag", "Als PDF oder CSV, auf Wunsch im Wochenbericht", "Änderungsprotokoll für jede Statusänderung"]} />
         <p>
           Wie Sie die Quote schneller erreichen, beschreibt der Artikel{" "}
           <Link href="/blog/vorverkaufsquote-steigern" className="inline-link">

@@ -21,6 +21,8 @@ export type FeatureDetailProps = {
   scene: string;
   sceneAlt: string;
   heroCards: StageCard[];
+  /** Alltagsfall mit Ansicht, direkt unter dem Kopf (optional). */
+  intro?: ReactNode;
   /** Hauptabschnitt: Karten mit Funktionen. */
   mainTitle: string;
   mainAside?: string;
@@ -66,7 +68,9 @@ export function FeatureDetail(p: FeatureDetailProps) {
         cards={p.heroCards}
       />
 
-      <Section labelledBy="fd-main-title">
+      {p.intro}
+
+      <Section tone={p.intro ? "page" : undefined} labelledBy="fd-main-title">
         <PanelHead id="fd-main-title" title={p.mainTitle} aside={p.mainAside ? <p>{p.mainAside}</p> : undefined} />
         <div className="panel-body grid grid-3">
           {p.cards.map((c) => (

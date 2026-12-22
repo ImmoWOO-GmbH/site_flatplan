@@ -6,6 +6,7 @@ import { trail } from "@/lib/crumbs";
 import { faqSchema, type FaqItem } from "@/lib/faq";
 import { AppShot, AppShotGrid } from "@/components/site/AppShot";
 import { StageHero } from "@/components/site/StageHero";
+import { UseCase } from "@/components/site/UseCase";
 import { ButtonLink, CheckList, IconCard, PanelHead, Section, SplitImage, StepRail } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
@@ -14,9 +15,9 @@ import { IconExpose, IconFacade, IconLeads, IconKey, IconCode, IconBuilding } fr
 export const revalidate = 300;
 
 export const metadata: Metadata = pageMetadata({
-  title: "Living Configurator: Wohnung im 3D-Modell selbst ausstatten",
+  title: "Living Configurator: Ausstattung online wählen, mit oder ohne 3D",
   description:
-    "Interessenten wählen Möbel, Boden, Wandfarbe und Küche im 3D-Modell der Wohnung, sehen jeden Aufpreis und senden die Konfiguration als Anfrage.",
+    "Interessenten wählen die Ausstattung im 3D-Modell oder Raum für Raum ohne Modell, sehen die Mehrpreise und senden die Auswahl als Anfrage.",
   path: "/funktionen/living-configurator",
 });
 
@@ -27,7 +28,7 @@ const t = trail([
 
 const faq: FaqItem[] = [
   { q: "Was ist der Living Configurator?", a: "Eine optionale Erweiterung des Wohnungsfinders. Interessenten stellen die Wohnung im 3D-Modell selbst zusammen, sehen jeden Aufpreis und die Gesamtsumme und senden die Konfiguration als Anfrage an Ihren Vertrieb." },
-  { q: "Was brauche ich dafür?", a: "Ein vorbereitetes 3D-Modell der Wohnung im GLB-Format. Austauschbare Möbel und Varianten müssen im Modell als eigene Objekte vorliegen. Das Modell lädt Ihr Team im Dashboard hoch, Varianten und Preise legen Sie ohne Programmierung an." },
+  { q: "Was brauche ich dafür?", a: "Für die 3D-Variante ein vorbereitetes 3D-Modell der Wohnung im GLB-Format. Ohne Modell genügen Ihre Optionen mit Mehrpreisen, die Interessenten dann Raum für Raum wählen. Austauschbare Möbel und Varianten müssen im Modell als eigene Objekte vorliegen. Das Modell lädt Ihr Team im Dashboard hoch, Varianten und Preise legen Sie ohne Programmierung an." },
   { q: "Sind die Preise verbindlich?", a: "Nein. Die Zusammenstellung ist unverbindlich. Der Configurator rechnet Wohnungspreis plus Aufpreise, aber keine Steuern, Rabatte oder Vertragsbedingungen. Den Preis prüft der Server bei jeder Anfrage neu aus Ihren Projektdaten." },
   { q: "Gibt es Tag- und Nachtansichten?", a: "Nein. Die Beleuchtung im Configurator ist eine neutrale Studiobeleuchtung. Wohnungsfinder und Sonnenstand-Simulation zeigen den Lichteinfall an anderer Stelle." },
   { q: "Ändert sich etwas für Wohnungen ohne Configurator?", a: "Nein. Der Configurator wird pro Projekt eingeschaltet und Wohnungen einzeln zugeordnet. Alle anderen Wohnungen sehen aus wie zuvor." },
@@ -42,10 +43,10 @@ export default function LivingConfiguratorPage() {
         id="lc-title"
         crumbs={t.visible}
         eyebrow="Living Configurator"
-        title="Die Wohnung im 3D-Modell selbst ausstatten."
+        title="Die Wohnung selbst ausstatten, mit oder ohne 3D-Modell."
         lead={
           <p>
-            Möbelvarianten, Kücheninsel, Bodenbelag, Wandfarbe, möbliert oder leer: Interessenten probieren aus, sehen sofort den Aufpreis und senden die fertige Konfiguration an Ihren Vertrieb.
+            Bodenbelag, Türen, Fliesen oder Möbel: Interessenten probieren aus, sehen sofort den Mehrpreis und senden die fertige Auswahl an Ihren Vertrieb. Im 3D-Modell oder Raum für Raum.
           </p>
         }
         actions={
@@ -63,8 +64,27 @@ export default function LivingConfiguratorPage() {
         ]}
       />
 
-      <Section labelledBy="interessent-title">
-        <PanelHead id="interessent-title" title="Was Interessenten tun können." aside={<p>Im Browser, ohne App und ohne Plug-in, auf Smartphone, Tablet und Desktop.</p>} />
+      <Section id="ohne-3d" labelledBy="ohne3d-title">
+        <h2 id="ohne3d-title" className="type-section" style={{ marginBottom: "2rem" }}>
+          Ohne 3D-Modell: Raum für Raum durch die Bemusterung.
+        </h2>
+        <UseCase
+          title="Die Bemusterungsliste liegt als PDF vor, und jede Rückfrage landet bei Ihnen."
+          href="/blog/sonderwuensche-neubau"
+          linkText="Ratgeber: Sonderwünsche im Neubau"
+          shot="ausstattungswahl"
+          alt="Ausstattungswahl ohne 3D für eine Wohnung eines Beispielprojekts: Schritte Wohnen/Essen, Bad und Zusammenfassung, Bodenbelag und Innentüren mit Mehrpreisen"
+        >
+          <p>
+            Ihr Team legt Kategorien, Optionen, Bilder, Räume und Mehrpreise im Dashboard an. Interessenten gehen Raum für Raum durch, sehen die Summe und am Ende
+            eine Zusammenfassung, die sie als Anfrage senden. Ein Hinweistext und das Datum „Auswahl bis“ stehen auf Wunsch darüber.
+          </p>
+          <p>Die Auswahl ist unverbindlich. Die Ansicht zeigt Beispieldaten.</p>
+        </UseCase>
+      </Section>
+
+      <Section tone="page" labelledBy="interessent-title">
+        <PanelHead id="interessent-title" title="Im 3D-Modell: was Interessenten tun können." aside={<p>Im Browser, ohne App und ohne Plug-in, auf Smartphone, Tablet und Desktop.</p>} />
         <div className="panel-body grid grid-3">
           <IconCard icon={<IconBuilding size={20} />} title="Wohnung in 3D erleben" text="Drehen, zoomen und verschieben mit Maus, Touch oder Tastatur. Vorbereitete Perspektiven wie Blick Wohnbereich, sofern das Modell sie mitbringt." />
           <IconCard icon={<IconFacade size={20} />} title="Ausstattung wählen" text="Möbelvarianten, Ausbauvarianten wie Küchenzeile oder Kücheninsel, Bodenbeläge, Wandfarben, möbliert oder unmöbliert. Das Modell zeigt jede Wahl sofort." />
@@ -75,7 +95,7 @@ export default function LivingConfiguratorPage() {
         </div>
       </Section>
 
-      <Section tone="page" labelledBy="ansichten-title">
+      <Section labelledBy="ansichten-title">
         <h2 id="ansichten-title" className="type-section">Der Configurator im Beispielprojekt.</h2>
         <p className="type-lead" style={{ marginTop: "1.25rem", maxWidth: "56rem" }}>
           Die Ansichten zeigen ein Beispielprojekt mit Demodaten.
@@ -90,8 +110,8 @@ export default function LivingConfiguratorPage() {
         </div>
       </Section>
 
-      <Section labelledBy="ablauf-title">
-        <PanelHead id="ablauf-title" title="Vom Modell bis zur Anfrage." />
+      <Section tone="page" labelledBy="ablauf-title">
+        <PanelHead id="ablauf-title" title="Vom 3D-Modell bis zur Anfrage." />
         <div className="panel-body" style={{ marginTop: "3rem" }}>
           <StepRail
             steps={[

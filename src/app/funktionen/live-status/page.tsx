@@ -39,7 +39,7 @@ const faq: FaqItem[] = [
   },
   {
     q: "Was passiert, wenn eine Reservierung platzt?",
-    a: "Sie setzen die Wohnung wieder auf frei. Interessenten mit passendem Suchagenten werden benachrichtigt.",
+    a: "Sie setzen die Wohnung wieder auf frei. Interessenten mit passendem Suchagenten werden benachrichtigt, und Ihr Team sieht in der Wohnung passende Interessenten.",
   },
   {
     q: "Gibt es die Verfügbarkeitsliste auch als Datei?",
@@ -94,7 +94,7 @@ export default function LiveStatusPage() {
             steps={[
               { title: "Anfrage", text: "Mit Wohnungsnummer im Dashboard." },
               { title: "Reservierung", text: "Ihr Vertrieb vereinbart sie und setzt den Status." },
-              { title: "Verkauf", text: "Status auf verkauft, die Quote im Dashboard aktualisiert sich." },
+              { title: "Verkauf", text: "Status auf verkauft, der Vertriebsstand rechnet mit." },
               { title: "Absage", text: "Zurück auf frei, Suchagenten werden benachrichtigt." },
             ]}
           />
@@ -139,7 +139,8 @@ export default function LiveStatusPage() {
           </IconCard>
         </div>
         <p className="text-body" style={{ marginTop: "2rem" }}>
-          So ändern Sie Status und Preise im Dashboard:{" "}
+          Aus demselben Status entsteht die{" "}
+          <Link href="/funktionen/vertriebsstand" className="inline-link">Vorverkaufsquote im Vertriebsstand</Link>. So ändern Sie Status und Preise:{" "}
           <Link href="/anleitungen/wohnungen-und-verfuegbarkeit-pflegen" className="inline-link">Anleitung zu Wohnungen und Verfügbarkeit</Link>.
         </p>
       </Section>

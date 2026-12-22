@@ -163,7 +163,8 @@ export default function ExposePage() {
                 "Wohnungsnummer, Geschoss und Lage im Haus",
                 "Grundriss der Wohnung",
                 "Wohnfläche, Zimmerzahl, Balkon oder Loggia",
-                "Energiedaten und voraussichtliche Fertigstellung",
+                "Energieausweis-Angaben mit Art, Kennwerten und Ausstellungsdatum",
+                "Voraussichtliche Fertigstellung",
                 "Preis, Aktionspreis oder „auf Anfrage“, wie im Finder eingestellt",
                 "Aktueller Status: frei, reserviert, verkauft",
               ]}

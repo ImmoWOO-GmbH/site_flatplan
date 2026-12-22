@@ -30,10 +30,10 @@ export default function Page() {
       mainAside="Alle drei entstehen mit wenigen Klicks im Dashboard und brauchen auf der Empfängerseite kein Konto."
       cards={[
         { icon: <IconLeads size={20} />, title: "Fragebogen an Interessenten", text: "An einer Anfrage erzeugen Sie einen Link für einen kurzen Fragebogen: Budget, Finanzierung, Einzug, Haushalt und Zimmerzahl. Er gilt 14 Tage und lässt sich widerrufen." },
-        { icon: <IconChart size={20} />, title: "Antworten an der Anfrage", text: "Die Antworten stehen an der Anfrage. Sie helfen, passende Wohnungen vorzuschlagen und die Anfrage einzuordnen." },
+        { icon: <IconChart size={20} />, title: "Antworten an der Anfrage", text: "Die Antworten stehen an der Anfrage. Sie zeigen passende Wohnungen zur Anfrage und passende Interessenten zur Wohnung." },
         { icon: <IconKey size={20} />, title: "Vorab-Link für Entwürfe", text: "Ein noch unveröffentlichtes Projekt teilen Sie mit einem Link, ohne dass die Empfänger ein Konto brauchen. Optional mit Passwort und Ablaufdatum." },
         { icon: <IconShield size={20} />, title: "Zugriff nachvollziehen", text: "Ein Zugriffslog zeigt Zeitpunkt und Ergebnis jedes Aufrufs. Der Link ist für Suchmaschinen gesperrt und lässt sich widerrufen." },
-        { icon: <IconExpose size={20} />, title: "Wochenbericht per Mail", text: "Die wichtigsten Zahlen der letzten sieben Tage gehen einmal pro Woche an alle, die das Projekt bearbeiten, oder an eine eigene Empfängerliste." },
+        { icon: <IconExpose size={20} />, title: "Wochenbericht per Mail", text: "Die wichtigsten Zahlen der letzten sieben Tage, auf Wunsch mit Vorverkaufsquote, an alle Bearbeiter oder eine eigene Empfängerliste." },
         { icon: <IconQr size={20} />, title: "Monatsbericht und Abmeldung", text: "Zusätzlich lässt sich ein Monatsbericht einschalten. Jede Mail enthält einen Link, mit dem sich der Empfänger vom Bericht abmeldet." },
       ]}
       limits={[
@@ -51,7 +51,8 @@ export default function Page() {
         { q: "Ist der Bericht automatisch eingeschaltet?", a: "Nein. Wochen- und Monatsbericht schalten Sie je Projekt ein." },
       ]}
       related={[
-        { href: "/funktionen/lead-generierung", label: "Anfragen und Leads" },
+        { href: "/funktionen/lead-generierung#nachruecker", label: "Nachrückliste je Wohnung" },
+        { href: "/funktionen/vertriebsstand", label: "Vertriebsstand" },
         { href: "/funktionen/pdf-expose", label: "Exposé und Preisliste" },
         { href: "/funktionen/ab-tests", label: "A/B-Tests" },
         { href: "/features", label: "Alle Funktionen" },

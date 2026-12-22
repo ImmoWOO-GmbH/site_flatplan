@@ -92,6 +92,22 @@ const groups: FaqGroup[] = [
     title: "Anfragen, Vertrieb und CRM",
     items: [
       {
+        q: "Sehen wir unsere Vorverkaufsquote?",
+        a: "Ja, im Vertriebsstand: Verkaufsvolumen, Quote, Zielwert, Stand je Haus und Verlauf, zum Drucken oder als CSV. Zur Quote zählt nur, was als verkauft gepflegt ist. Reservierungen werden getrennt ausgewiesen.",
+      },
+      {
+        q: "Wen sprechen wir an, wenn eine Reservierung platzt?",
+        a: "In der Wohnung sehen Sie, wer sie angefragt hat und wer laut Fragebogen zu Budget und Zimmerzahl passt. Fehlende Werbe-Einwilligungen sind markiert. flatplan verschickt dabei nichts.",
+      },
+      {
+        q: "Können Käufer die Ausstattung online wählen?",
+        a: "Ja, mit dem Living Configurator, einer optionalen Erweiterung: im 3D-Modell oder ohne Modell Raum für Raum, mit Mehrpreisen. Die Auswahl kommt als unverbindliche Anfrage an.",
+      },
+      {
+        q: "Welche Angaben zum Energieausweis lassen sich pflegen?",
+        a: "Unter anderem Art des Ausweises, Ausstellungsdatum, Jahres-Primärenergie, Endenergie-Kennwert, Klasse, Baujahr und Energieträger. Die Checkliste im Dashboard zeigt, wo etwas fehlt. Welche Angaben Sie machen müssen, klären Sie rechtlich; das ist keine Rechtsberatung.",
+      },
+      {
         q: "Woher kommen die Anfragen?",
         a: "Aus der Wohnung selbst: Anfrageformular mit Merkliste, Exposé nach Double-Opt-in, Suchagent, Preis-Alarm und Warteliste. Jede Anfrage trägt die Wohnungsnummer.",
       },
