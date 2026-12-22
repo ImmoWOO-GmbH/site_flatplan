@@ -1,0 +1,124 @@
+{
+  "slug": "bauschild-neubau-inhalt",
+  "title": "Bauschild im Neubau: Pflichtangaben und Werbung sauber trennen",
+  "seoTitle": "Bauschild: Pflichtangaben und Gestaltung",
+  "description": "Bauschild für den Neubau planen: was Bayern als Pflichtangabe verlangt, was die Werbetafel leisten soll und eine Rechnung zur Schriftgröße.",
+  "date": "2027-02-02",
+  "category": "Marketing",
+  "keyword": "bauschild",
+  "keywords": [
+    "bauschild pflicht",
+    "bauschild inhalt",
+    "bautafel neubau"
+  ],
+  "image": "bauschild-neubau-inhalt.webp",
+  "imageAlt": "Leere große Bautafel am Zaun einer Baustelle",
+  "intro": "Ein Bauschild erfüllt zwei Aufgaben, die oft auf einer Tafel landen: Es nennt die vorgeschriebenen Angaben zum Vorhaben, und es wirbt für die Wohnungen. Trennen Sie beides. Das Pflichtschild bleibt klein und vollständig, die Werbetafel groß und knapp.",
+  "takeaways": [
+    "Pflichtschild und Werbetafel haben verschiedene Aufgaben und sollten getrennt sein.",
+    "In Bayern müssen Vorhaben, Bauherr und Entwurfsverfasser mit Anschrift auf dem Schild stehen.",
+    "Eine Werbetafel verträgt etwa sieben Wörter, den Rest übernimmt die Projektseite."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Was die Bauordnung verlangt, am Beispiel Bayern",
+      "body": "Die Vorgaben stehen in den Landesbauordnungen und unterscheiden sich. In Bayern regelt es [Artikel 9 Absatz 3 der Bayerischen Bauordnung](https://www.gesetze-bayern.de/Content/Document/BayBO-9): Bei nicht verfahrensfreien Bauvorhaben muss der Bauherr ein Schild anbringen, das die Bezeichnung des Vorhabens sowie Namen und Anschriften von Bauherr und Entwurfsverfasser enthält. Es muss dauerhaft und von der öffentlichen Verkehrsfläche aus sichtbar sein (abgerufen am 22.12.2026).\n\nAndere Länder verlangen weitere Angaben, etwa zu ausführenden Unternehmen. Schauen Sie in die Bauordnung Ihres Landes oder fragen Sie die untere Bauaufsicht. Dieser Beitrag ersetzt keine Rechtsberatung.\n\nDavon getrennt ist die Vorankündigung nach der [Baustellenverordnung](https://www.gesetze-im-internet.de/baustellv/__2.html). Sie wird bei größeren Baustellen an die zuständige Behörde übermittelt und sichtbar ausgehängt. Darum kümmert sich in der Regel die Bauleitung."
+    },
+    {
+      "type": "table",
+      "heading": "Zwei Tafeln, zwei Aufgaben",
+      "columns": [
+        "",
+        "Pflichtschild",
+        "Werbetafel"
+      ],
+      "rows": [
+        [
+          "Inhalt",
+          "vorgeschriebene Angaben",
+          "Projektname, Bild, ein Satz, QR-Code"
+        ],
+        [
+          "Leser",
+          "Behörde, Nachbarn, Betriebe",
+          "Vorbeifahrende, Fußgänger"
+        ],
+        [
+          "Leseabstand",
+          "zwei bis drei Meter",
+          "zehn Meter und mehr"
+        ],
+        [
+          "Änderungen",
+          "bei Wechsel der Beteiligten",
+          "mit jeder Vertriebsphase"
+        ],
+        [
+          "Vorher klären",
+          "Bauaufsicht",
+          "Genehmigung der Werbeanlage, Sondernutzung am Gehweg"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Rechenbeispiel: Wie groß muss die Schrift sein?",
+      "body": "Als Faustregel aus der Beschilderung dient oft: ein Zentimeter Buchstabenhöhe je drei bis vier Meter Leseabstand. Für Autofahrer, die 30 Meter entfernt sind, ergibt das rund 8 bis 10 cm für das kleinste Wort, das noch gelesen werden soll.\n\nWer mit 50 km/h vorbeifährt, legt etwa 14 Meter je Sekunde zurück. Von 40 Metern bis zur Tafel bleiben knapp drei Sekunden. In dieser Zeit liest man ungefähr sieben Wörter. Der Projektname, „Eigentumswohnungen“, die Zimmerzahl und eine kurze Internetadresse füllen das bereits aus."
+    },
+    {
+      "type": "list",
+      "heading": "Was auf die Werbetafel gehört",
+      "items": [
+        "Projektname in der größten Schrift",
+        "eine Ansicht des Hauses, keine Collage",
+        "Wohnungsart und Zimmerzahl in einer Zeile",
+        "eine kurze, gut sprechbare Internetadresse",
+        "ein QR-Code dort, wo Menschen stehen bleiben können",
+        "Telefonnummer nur, wenn sie tagsüber besetzt ist"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Was besser wegbleibt",
+      "body": "Preise auf der Tafel veralten schnell und lassen sich nicht mit einem Klick ändern. Dasselbe gilt für Sätze wie „Nur noch drei Wohnungen“. Beides gehört auf die Projektseite. Auch Logos aller beteiligten Firmen machen eine Tafel unruhig, dafür ist das Pflichtschild oder eine eigene Firmenleiste da.\n\nWird eine Visualisierung gezeigt, sollte sie dem genehmigten Entwurf entsprechen. Ein Baum, den es nie geben wird, führt später zu unangenehmen Gesprächen."
+    },
+    {
+      "type": "checklist",
+      "heading": "Vor dem Druck",
+      "items": [
+        "Pflichtangaben mit der Baugenehmigung abgeglichen",
+        "Standort mit Bauleitung und Kranplan abgestimmt",
+        "Genehmigungspflicht der Werbeanlage bei der Gemeinde erfragt",
+        "QR-Code in Originalgröße aus der geplanten Entfernung getestet",
+        "Zielseite ist online und mobil lesbar",
+        "Befestigung und Windlast durch den Hersteller bestätigt"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Der QR-Code braucht einen Standplatz",
+      "body": "An einer Straße ohne Gehweg scannt niemand. Setzen Sie den Code an den Zugang, die Haltestelle oder den Musterraum. Wie Sie auswerten, welche Stelle funktioniert, beschreibt der Beitrag zum [digitalen Bauzaun](/blog/digitaler-bauzaun-qr-marketing)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Muss jedes Bauvorhaben ein Bauschild haben?",
+      "a": "Das hängt vom Bundesland und vom Verfahren ab. In Bayern gilt die Pflicht bei nicht verfahrensfreien Vorhaben. Maßgeblich ist die Bauordnung Ihres Landes."
+    },
+    {
+      "q": "Braucht eine große Werbetafel eine Genehmigung?",
+      "a": "Häufig ja, abhängig von Größe, Standort und örtlicher Satzung. Fragen Sie vor dem Druck bei der Gemeinde nach."
+    }
+  ],
+  "related": [
+    "digitaler-bauzaun-qr-marketing",
+    "projektname-neubau-finden",
+    "vertriebsstart-neubau-checkliste"
+  ],
+  "cta": {
+    "title": "Vom Schild direkt zur freien Wohnung",
+    "text": "QR-Codes je Projekt und Wohnung führen auf die Seite mit aktuellem Status. Wir zeigen Ihnen, wie das aussieht."
+  }
+}
