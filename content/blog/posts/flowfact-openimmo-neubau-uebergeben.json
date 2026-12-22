@@ -1,0 +1,159 @@
+{
+  "slug": "flowfact-openimmo-neubau-uebergeben",
+  "title": "Flowfact und OpenImmo: ein Neubauprojekt sauber übergeben",
+  "seoTitle": "Flowfact und OpenImmo: Neubau übergeben",
+  "description": "Neubauprojekt per OpenImmo nach Flowfact übergeben: Feldliste je Wohnung, Testlauf mit drei Einheiten und typische Fehler bei Status und Nummern.",
+  "date": "2027-02-04",
+  "category": "Technik",
+  "keyword": "flowfact openimmo",
+  "keywords": [
+    "flowfact openimmo import",
+    "openimmo neubauprojekt",
+    "flowfact schnittstelle"
+  ],
+  "image": "flowfact-openimmo-neubau-uebergeben.webp",
+  "imageAlt": "Mehrere Wohnungsdatensätze, die als Kacheln in ein zweites System wandern",
+  "intro": "Für die Übergabe eines Neubauprojekts nach Flowfact wird jede Wohnung ein eigener Datensatz in einer OpenImmo-XML. Entscheidend sind drei Vorarbeiten: ein führendes System festlegen, dauerhafte Wohnungsnummern vergeben und mit drei Einheiten testen, bevor alle übertragen werden.\n\nWelche Importwege in Ihrem Flowfact freigeschaltet sind, hängt von Ihrem Vertrag ab. Das klären Sie mit Flowfact. Wir sind kein Partner des Herstellers und beschreiben hier die Vorbereitung auf Projektseite.",
+  "takeaways": [
+    "Klären Sie zuerst, welches System führt, erst danach die Technik.",
+    "Jede Wohnung braucht eine Nummer, die sich nie ändert.",
+    "Ein Testlauf mit drei Wohnungen zeigt fast alle Fehler."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Welches System führt?",
+      "body": "Zwei Systeme, in denen beide Seiten Preise ändern, laufen auseinander. Legen Sie je Angabe fest, wo sie entsteht. Bewährt ist eine einfache Teilung: Wohnungsdaten und Status werden im Wohnungsfinder gepflegt, Gespräche und Aufgaben im CRM."
+    },
+    {
+      "type": "table",
+      "heading": "Wer pflegt was?",
+      "columns": [
+        "Angabe",
+        "Führendes System",
+        "Richtung"
+      ],
+      "rows": [
+        [
+          "Wohnungsnummer, Zimmer, Fläche",
+          "Wohnungsfinder",
+          "zum CRM"
+        ],
+        [
+          "Preis",
+          "Wohnungsfinder",
+          "zum CRM"
+        ],
+        [
+          "Status frei, reserviert, verkauft",
+          "Wohnungsfinder",
+          "zum CRM"
+        ],
+        [
+          "Anfrage mit Wohnungsnummer",
+          "Wohnungsfinder",
+          "zum CRM"
+        ],
+        [
+          "Telefonnotiz, Aufgabe, Termin",
+          "CRM",
+          "bleibt dort"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Diese Angaben braucht jede Wohnung",
+      "body": "OpenImmo ist für einzelne Immobilien gedacht. Ein Projekt entsteht dadurch, dass alle Einheiten dieselben Projektangaben tragen. Bereiten Sie die Daten vor dem Export als Liste auf."
+    },
+    {
+      "type": "checklist",
+      "heading": "Feldliste je Einheit",
+      "items": [
+        "eindeutige Objektnummer, die auch nach dem Verkauf bestehen bleibt",
+        "Haus, Geschoss und Lage im Geschoss",
+        "Zimmerzahl, Wohnfläche, Balkon oder Terrasse",
+        "Kaufpreis und Preis des Stellplatzes getrennt",
+        "geplanter Bezug",
+        "Angaben zur Energie, soweit ein Energieausweis vorliegt",
+        "Grundriss der Wohnung als eigene Datei",
+        "Projektname und Adresse in immer gleicher Schreibweise"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Testlauf mit drei Wohnungen",
+      "body": "Nehmen Sie eine freie Wohnung, eine reservierte und eine mit Besonderheit, etwa ein Penthouse mit Dachterrasse. Übertragen Sie nur diese drei und vergleichen Sie jede Angabe mit der Preisliste. Danach ändern Sie den Preis der ersten und den Status der zweiten und übertragen noch einmal.\n\nJetzt zeigt sich das Wichtigste: Wurden die vorhandenen Datensätze geändert, oder stehen fünf Wohnungen im System? Doppelte Einträge entstehen, wenn die Objektnummer beim zweiten Export anders lautet."
+    },
+    {
+      "type": "table",
+      "heading": "Fehlerbilder und ihre Ursache",
+      "columns": [
+        "Beobachtung",
+        "Wahrscheinliche Ursache",
+        "Abhilfe"
+      ],
+      "rows": [
+        [
+          "Wohnung doppelt vorhanden",
+          "Objektnummer hat sich geändert",
+          "Nummern einfrieren, Dubletten löschen"
+        ],
+        [
+          "Einheit fehlt",
+          "Pflichtangabe leer",
+          "Prüfliste des Exports lesen, Feld ergänzen"
+        ],
+        [
+          "Grundrisse vertauscht",
+          "Dateinamen ohne Wohnungsnummer",
+          "Dateien nach Nummer benennen"
+        ],
+        [
+          "Reservierte Wohnung erscheint frei",
+          "Status wird im Ziel nicht ausgewertet",
+          "Zuordnung im Zielsystem klären"
+        ],
+        [
+          "Umlaute zerstört",
+          "Datei wurde von Hand bearbeitet",
+          "neu exportieren, nicht im Editor ändern"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "So erzeugen Sie die Datei in flatplan",
+      "body": "Im Dashboard gibt es den Bereich Portal-Export. Eine Vorprüfung zeigt, welche Wohnungen enthalten wären und welche wegen fehlender Pflichtangaben zur Energie herausfallen. Danach entsteht ein Paket zum Herunterladen, der Verlauf hält jeden Export fest. Die Schritte stehen in der [Anleitung zum OpenImmo-Export](/anleitungen/openimmo-export-erstellen).\n\nSollen nur Anfragen übergeben werden, brauchen Sie OpenImmo nicht. Dafür gibt es die [Verbindung mit Flowfact](/integrationen/flowfact) oder den Webhook. Beides prüfen wir vorab an Ihrem Zugang."
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Nach dem Import nicht vergessen",
+      "body": "Legen Sie fest, wer nach jeder Preisänderung neu überträgt und wer am nächsten Morgen kontrolliert. Ohne diese Zuständigkeit ist die beste Schnittstelle nach drei Wochen veraltet."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Muss ich jede Wohnung einzeln übertragen?",
+      "a": "Nein. Eine Datei kann viele Einheiten enthalten. Jede ist darin ein eigener Eintrag mit eigener Nummer."
+    },
+    {
+      "q": "Was passiert mit verkauften Wohnungen?",
+      "a": "Sie bleiben mit geändertem Status im Bestand oder werden im Ziel entfernt. Welche Variante gilt, legen Sie vor dem ersten Export fest."
+    },
+    {
+      "q": "Kommen Besucher aus dem Wohnungsfinder automatisch ins CRM?",
+      "a": "Nur wer eine Anfrage absendet. Reine Besuche werden nicht als Kontakt übertragen."
+    }
+  ],
+  "related": [
+    "openimmo-schnittstelle-erklaert",
+    "crm-integration-neubauvertrieb",
+    "aufteilungsplan-wohnungsnummern"
+  ],
+  "cta": {
+    "title": "Übergabe an Ihrem Projekt prüfen",
+    "text": "Nennen Sie uns Ihr Zielsystem. Wir sehen uns gemeinsam an, welche Felder gebraucht werden und was vorab zu klären ist."
+  }
+}

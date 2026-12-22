@@ -1,0 +1,157 @@
+{
+  "slug": "immobilien-landingpage-neubauprojekt",
+  "title": "Immobilien-Landingpage für ein Neubauprojekt: eine Seite, ein Ziel",
+  "seoTitle": "Immobilien-Landingpage für Neubauprojekte",
+  "description": "Immobilien-Landingpage für Neubau planen: Reihenfolge der Abschnitte, Rechnung zu Klicks und Anfragen, Formularfelder und Startprüfung.",
+  "date": "2027-02-16",
+  "category": "Marketing",
+  "keyword": "immobilien landingpage",
+  "keywords": [
+    "landingpage neubauprojekt",
+    "landingpage immobilien beispiel",
+    "landingpage bauträger"
+  ],
+  "image": "immobilien-landingpage-neubauprojekt.webp",
+  "imageAlt": "Smartphone mit unscharfer Projektseite vor einem Neubau",
+  "intro": "Eine Immobilien-Landingpage ist eine einzelne Seite für Besucher aus einer bestimmten Anzeige, mit genau einem Ziel: Anfrage, Vormerkung oder Terminbuchung. Sie wiederholt das Versprechen der Anzeige, zeigt passende Wohnungen und fragt nur das Nötigste ab.\n\nDie [Projektwebseite](/blog/projektwebseite-neubau) ist etwas anderes. Dort informieren sich Menschen über Wochen, vergleichen Grundrisse und laden Unterlagen. Eine Landingpage begleitet einen einzigen Moment.",
+  "takeaways": [
+    "Eine Landingpage beantwortet eine Anzeige, sie ersetzt keine Projektwebsite.",
+    "Rechnen Sie mit Kosten je qualifizierter Anfrage statt mit Klickpreisen.",
+    "Drei Formularfelder genügen für den ersten Kontakt."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Eine Anzeige, eine Seite",
+      "body": "Wer auf „3-Zimmer-Wohnung mit Garten“ klickt, möchte keine Startseite mit Imagefilm sehen. Bilden Sie kleine Paare aus Anzeige und Seite. Für ein Projekt mit 30 Wohnungen reichen meist zwei oder drei: Familien, Paare ab 55, Kapitalanleger. Die Seiten dürfen sich im Aufbau gleichen, nicht aber in Überschrift, Bild und gezeigten Wohnungen."
+    },
+    {
+      "type": "steps",
+      "heading": "Reihenfolge der Abschnitte",
+      "items": [
+        {
+          "title": "Überschrift",
+          "text": "Wohnungsart, Ort und ein Merkmal. „3 Zimmer mit Garten in Musterstadt“ sagt mehr als ein Projektname."
+        },
+        {
+          "title": "Bild",
+          "text": "Eine Ansicht, die zur Anzeige passt. Auf dem Smartphone muss darunter schon der Knopf zu sehen sein."
+        },
+        {
+          "title": "Eckdaten",
+          "text": "Größe, Preis ab, Bezug, Zahl der freien Wohnungen."
+        },
+        {
+          "title": "Passende Wohnungen",
+          "text": "Zwei bis vier Einheiten mit Grundriss, nicht das ganze Haus."
+        },
+        {
+          "title": "Lage",
+          "text": "Drei Wege mit Minutenangabe, die für diese Zielgruppe zählen."
+        },
+        {
+          "title": "Ansprechperson",
+          "text": "Name, Telefonnummer, Zeiten."
+        },
+        {
+          "title": "Formular",
+          "text": "Kurz und mit einem Satz, was danach geschieht."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Rechnung: Was darf ein Klick kosten?",
+      "intro": "Die Werte sind ein Beispiel. Setzen Sie die Zahlen Ihrer eigenen Kampagne ein, sobald zwei Wochen gemessen wurden.",
+      "columns": [
+        "Schritt",
+        "Seite A",
+        "Seite B"
+      ],
+      "rows": [
+        [
+          "Klicks",
+          "1.000",
+          "1.000"
+        ],
+        [
+          "Kosten je Klick",
+          "1,50 €",
+          "1,50 €"
+        ],
+        [
+          "Anfragen",
+          "20 (2 %)",
+          "35 (3,5 %)"
+        ],
+        [
+          "Davon mit passendem Budget",
+          "8",
+          "9"
+        ],
+        [
+          "Kosten je Anfrage",
+          "75 €",
+          "43 €"
+        ],
+        [
+          "Kosten je passender Anfrage",
+          "188 €",
+          "167 €"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Warum Seite B nur knapp besser ist",
+      "body": "Seite B bringt fast doppelt so viele Anfragen, aber kaum mehr passende. Vielleicht fehlt dort der Preis. Dann melden sich mehr Menschen, und Ihr Team telefoniert länger. Ein „ab“-Preis auf der Seite senkt die Zahl der Anfragen und erhöht oft ihren Wert. Entscheiden Sie anhand der letzten Zeile, nicht anhand der dritten."
+    },
+    {
+      "type": "text",
+      "heading": "Das Formular: drei Felder und ein freies",
+      "body": "Name, E-Mail, Telefon freiwillig, dazu ein Textfeld. Alles andere lässt sich im Gespräch klären. Budget und Finanzierung im ersten Formular schrecken ab. Mit unserem Fragebogen können Sie diese Punkte später über einen eigenen Link abfragen, der 14 Tage gültig ist.\n\nSagen Sie direkt am Knopf, was folgt: „Wir schicken Ihnen das Exposé und rufen innerhalb eines Werktags an.“ Diese Zusage muss dann stimmen."
+    },
+    {
+      "type": "checklist",
+      "heading": "Vor dem Start der Kampagne",
+      "items": [
+        "Überschrift enthält dieselben Worte wie die Anzeige",
+        "Seite auf einem älteren Smartphone im Mobilfunk geöffnet",
+        "Testanfrage abgeschickt und Eingang geprüft",
+        "Bestätigungsmail gelesen, Absender stimmt",
+        "Verfügbare Wohnungen kommen aus der aktuellen Liste",
+        "Kampagnenlink mit [UTM-Angaben](/blog/neubau-kampagnen-utm-tracking) versehen",
+        "Impressum, Datenschutz und Hinweis auf Visualisierungen vorhanden",
+        "Vertretung für das Wochenende eingeteilt"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Was nach dem Verkauf geschieht",
+      "body": "Schalten Sie Anzeigen ab, sobald die gezeigten Wohnungen vergeben sind. Die Seite selbst kann auf ähnliche freie Einheiten oder das nächste Projekt verweisen. Eine leere Seite mit dem Hinweis „nicht gefunden“ ist die schlechteste Lösung, denn der Link kursiert noch in Nachrichten und Lesezeichen."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Muss die Landingpage eine eigene Domain haben?",
+      "a": "Nein. Eine Unterseite der Projektseite genügt. Eine kurze Adresse ist nur wichtig, wenn sie auch gedruckt wird."
+    },
+    {
+      "q": "Navigation zeigen oder weglassen?",
+      "a": "Eine reduzierte Kopfzeile mit Telefonnummer ist ein guter Mittelweg. Impressum und Datenschutz müssen erreichbar bleiben."
+    },
+    {
+      "q": "Wie lange sollte ich zwei Varianten testen?",
+      "a": "Bis beide genügend Anfragen gesammelt haben, um Zufall auszuschließen. Bei wenigen Anfragen im Monat hilft ein ehrliches Gespräch mit drei Interessenten mehr als ein Test."
+    }
+  ],
+  "related": [
+    "projektwebseite-neubau",
+    "google-ads-neubauprojekt",
+    "neubau-kampagnen-utm-tracking"
+  ],
+  "cta": {
+    "title": "Aus der Anzeige direkt zur Wohnung",
+    "text": "Der Wohnungsfinder lässt sich in Ihre Landingpage einbinden. Interessenten sehen sofort, was frei ist."
+  }
+}
