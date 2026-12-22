@@ -1,8 +1,8 @@
 {
   "slug": "immobilienportale-neubau-projektinsertion",
   "title": "Neubauprojekt auf ImmoScout24 und immowelt inserieren: Wann Portale reichen",
-  "seoTitle": "Neubauprojekte auf ImmoScout24 inserieren",
-  "description": "Neubauprojekt inserieren auf ImmoScout24 und immowelt: Stärken und Grenzen der Projektinsertion, Rolle der Projektseite und eine Kombinationsstrategie.",
+  "seoTitle": "Neubauprojekt inserieren: Projekt oder Einzeln?",
+  "description": "Neubauprojekt inserieren: Projekt- oder Einzelinserat je Vertriebsphase, Rechnung zu Kosten je Gespräch und fünf Angaben für die Suchfilter.",
   "date": "2026-05-11",
   "category": "Marketing",
   "keyword": "neubauprojekt inserieren",
@@ -16,7 +16,7 @@
   ],
   "image": "immobilienportale-neubau-projektinsertion.webp",
   "imageAlt": "Schreibtisch mit zwei Monitoren, die abstrakte Raster mit Immobilienfotos zeigen, Büro im Hintergrund unscharf",
-  "intro": "Wer ein Neubauprojekt inserieren will, landet fast automatisch bei den großen Immobilienportalen. ImmoScout24 und immowelt bieten eigene Produkte für Bauträger an, mit Projektseiten, Einzelinseraten und Paketen. Die Reichweite bei aktiv Suchenden ist unbestritten.\n\nTrotzdem zeigt sich in vielen Projekten dasselbe Muster: Die Portale liefern Anfragen, aber oft unspezifische. Interessenten vergleichen Ihr Projekt im Listenformat mit Bestandswohnungen, und das, was Ihr Projekt besonders macht, geht im Raster unter. Gleichzeitig steigen die Kosten mit jeder zusätzlichen Einheit und jeder Laufzeitverlängerung.\n\nDieser Artikel ordnet ein, wie Projektinserate funktionieren, wo ihre Stärken und Grenzen liegen und wie Sie Portale und eigene Projektseite so kombinieren, dass beide ihre Aufgabe erfüllen.",
+  "intro": "Ein Neubauprojekt inserieren Sie auf ImmoScout24 oder immowelt am besten zweistufig: ein Projektinserat für den Überblick und zwei bis vier typische Wohnungen als Einzelinserate, damit sie in den Suchfiltern erscheinen. Alle Inserate führen auf Ihre Projektseite, auf der der aktuelle Stand jeder Wohnung steht.\n\nWer ein Neubauprojekt inserieren will, landet fast automatisch bei den großen Immobilienportalen. ImmoScout24 und immowelt bieten eigene Produkte für Bauträger an, mit Projektseiten, Einzelinseraten und Paketen. Die Reichweite bei aktiv Suchenden ist unbestritten.\n\nTrotzdem zeigt sich in vielen Projekten dasselbe Muster: Die Portale liefern Anfragen, aber oft unspezifische. Interessenten vergleichen Ihr Projekt im Listenformat mit Bestandswohnungen, und das, was Ihr Projekt besonders macht, geht im Raster unter. Gleichzeitig steigen die Kosten mit jeder zusätzlichen Einheit und jeder Laufzeitverlängerung.\n\nDieser Artikel ordnet ein, wie Projektinserate funktionieren, wo ihre Stärken und Grenzen liegen und wie Sie Portale und eigene Projektseite so kombinieren, dass beide ihre Aufgabe erfüllen.",
   "takeaways": [
     "Portale sind stark bei aktiv Suchenden und in der Phase, in der Interessenten konkret vergleichen.",
     "Im Listenformat fehlen Lage im Haus, Ausblick, Projektkontext und ein aktueller Gesamtüberblick.",
@@ -25,6 +25,53 @@
     "Messen Sie Anfragen je Kanal mit Wohnungsnummer, um Portalbudgets sinnvoll zu steuern."
   ],
   "sections": [
+    {
+      "type": "table",
+      "heading": "Projektinserat oder Einzelinserat?",
+      "columns": [
+        "Situation",
+        "Empfehlung",
+        "Grund"
+      ],
+      "rows": [
+        [
+          "Vertriebsstart, viele Wohnungen frei",
+          "Projektinserat plus zwei bis vier typische Einheiten",
+          "zeigt Auswahl ohne Preischaos"
+        ],
+        [
+          "Hälfte verkauft",
+          "Projektinserat plus gezielte Restwohnungen",
+          "Suchfilter greifen je Wohnung"
+        ],
+        [
+          "Letzte drei Einheiten",
+          "nur Einzelinserate",
+          "das Projekt ist nicht mehr das Argument"
+        ],
+        [
+          "Noch kein Preis freigegeben",
+          "Vormerkung auf der eigenen Seite",
+          "Anfragen ohne Preis binden das Team"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Rechnung: Was kostet eine Anfrage über das Portal?",
+      "body": "Teilen Sie die gesamten Kosten des Inserats durch die Anfragen, die zu einem Gespräch geführt haben. Ein Beispiel mit angenommenen Werten: Drei Monate Laufzeit kosten 3.600 €, es kommen 90 Anfragen, 36 davon erreichen Sie und führen ein Gespräch. Eine Anfrage kostet dann 40 €, ein Gespräch 100 €. Erst die zweite Zahl lässt sich mit Suchanzeigen oder Bauschild vergleichen.\n\nFragen Sie das Portal vor der Buchung nach Laufzeit, automatischer Verlängerung und dem Preis je weiterer Einheit. Aktuelle Preise nennen wir hier nicht, weil sie sich ändern und oft einzeln verhandelt werden."
+    },
+    {
+      "type": "list",
+      "heading": "Fünf Angaben, nach denen gefiltert wird",
+      "items": [
+        "Kaufpreis der Wohnung, nicht „auf Anfrage“",
+        "Zimmerzahl und Wohnfläche",
+        "Etage und Balkon oder Garten",
+        "Bezugstermin mit Quartal",
+        "Adresse oder zumindest Stadtteil"
+      ]
+    },
     {
       "type": "text",
       "heading": "Wie Projektinserate auf Immobilienportalen funktionieren",
@@ -232,5 +279,6 @@
   "cta": {
     "title": "Portale als Zubringer, Projektseite als Ziel",
     "text": "Mit flatplan.de erhalten Sie einen Wohnungsfinder mit Live-Status, OpenImmo-Export und Anfragen mit Wohnungsnummer, damit Portalbesucher bei Ihnen ankommen."
-  }
+  },
+  "updated": "2027-03-30"
 }
