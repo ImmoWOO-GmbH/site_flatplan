@@ -2,7 +2,7 @@
   "slug": "wohnungsfinder-anbieter-vergleich",
   "title": "Wohnungsfinder-Anbieter im Vergleich: Kriterien für Bauträger",
   "seoTitle": "Wohnungsfinder-Anbieter im Vergleich: Kriterien",
-  "description": "Wohnungsfinder-Anbieter vergleichen: Agentur, Plattform oder CRM-Modul, Kosten, Statuspflege, Hosting und Schnittstellen. Mit Fragenkatalog zur Auswahl.",
+  "description": "Wohnungsfinder-Anbieter vergleichen: Anbieterarten, Kosten und Statuspflege, dazu Prüflisten für Einbindung und Datenexport und ein Zehn-Minuten-Test.",
   "date": "2026-08-12",
   "category": "Vorverkauf",
   "keyword": "wohnungsfinder anbieter",
@@ -17,6 +17,7 @@
   "imageAlt": "Zwei Personen in einem Besprechungsraum sehen sich große ausgedruckte Gebäuderenderings auf einem Tisch an, Gesichter nicht sichtbar",
   "intro": "Wer Wohnungsfinder-Anbieter vergleicht, stößt schnell auf sehr unterschiedliche Angebote: 3D-Studios, die einen individuellen Finder als Teil eines Visualisierungspakets bauen, Software-Plattformen, die den Finder je Projekt als Dienst bereitstellen, und CRM-Systeme, die eine Wohnungsübersicht als Modul mitbringen. Auf den ersten Blick sehen die Ergebnisse ähnlich aus. Im Vertriebsalltag unterscheiden sie sich erheblich.\n\nDieser Artikel hilft Bauträgern, Projektentwicklern und Maklern, die richtigen Kriterien anzulegen. Er erklärt die drei Anbieterarten, die gängigen Kostenmodelle, worauf es bei Datenpflege, Hosting und Schnittstellen ankommt, und endet mit einem Fragenkatalog, den Sie direkt in Ihre Anbieteranfrage übernehmen können.",
   "takeaways": [
+    "Testen Sie Einbindung und Datenexport vor der Unterschrift mit drei Wohnungen, nicht erst beim Wechsel.",
     "Es gibt drei Anbieterarten: Agentur bzw. 3D-Studio, Software-Plattform je Projekt und CRM-Modul. Jede hat ihre eigene Stärke.",
     "Vergleichen Sie Kosten über die gesamte Vermarktungsdauer, inklusive Bildmaterial, Pflege, Hosting und Änderungen.",
     "Das wichtigste Alltagskriterium ist die Statuspflege: Wer ändert den Status, wie schnell, und gilt er überall gleichzeitig?",
@@ -195,6 +196,61 @@
       ]
     },
     {
+      "type": "table",
+      "heading": "Prüfliste Einbindung: Fragen und gute Antworten",
+      "intro": "Bitten Sie jeden Anbieter um schriftliche Antworten auf dieselben Fragen. Die rechte Spalte zeigt, woran Sie eine belastbare Antwort erkennen.",
+      "columns": [
+        "Frage",
+        "Gute Antwort",
+        "Warnzeichen"
+      ],
+      "rows": [
+        [
+          "Wie kommt der Finder auf unsere Website?",
+          "per iframe oder eigene Domain, mit Anleitung",
+          "nur über die Agentur möglich"
+        ],
+        [
+          "Funktioniert er auf dem Smartphone im iframe?",
+          "Testlink zum Ausprobieren",
+          "Screenshot statt Link"
+        ],
+        [
+          "Welche Drittanbieter werden geladen?",
+          "vollständige Liste",
+          "„nur das Übliche“"
+        ],
+        [
+          "Was sieht der Besucher bei einer Störung?",
+          "feste Seite mit Kontaktdaten",
+          "keine Angabe"
+        ],
+        [
+          "Wer ändert Texte und Preise?",
+          "Ihr Team im Dashboard",
+          "Änderung per Ticket"
+        ]
+      ]
+    },
+    {
+      "type": "checklist",
+      "heading": "Prüfliste Datenexport: vor der Unterschrift testen",
+      "items": [
+        "Wohnungsliste mit Nummer, Fläche, Preis und Status als CSV oder Excel heruntergeladen",
+        "Anfragen mit Datum, Wohnung und Herkunft exportiert",
+        "Datei in der Tabellenkalkulation geöffnet, Umlaute und Beträge stimmen",
+        "OpenImmo-Datei erzeugt, sofern Portale beliefert werden",
+        "Nutzungsrechte an Renderings, Grundrissen und 3D-Modell schriftlich geklärt",
+        "Frist genannt, wie lange Daten nach Vertragsende abrufbar sind",
+        "Löschung personenbezogener Daten nach Vertragsende zugesagt"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Der Zehn-Minuten-Test",
+      "body": "Lassen Sie sich einen Testzugang mit drei Wohnungen geben. Setzen Sie eine auf reserviert, ändern Sie bei der zweiten den Preis und schicken Sie zur dritten eine Anfrage. Öffnen Sie danach Fassade, Preisliste und Exposé. Überall muss derselbe Stand stehen. Laden Sie zum Schluss die Wohnungsliste herunter und vergleichen Sie. Wer diesen Test nicht zulässt, hat Ihnen auch eine Antwort gegeben."
+    },
+    {
       "type": "text",
       "heading": "3D-Wohnungsfinder: Bildmaterial und Visualisierung",
       "body": "Ein Wohnungsfinder ist nur so überzeugend wie sein Bildmaterial. Klären Sie früh, wer Fassadenansicht, 3D-Modell, Grundrisse und Rundgänge liefert. Manche Anbieter erstellen alles selbst, andere übernehmen vorhandenes Material, wieder andere arbeiten mit Partnern. Bei flatplan.de kommen 3D-Modelle und Renderings auf Wunsch von der Immowoo Group.\n\nWichtig ist, ob vorhandenes Material verwendet werden kann. Wenn ein Architekturbüro bereits Renderings erstellt hat, sollte der Finder darauf aufsetzen können. Fragen Sie auch nach den Nutzungsrechten am erstellten Material, falls Sie es in Exposés, Anzeigen und am Bauzaun einsetzen wollen."
@@ -301,5 +357,5 @@
     "title": "flatplan.de mit Ihren Kriterien prüfen",
     "text": "Testen Sie die Live-Demo auf dem Smartphone, lassen Sie sich die Statuspflege im Dashboard zeigen und stellen Sie Ihre Fragen aus dem Katalog. Wir beantworten sie konkret für Ihr Projekt."
   },
-  "updated": "2026-12-07"
+  "updated": "2027-01-19"
 }
