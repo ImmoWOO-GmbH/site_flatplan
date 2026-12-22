@@ -88,7 +88,11 @@ export default function PreisePage() {
         crumbs={t.visible}
         title="Kosten für den Wohnungsfinder: einmal Setup, danach eine Lizenz nach Wohneinheiten."
         lead="Bezahlt wird nach Zahl der Wohnungen und Ansichten, nicht nach Klicks oder Anfragen. Modelle, Renderings und bei Bedarf Grundrisse gehören zum Setup, Updates zur Lizenz. Für ein Projekt mit 10 Wohnungen beginnt der Preis bei 6.500 €, Ihr Angebot kalkulieren wir individuell."
-      />
+      >
+        <div style={{ marginTop: "1.5rem", display: "flex", flexWrap: "wrap", gap: "0.75rem" }}>
+          <ButtonLink href="/demo">Demo anfragen</ButtonLink>
+        </div>
+      </PageHead>
 
       <Section labelledBy="tarife-title" tight>
         <h2 id="tarife-title" className="sr-only">
