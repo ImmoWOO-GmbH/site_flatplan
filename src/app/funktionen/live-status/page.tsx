@@ -15,7 +15,7 @@ export const revalidate = 300;
 export const metadata: Metadata = pageMetadata({
   title: "Verfügbarkeit im Neubau: frei, reserviert, verkauft",
   description:
-    "Reservierungsstatus für Neubauprojekte einmal pflegen: Fassade, Etagenplan, Preisliste, Exposé und QR-Seite zeigen denselben Stand. Statt Excel und PDF-Versionen.",
+    "Reservierungsstatus im Neubau einmal pflegen: Fassade, Etagenplan, Preisliste, Exposé und QR-Seite zeigen denselben Stand. Statt Excel und PDF.",
   path: "/funktionen/live-status",
 });
 

@@ -11,7 +11,7 @@ import { CtaSection } from "@/components/site/CtaSection";
 export const metadata: Metadata = pageMetadata({
   title: "Bauträger-Vertriebssoftware im Vergleich: Vesturium und flatplan",
   description:
-    "Sachlicher Vergleich: Vertriebs- und Reservierungssoftware (z. B. Vesturium) und 3D-Wohnungsfinder mit Live-Status (flatplan). Funktionen mit Quelle und Stand, Hinweis zur Ergänzung.",
+    "Vertriebssoftware für Bauträger im Vergleich: Vesturium mit digitaler Reservierung, flatplan als 3D-Wohnungsfinder mit Live-Status. Mit Quelle und Stand.",
   path: "/bautraeger-vertriebssoftware-vergleich",
 });
 

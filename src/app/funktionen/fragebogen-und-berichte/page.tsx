@@ -6,7 +6,7 @@ import { IconChart, IconExpose, IconKey, IconLeads, IconShield, IconQr } from "@
 export const metadata: Metadata = pageMetadata({
   title: "Fragebogen, Vorab-Link und Wochenbericht im Wohnungsfinder",
   description:
-    "Fragebogen per Link an Interessenten, passwortgeschützter Vorab-Link für Entwürfe und automatischer Wochen- und Monatsbericht per Mail: die Links und Berichte im Dashboard.",
+    "Fragebogen per Link an Interessenten, passwortgeschützter Vorab-Link für Entwürfe und automatischer Wochen- und Monatsbericht per Mail.",
   path: "/funktionen/fragebogen-und-berichte",
 });
 

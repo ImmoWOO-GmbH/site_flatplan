@@ -6,7 +6,7 @@ import { IconBuilding, IconCode, IconFacade, IconKey, IconLeads, IconShield } fr
 export const metadata: Metadata = pageMetadata({
   title: "Matterport-3D-Rundgang je Wohnung im Wohnungsfinder",
   description:
-    "Ein Matterport-Rundgang je Wohnung: Link oder Modell-ID eintragen, der Wohnung zuordnen, im Finder erscheint der Knopf 3D-Rundgang. Mit Deep-Link auf die einzelne Wohnung.",
+    "Matterport-Rundgang je Wohnung: Link oder Modell-ID eintragen, zuordnen, und im Finder erscheint der Knopf 3D-Rundgang, auch als Deep-Link.",
   path: "/funktionen/matterport-rundgang",
 });
 

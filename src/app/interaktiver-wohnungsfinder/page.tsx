@@ -3,9 +3,9 @@ import { pageMetadata } from "@/lib/site";
 import { KaufPage } from "@/components/site/KaufPage";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Interaktiver Wohnungsfinder für Bauträger: 3D-Fassade mit Live-Status",
+  title: "Interaktiver Wohnungsfinder für Bauträger mit Live-Status",
   description:
-    "Interaktiver Wohnungsfinder für den Neubau: Wohnungen auf der 3D-Fassade anklicken, Grundriss, Fläche, Preis und Status sehen, anfragen. Funktionen, Ablauf und Demo.",
+    "Wohnungsfinder für den Neubau: auf der 3D-Fassade klicken, Grundriss, Fläche, Preis und Status sehen und anfragen. Funktionen, Ablauf und Demo.",
   path: "/interaktiver-wohnungsfinder",
 });
 

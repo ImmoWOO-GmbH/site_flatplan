@@ -16,7 +16,7 @@ export const revalidate = 300;
 export const metadata: Metadata = pageMetadata({
   title: "Living Configurator: Wohnung im 3D-Modell selbst ausstatten",
   description:
-    "Interessenten wählen Möbel, Boden, Wandfarbe und Küche im 3D-Modell der Wohnung, sehen jeden Aufpreis sofort und senden die Konfiguration als Anfrage an den Vertrieb.",
+    "Interessenten wählen Möbel, Boden, Wandfarbe und Küche im 3D-Modell der Wohnung, sehen jeden Aufpreis und senden die Konfiguration als Anfrage.",
   path: "/funktionen/living-configurator",
 });
 
