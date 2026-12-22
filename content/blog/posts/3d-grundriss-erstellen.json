@@ -2,7 +2,7 @@
   "slug": "3d-grundriss-erstellen",
   "title": "3D-Grundriss erstellen lassen: Ablauf, Daten, Einsatz im Vertrieb",
   "seoTitle": "3D-Grundriss erstellen lassen: Ablauf und Daten",
-  "description": "3D-Grundriss erstellen lassen für den Neubau: welche Varianten es gibt, welche Pläne nötig sind und wie Sie Grundrisse in Exposé und Wohnungsfinder nutzen.",
+  "description": "3D-Grundriss erstellen lassen: welche Vorlagen nötig sind, was den Aufwand bestimmt, Beispiel mit 32 Wohnungen und Freigabe je Wohnungstyp.",
   "date": "2026-07-28",
   "category": "Visualisierung",
   "keyword": "3d grundriss erstellen",
@@ -18,6 +18,7 @@
   "imageAlt": "Fotorealistischer isometrischer 3D-Grundriss einer möblierten Dreizimmerwohnung von oben mit weichen Schatten",
   "intro": "Einen 3D-Grundriss erstellen zu lassen gehört im Neubau inzwischen zum Standard der Vermarktung. Der Grund ist einfach: Vor Baubeginn gibt es nichts zu besichtigen. Käufer müssen sich eine Wohnung vorstellen, die nur als Plan existiert, und ein technischer 2D-Grundriss mit Wandstärken und Maßketten hilft dabei nur begrenzt.\n\nEin 3D-Grundriss zeigt Räume, Proportionen, Möblierbarkeit und Lichtverhältnisse auf einen Blick. Er beantwortet die Fragen, die Käufer sonst im Beratungsgespräch stellen: Passt das Sofa an diese Wand? Wie groß wirkt das Bad wirklich? Wo liegt der Balkon im Verhältnis zur Küche?\n\nDieser Beitrag erklärt die Varianten vom 2D- bis zum isometrischen 3D-Grundriss, die Unterlagen, die ein Visualisierer braucht, den typischen Ablauf mit Abstimmungsrunden und den sinnvollen Einsatz in Exposé, Wohnungsfinder und Verkaufsbüro.",
   "takeaways": [
+    "Bestellen Sie nach Wohnungstypen statt nach Wohnungen und geben Sie jeden Typ einzeln frei.",
     "Ein 3D-Grundriss übersetzt technische Pläne in ein Bild, das Käufer ohne Vorkenntnisse verstehen.",
     "Grundlage sind aktuelle Werk- oder Genehmigungspläne als DWG oder PDF, ergänzt um Ausstattungsangaben.",
     "Möblierung muss maßstäblich sein und darf keine Ausstattung suggerieren, die nicht im Preis enthalten ist.",
@@ -71,6 +72,69 @@
       "type": "text",
       "heading": "Welche Planunterlagen nötig sind, um einen 3D-Grundriss zu erstellen",
       "body": "Die Qualität eines 3D-Grundrisses hängt direkt von den Ausgangsdaten ab. Visualisierer arbeiten am liebsten mit CAD-Daten, weil Wände, Öffnungen und Maße dann exakt übernommen werden können. PDF-Pläne funktionieren ebenfalls, erfordern aber mehr manuelle Arbeit.\n\nDiese Unterlagen sollten Sie bereitstellen:\n\n- **Grundrisse je Geschoss** als DWG, DXF oder PDF im Maßstab, idealerweise Werkplanung oder freigegebene Genehmigungsplanung\n- **Schnitte und Ansichten**, damit Raumhöhen, Fensterbrüstungen und Dachschrägen stimmen\n- **Wohnungsnummern und Flächen** je Einheit, abgestimmt mit der Wohnflächenberechnung\n- **Ausstattungsangaben** aus der Baubeschreibung: Bodenbeläge je Raum, Fliesen, Sanitärobjekte, Fensterfarben, Türen\n- **Himmelsrichtung**, damit Licht und Schatten plausibel gesetzt werden\n- **Wünsche zur Möblierung** und zum Stil, gegebenenfalls Referenzbilder\n\nJe vollständiger das Paket, desto weniger Rückfragen und Korrekturschleifen. Wie Sie Ausstattung verständlich beschreiben, zeigt der Beitrag [Baubeschreibung verständlich machen](/blog/baubeschreibung-verstaendlich).\n\nFehlen bei Bestandsobjekten verwertbare Pläne, liefert [3D Vermessung Deutschland](https://3d-vermessung-deutschland.de/leistungen/gebaeudeaufmass?utm_source=flatplan&utm_medium=referral&utm_campaign=blog-3d-grundriss-erstellen) das Gebäudeaufmaß als Grundlage (Angebot unseres Schwesterunternehmens, Immowoo Group)."
+    },
+    {
+      "type": "table",
+      "heading": "Welche Vorlage wie viel Aufwand auslöst",
+      "intro": "Der Aufwand hängt weniger an der Quadratmeterzahl als an der Qualität der Vorlage und der Zahl unterschiedlicher Wohnungstypen.",
+      "columns": [
+        "Vorlage",
+        "Was damit möglich ist",
+        "Zusätzliche Arbeit"
+      ],
+      "rows": [
+        [
+          "DWG oder IFC, freigegebener Stand",
+          "Modell direkt aufbauen",
+          "gering"
+        ],
+        [
+          "PDF aus dem CAD, maßstäblich",
+          "nachzeichnen mit geprüften Maßen",
+          "mittel"
+        ],
+        [
+          "Eingescannter Plan mit Maßen",
+          "nachzeichnen, Maße von Hand übernehmen",
+          "hoch"
+        ],
+        [
+          "Skizze oder Foto ohne Maße",
+          "nur grobe Darstellung",
+          "Rückfragen, nicht für den Verkauf geeignet"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Rechenbeispiel: 32 Wohnungen, aber nur sechs Grundrisse",
+      "body": "Ein Haus mit 32 Wohnungen klingt nach 32 Aufträgen. Beim Sortieren zeigt sich oft etwas anderes: sechs Grundtypen, davon vier auch gespiegelt, dazu zwei Penthouse-Wohnungen als Einzelstücke. Modelliert werden also acht Grundrisse, die gespiegelten Fassungen entstehen daraus. Bei der Bestellung lohnt sich deshalb eine Liste mit drei Spalten: Wohnungsnummer, Typ, gespiegelt ja oder nein.\n\nAchten Sie auf Abweichungen innerhalb eines Typs. Ein zusätzliches Fenster an der Giebelseite oder ein Schacht an anderer Stelle macht aus zwei gleichen Wohnungen zwei verschiedene."
+    },
+    {
+      "type": "steps",
+      "heading": "Freigabe je Wohnungstyp",
+      "items": [
+        {
+          "title": "Rohfassung ohne Möbel",
+          "text": "Das Planungsbüro prüft Wände, Öffnungen und Flächen. Erst danach wird möbliert."
+        },
+        {
+          "title": "Möblierte Fassung",
+          "text": "Der Vertrieb prüft Raumnamen, Möbelgrößen und ob Laufwege frei bleiben."
+        },
+        {
+          "title": "Gespiegelte Fassung",
+          "text": "Nordpfeil, Türanschläge und Balkonlage werden gesondert kontrolliert."
+        },
+        {
+          "title": "Freigabe mit Datum",
+          "text": "Eine Person gibt den Typ frei. Planstand und Datum kommen in den Dateinamen."
+        },
+        {
+          "title": "Zuordnung",
+          "text": "Jede Wohnungsnummer erhält ihren Typ. Zwei Stichproben je Geschoss genügen als Gegenprobe."
+        }
+      ]
     },
     {
       "type": "callout",
@@ -222,5 +286,6 @@
   "cta": {
     "title": "3D-Grundrisse direkt an der Wohnung",
     "text": "Sehen Sie in der Demo, wie Käufer eine Wohnung auf der Fassade anklicken und Grundriss, 3D-Ansicht und Rundgang an einer Stelle finden."
-  }
+  },
+  "updated": "2027-01-28"
 }
