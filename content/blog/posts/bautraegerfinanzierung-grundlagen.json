@@ -2,7 +2,7 @@
   "slug": "bautraegerfinanzierung-grundlagen",
   "title": "Bauträgerfinanzierung: Eigenkapital, Vorverkauf und was die Bank sehen will",
   "seoTitle": "Bauträgerfinanzierung: Eigenkapital, Vorverkauf, Bank",
-  "description": "Bauträgerfinanzierung erklärt: Bausteine, Eigenkapital, Vorverkaufsquote, Auszahlung nach Baufortschritt und Nachweise, die Banken oft verlangen. Mit Hinweisen.",
+  "description": "Bauträgerfinanzierung erklärt: Bausteine, Rechenbeispiel mit 20 Wohnungen, Wirkung des Vorverkaufs und Mappe für das erste Bankgespräch.",
   "date": "2026-09-21",
   "category": "Finanzierung",
   "keyword": "bauträgerfinanzierung",
@@ -18,6 +18,7 @@
   "imageAlt": "Moderner Besprechungsraum einer Bank mit Blick auf eine Stadt mit Baukränen, leerer Tisch mit Unterlagen",
   "intro": "**Kurz erklärt:** Eine Bauträgerfinanzierung besteht typischerweise aus Eigenkapital, Grundstücks- und Baukredit, oft ergänzt um Nachrangkapital und Bürgschaftslinien. Die Bank zahlt nach Baufortschritt aus und achtet auf einen nachgewiesenen Vorverkauf.\n\nDie Bauträgerfinanzierung ist das Rückgrat jedes Neubauprojekts. Ohne sie gibt es weder Grundstückskauf noch Baubeginn. Gleichzeitig ist sie für viele Beteiligte außerhalb der Finanzabteilung eine Blackbox: Warum verlangt die Bank eine bestimmte Vorverkaufsquote, was zählt als Eigenkapital, und wie hängen Kaufpreisraten der Erwerber mit der Kreditlinie zusammen?\n\nDieser Artikel erklärt die Grundlagen der Projektfinanzierung von Immobilien aus Bauträgersicht: die typischen Bausteine, die Rolle von Eigenkapital und Vorverkauf, die Auszahlung nach Baufortschritt und das laufende Reporting. Ein eigener Abschnitt zeigt, was strukturierte Vertriebsdaten dazu beitragen können.\n\nWichtig vorab: Konditionen und Anforderungen unterscheiden sich stark je nach Bank, Projekt, Region und Marktlage. Die folgenden Ausführungen sind allgemeine Orientierung und keine Finanzierungs- oder Rechtsberatung.",
   "takeaways": [
+    "Stellen Sie Baurechnungen und Käuferraten auf zwei Zeitachsen gegenüber, daraus ergibt sich der Kreditbedarf.",
     "Eine Bauträgerfinanzierung besteht typischerweise aus Eigenkapital, Grundstücks- und Baukredit, oft ergänzt um Nachrangkapital und Bürgschaftslinien.",
     "Eigenkapital und ein nachgewiesener Vorverkauf gehören zu den zentralen Voraussetzungen, die konkrete Höhe ist Verhandlungssache.",
     "Die Bank zahlt nach Baufortschritt aus; Kaufpreisraten der Erwerber nach MaBV fließen meist zur Rückführung des Kredits.",
@@ -72,6 +73,67 @@
           "Kaufpreisraten der Erwerber nach Ratenplan"
         ]
       ]
+    },
+    {
+      "type": "table",
+      "heading": "Rechenbeispiel: Mittelbedarf eines Projekts mit 20 Wohnungen",
+      "intro": "Alle Werte sind angenommen und runden stark. Das Beispiel zeigt den Aufbau der Rechnung und ist keine Aussage über übliche Bankkonditionen.",
+      "columns": [
+        "Position",
+        "Betrag"
+      ],
+      "rows": [
+        [
+          "Grundstück mit Nebenkosten",
+          "2.400.000 €"
+        ],
+        [
+          "Baukosten",
+          "5.200.000 €"
+        ],
+        [
+          "Planung, Gebühren, Vertrieb",
+          "900.000 €"
+        ],
+        [
+          "Finanzierung und Reserve",
+          "500.000 €"
+        ],
+        [
+          "Gesamtkosten",
+          "9.000.000 €"
+        ],
+        [
+          "Geplante Verkaufserlöse",
+          "10.400.000 €"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Wie Vorverkauf den Kreditbedarf verändert",
+      "body": "Angenommen, das Unternehmen bringt 1.800.000 € eigenes Geld ein, also 20 Prozent der Kosten. Dann fehlen 7.200.000 €. Sind acht der 20 Wohnungen für zusammen 4.160.000 € beurkundet, fließen die Raten dieser Käufer mit dem Baufortschritt in das Projekt. Der Kredit wird dadurch später und in kleinerer Höhe gebraucht.\n\nWichtig ist das Wort „mit dem Baufortschritt“. Die Käufer zahlen nicht am Tag der Beurkundung. Welche Rate wann verlangt werden darf, regelt die Makler- und Bauträgerverordnung, erklärt im Beitrag zum [MaBV-Ratenplan](/blog/mabv-ratenplan-erklaert). Für die Liquiditätsplanung stellen Sie deshalb zwei Zeitachsen nebeneinander: Rechnungen der Baufirmen und Raten der Käufer. Dort, wo die erste vorausläuft, entsteht der Kreditbedarf."
+    },
+    {
+      "type": "checklist",
+      "heading": "Mappe für das erste Bankgespräch",
+      "items": [
+        "Projektbeschreibung auf zwei Seiten mit Lageplan",
+        "Grundstück: Kaufvertrag, Option oder Grundbuchauszug",
+        "Stand der Baugenehmigung",
+        "Kostenaufstellung nach Gruppen mit Angebotsstand",
+        "Flächen- und Preisliste je Wohnung",
+        "Zeitplan mit Baubeginn, Bauabschnitten und Übergabe",
+        "Liquiditätsplan je Monat",
+        "bisherige Projekte mit Eckdaten",
+        "Vertriebsstand: Vormerkungen, Reservierungen und Beurkundungen getrennt ausgewiesen"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "info",
+      "title": "Drei Rechnungen statt einer",
+      "body": "Rechnen Sie das Projekt zusätzlich mit sechs Monaten späterem Verkauf und mit fünf Prozent höheren Baukosten. Im Beispiel kosten fünf Prozent mehr Baukosten 260.000 € und verringern den geplanten Überschuss von 1.400.000 € auf 1.140.000 €. Banken stellen diese Frage ohnehin."
     },
     {
       "type": "text",
@@ -237,5 +299,5 @@
     "title": "Verkaufsstand jederzeit nachweisen",
     "text": "Mit zentralem Live-Status, Export als CSV oder Excel und Änderungsprotokoll unterstützt flatplan.de Ihr Reporting gegenüber Bank und Geschäftsführung."
   },
-  "updated": "2026-12-07"
+  "updated": "2027-03-25"
 }
