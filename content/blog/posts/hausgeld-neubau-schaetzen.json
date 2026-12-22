@@ -1,0 +1,141 @@
+{
+  "slug": "hausgeld-neubau-schaetzen",
+  "title": "Hausgeld im Neubau: so nennen Sie Käufern eine ehrliche Zahl",
+  "seoTitle": "Hausgeld im Neubau schätzen und erklären",
+  "description": "Hausgeld im Neubau: wie Sie ohne Abrechnung einen Schätzwert bilden, was darin steckt und wie Sie ihn im Exposé richtig bezeichnen.",
+  "date": "2027-04-08",
+  "category": "Vertrieb",
+  "keyword": "hausgeld neubau",
+  "keywords": [
+    "hausgeld neubau schätzen",
+    "hausgeld eigentumswohnung neubau",
+    "wirtschaftsplan neubau"
+  ],
+  "image": "hausgeld-neubau-schaetzen.webp",
+  "imageAlt": "Gepflegtes Treppenhaus mit Aufzugstür in einem Neubau",
+  "intro": "Das Hausgeld im Neubau lässt sich vor dem Bezug nur schätzen. Grundlage ist ein erster Wirtschaftsplan, den die Verwaltung aus Angeboten und Erfahrungswerten aufstellt. Nennen Sie Käufern diese Zahl mit Datum, mit ihren Bestandteilen und mit dem Wort „voraussichtlich“.",
+  "takeaways": [
+    "Ohne Abrechnung bleibt das Hausgeld eine Schätzung und muss auch so heißen.",
+    "Bilden Sie die Zahl aus Einzelposten, nicht aus einem Pauschalwert je Quadratmeter.",
+    "Sagen Sie dazu, was Käufer zusätzlich selbst bezahlen."
+  ],
+  "sections": [
+    {
+      "type": "text",
+      "heading": "Woher die Zahl kommt",
+      "body": "Nach [§ 28 des Wohnungseigentumsgesetzes](https://www.gesetze-im-internet.de/woeigg/__28.html) stellt der Verwalter für jedes Kalenderjahr einen Wirtschaftsplan auf, die Eigentümer beschließen über die Vorschüsse. Verteilt werden die Kosten nach [§ 16 Absatz 2](https://www.gesetze-im-internet.de/woeigg/__16.html) grundsätzlich nach Miteigentumsanteilen, abweichende Beschlüsse sind möglich (beide abgerufen am 22.12.2026).\n\nBeim Neubau fehlt die Abrechnung des Vorjahres. Bitten Sie die vorgesehene Verwaltung deshalb früh um einen Entwurf. Dafür braucht sie Pläne, Zahl der Einheiten, Angaben zu Aufzug, Tiefgarage, Heizung und Grünflächen."
+    },
+    {
+      "type": "table",
+      "heading": "Beispielplan für ein Haus mit 24 Wohnungen",
+      "intro": "Alle Beträge sind angenommen und zeigen nur den Rechenweg.",
+      "columns": [
+        "Posten",
+        "Jahr",
+        "Anteil für 64 von 1.000"
+      ],
+      "rows": [
+        [
+          "Versicherungen",
+          "9.000 €",
+          "576,00 €"
+        ],
+        [
+          "Aufzug mit Wartung",
+          "5.500 €",
+          "352,00 €"
+        ],
+        [
+          "Reinigung, Hausmeister, Winterdienst",
+          "14.500 €",
+          "928,00 €"
+        ],
+        [
+          "Allgemeinstrom, Wasser, Müll",
+          "12.000 €",
+          "768,00 €"
+        ],
+        [
+          "Verwaltung",
+          "9.000 €",
+          "576,00 €"
+        ],
+        [
+          "Erhaltungsrücklage",
+          "10.000 €",
+          "640,00 €"
+        ],
+        [
+          "Summe",
+          "60.000 €",
+          "3.840,00 €"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Vom Jahr zum Monat",
+      "body": "Für diese Wohnung ergeben sich 3.840 ÷ 12 = 320 € im Monat. Heizkosten sind im Beispiel nicht enthalten, weil sie nach Verbrauch abgerechnet werden und vom ersten Winter abhängen. Genau solche Lücken müssen im Exposé stehen. Eine niedrige Zahl ohne Erklärung führt später zu einem verärgerten Käufer."
+    },
+    {
+      "type": "list",
+      "heading": "Was Käufer zusätzlich einplanen müssen",
+      "items": [
+        "Strom in der Wohnung und Internet",
+        "Grundsteuer, die jeder Eigentümer selbst zahlt",
+        "Heizung und Warmwasser, wenn sie nicht im Hausgeld enthalten sind",
+        "eigene Hausrat- und Haftpflichtversicherung",
+        "Reparaturen am Sondereigentum",
+        "Stellplatzkosten, falls getrennt abgerechnet"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "So steht es richtig im Exposé",
+      "body": "„Voraussichtliches Hausgeld: 320 € monatlich, davon rund 53 € Erhaltungsrücklage. Schätzung der vorgesehenen Verwaltung, Stand April 2027, ohne Heizung und Warmwasser. Die Eigentümergemeinschaft beschließt den endgültigen Wirtschaftsplan.“\n\nMit diesem Absatz kann eine Bank rechnen, und ein Käufer versteht ihn. Schreiben Sie dagegen „Hausgeld: gering“, fragt garantiert jemand nach."
+    },
+    {
+      "type": "checklist",
+      "heading": "Vor der Veröffentlichung prüfen",
+      "items": [
+        "Entwurf der Verwaltung mit Datum liegt vor",
+        "Miteigentumsanteile stimmen mit der Teilungserklärung überein",
+        "Aufzug, Tiefgarage und Technik sind berücksichtigt",
+        "Rücklage getrennt ausgewiesen",
+        "Heizkosten klar ein- oder ausgeschlossen",
+        "dieselbe Zahl in Exposé, Preisliste und Portal",
+        "Rechenweg für Rückfragen abgelegt"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Die Frage nach dem Vergleich",
+      "body": "Interessenten vergleichen gern mit ihrer jetzigen Wohnung. Ein Altbau ohne Aufzug kann ein niedrigeres Hausgeld haben, dafür stehen dort womöglich größere Reparaturen an. Ein Neubau mit Lüftung, Tiefgarage und Aufzug hat mehr zu warten. Erklären Sie diese Punkte ruhig und vermeiden Sie Versprechen, wie sich die Kosten entwickeln. Das weiß niemand.\n\nKapitalanleger stellen eine zweite Frage: Welcher Teil lässt sich auf Mieter umlegen? Weisen Sie die Posten getrennt aus und verweisen Sie für die Einordnung auf die Beratung. Mehr zu dieser Zielgruppe steht unter [Kapitalanleger ansprechen](/blog/kapitalanleger-neubau-ansprechen)."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Rücklage im Neubau nicht kleinreden",
+      "body": "„Da ist doch alles neu“ ist kein Grund, auf eine Rücklage zu verzichten. Aufzug, Heizung und Dach altern ab dem ersten Tag. Wie viel zurückgelegt wird, beschließen die Eigentümer."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Ab wann zahlen Käufer Hausgeld?",
+      "a": "Das hängt vom Vertrag und vom Übergang von Besitz und Lasten ab. In der Praxis ist häufig die Übergabe der Wohnung maßgeblich. Der genaue Zeitpunkt gehört in das Gespräch mit dem Notariat."
+    },
+    {
+      "q": "Wer zahlt für unverkaufte Wohnungen?",
+      "a": "Das trägt grundsätzlich, wer Eigentümer dieser Wohnungen ist, also meist der Bauträger. Planen Sie die Beträge in der Restvermarktung ein."
+    }
+  ],
+  "related": [
+    "teilungserklaerung-neubau-vertrieb",
+    "wohnflaeche-balkon-neubau",
+    "finanzierungsbestaetigung-kaeufer-neubau"
+  ],
+  "cta": {
+    "title": "Antworten dort, wo gefragt wird",
+    "text": "Flächen, Preise und Unterlagen stehen an jeder Wohnung. Sehen Sie in der Demo, wie Käufer sich vor dem ersten Anruf informieren."
+  }
+}

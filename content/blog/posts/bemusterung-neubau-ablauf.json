@@ -1,0 +1,147 @@
+{
+  "slug": "bemusterung-neubau-ablauf",
+  "title": "Bemusterung im Neubau: Ablauf, Fristen und Protokoll",
+  "seoTitle": "Bemusterung im Neubau: Ablauf und Protokoll",
+  "description": "Bemusterung im Neubau organisieren: Terminplan rückwärts vom Einbau, Auswahl je Gewerk, Protokoll und Regeln für späte Änderungen.",
+  "date": "2027-01-26",
+  "category": "Vertrieb",
+  "keyword": "bemusterung neubau",
+  "keywords": [
+    "bemusterung eigentumswohnung",
+    "bemusterungstermin",
+    "bemusterungsprotokoll"
+  ],
+  "image": "bemusterung-neubau-ablauf.webp",
+  "imageAlt": "Fliesen, Parkettmuster und Armaturen auf einem Tisch",
+  "intro": "Bei der Bemusterung wählen Käufer die Oberflächen und Gegenstände ihrer Wohnung aus einem festgelegten Rahmen: Böden, Fliesen, Türen, Sanitär, Schalter. Damit der Bau nicht wartet, legen Sie den letzten Auswahltag je Gewerk vom Einbautermin aus rückwärts fest.\n\nWünsche außerhalb des Rahmens, etwa eine versetzte Wand, sind ein eigenes Thema. Wie Sie damit umgehen, steht unter [Sonderwünsche im Neubau](/blog/sonderwuensche-neubau).",
+  "takeaways": [
+    "Bemusterung heißt Auswahl aus festgelegten Varianten, Sonderwünsche gehen darüber hinaus.",
+    "Der letzte Termin ergibt sich aus Einbau, Lieferzeit und Puffer.",
+    "Jede Auswahl braucht ein Protokoll mit Preisfolge und Unterschrift."
+  ],
+  "sections": [
+    {
+      "type": "table",
+      "heading": "Rückwärts gerechnet: ein Terminbeispiel",
+      "intro": "Die Lieferzeiten sind angenommene Werte. Setzen Sie die Angaben Ihrer Betriebe ein. Die Rechnung bleibt gleich: Einbau minus Lieferzeit minus Puffer.",
+      "columns": [
+        "Gewerk",
+        "Einbau ab",
+        "Lieferzeit",
+        "Puffer",
+        "Auswahl spätestens"
+      ],
+      "rows": [
+        [
+          "Sanitärobjekte",
+          "1. September",
+          "6 Wochen",
+          "3 Wochen",
+          "30. Juni"
+        ],
+        [
+          "Fliesen",
+          "15. September",
+          "4 Wochen",
+          "3 Wochen",
+          "28. Juli"
+        ],
+        [
+          "Bodenbelag",
+          "20. Oktober",
+          "5 Wochen",
+          "2 Wochen",
+          "1. September"
+        ],
+        [
+          "Innentüren",
+          "3. November",
+          "8 Wochen",
+          "2 Wochen",
+          "25. August"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Was gehört in die Auswahl?",
+      "body": "Weniger Varianten machen Käufer nicht unzufriedener, aber den Ablauf ruhiger. Drei Linien je Gewerk genügen meist: eine im Kaufpreis enthaltene, eine zweite im selben Preis mit anderer Farbwelt und eine gehobene mit Aufpreis. Legen Sie jede Linie als echtes Muster hin. Farben auf dem Bildschirm sehen je nach Gerät anders aus.\n\nStimmen Sie die Linien mit der Baubeschreibung ab. Steht dort ein bestimmter Standard, muss er in der Auswahl enthalten sein, ohne Aufpreis. Wie Sie die Beschreibung verständlich formulieren, zeigt der Beitrag zur [Baubeschreibung](/blog/baubeschreibung-verstaendlich)."
+    },
+    {
+      "type": "steps",
+      "heading": "So läuft der Termin ab",
+      "items": [
+        {
+          "title": "Einladung",
+          "text": "Drei Wochen vorher mit Terminvorschlägen, Dauer und der Liste der Gewerke. Grundriss und Preisliste der Aufpreise liegen bei."
+        },
+        {
+          "title": "Vorbereitung",
+          "text": "Der Käufer erhält einen Bogen mit Räumen und Gewerken und kann Favoriten ankreuzen."
+        },
+        {
+          "title": "Auswahl",
+          "text": "Raum für Raum statt Gewerk für Gewerk. So passen Boden, Fliese und Tür zusammen."
+        },
+        {
+          "title": "Aufpreise",
+          "text": "Jede Abweichung vom Standard wird sofort mit Betrag notiert, nicht nachgereicht."
+        },
+        {
+          "title": "Protokoll",
+          "text": "Beide Seiten unterschreiben, der Käufer nimmt eine Kopie mit."
+        },
+        {
+          "title": "Weitergabe",
+          "text": "Die Bauleitung bekommt eine Fassung ohne persönliche Angaben, nur mit Wohnungsnummer."
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "heading": "Das steht im Bemusterungsprotokoll",
+      "items": [
+        "Projekt, Haus, Wohnungsnummer und Datum",
+        "je Raum: Produkt, Farbe, Format, Verlegerichtung",
+        "Aufpreis oder Gutschrift je Position und in Summe",
+        "offene Punkte mit Frist und verantwortlicher Person",
+        "Hinweis, ab wann Änderungen nicht mehr möglich sind",
+        "Anlagen: Grundriss mit eingetragenen Schaltern und Steckdosen",
+        "Unterschriften"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Wenn sich jemand nicht entscheidet",
+      "body": "Schreiben Sie schon in die Einladung, was nach Ablauf der Frist gilt. Üblich ist, dass dann die Standardausstattung eingebaut wird. Ob das im Einzelfall trägt, hängt vom Kaufvertrag ab. Lassen Sie die Regel deshalb vor dem Verkaufsstart vom Notariat oder einer Anwältin prüfen.\n\nEine Erinnerung zehn Tage vor Fristende verhindert die meisten Fälle. Nennen Sie darin das Gewerk und das Datum, nicht nur „bitte melden“."
+    },
+    {
+      "type": "text",
+      "heading": "Späte Käufer einplanen",
+      "body": "Wohnungen werden bis kurz vor der Fertigstellung verkauft. Halten Sie je Einheit fest, welche Gewerke bereits bestellt sind. Im Verkaufsgespräch können Sie dann ehrlich sagen: Boden und Türen sind noch wählbar, das Bad ist entschieden. Für manche Käufer ist das sogar angenehmer, weil weniger offenbleibt."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Wer führt die Bemusterung durch?",
+      "a": "Je nach Unternehmen der Vertrieb, die Bauleitung oder ein Ausstattungshaus. Wichtig ist eine Person, bei der alle Protokolle zusammenlaufen."
+    },
+    {
+      "q": "Wie viel Zeit sollte man einplanen?",
+      "a": "Für eine Drei-Zimmer-Wohnung sind zwei Stunden ein sinnvoller Ansatz. Mit vorab ausgefülltem Bogen geht es schneller."
+    },
+    {
+      "q": "Können Käufer eigene Materialien mitbringen?",
+      "a": "Das klären Sie einheitlich für alle. Bei Eigenmaterial stellen sich Fragen zu Lieferung, Lagerung und Gewährleistung, die schriftlich geregelt werden sollten."
+    }
+  ],
+  "related": [
+    "sonderwuensche-neubau",
+    "baubeschreibung-verstaendlich",
+    "uebergabeprotokoll-neubauwohnung-vorbereiten"
+  ],
+  "cta": {
+    "title": "Interessenten früh ein Bild geben",
+    "text": "Im Wohnungsfinder sehen Käufer ihre Wohnung mit Grundriss und Lage, bevor es an Fliesen und Böden geht."
+  }
+}

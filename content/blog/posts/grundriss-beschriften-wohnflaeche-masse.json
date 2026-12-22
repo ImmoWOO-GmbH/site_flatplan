@@ -1,0 +1,184 @@
+{
+  "slug": "grundriss-beschriften-wohnflaeche-masse",
+  "title": "Grundriss beschriften: Raumnamen, Flächen und Maße für den Verkauf",
+  "seoTitle": "Grundriss beschriften: Räume, Flächen, Maße",
+  "description": "Grundriss beschriften für Exposé und Website: welche Angaben hineingehören, Abkürzungen im Überblick, Flächenprobe und Prüfliste.",
+  "date": "2027-02-23",
+  "category": "Visualisierung",
+  "keyword": "grundriss beschriften",
+  "keywords": [
+    "grundriss beschriftung abkürzungen",
+    "grundriss bemaßung exposé",
+    "grundriss raumbezeichnung"
+  ],
+  "image": "grundriss-beschriften-wohnflaeche-masse.webp",
+  "imageAlt": "Reduzierter Wohnungsgrundriss als weißes Modell ohne Beschriftung",
+  "intro": "Ein Grundriss für den Verkauf braucht je Raum einen Namen und die Fläche, dazu die Gesamtwohnfläche, den Nordpfeil, die Wohnungsnummer und die Lage im Geschoss. Ausführungsmaße, Achsen und Schichtaufbauten lassen Sie weg.\n\nVorlage ist fast immer der Plan aus dem Architekturbüro. Er ist für Handwerker gezeichnet und enthält deshalb viel, was Käufer verwirrt. Beschriften heißt hier vor allem auswählen.",
+  "takeaways": [
+    "Zeigen Sie im Verkaufsgrundriss Raumnamen, Flächen und wenige Hauptmaße, keine Ausführungsdetails.",
+    "Die Summe der Räume muss mit der Fläche in der Preisliste übereinstimmen.",
+    "Abkürzungen gehören in eine Legende oder werden ausgeschrieben."
+  ],
+  "sections": [
+    {
+      "type": "table",
+      "heading": "Was bleibt, was geht?",
+      "columns": [
+        "Angabe",
+        "Im Verkaufsgrundriss",
+        "Grund"
+      ],
+      "rows": [
+        [
+          "Raumname und Fläche",
+          "ja",
+          "erste Frage jedes Interessenten"
+        ],
+        [
+          "Länge und Breite der Haupträume",
+          "ja, zwei Maße je Raum",
+          "passt mein Bett, passt mein Sofa?"
+        ],
+        [
+          "Lichte Türbreite",
+          "bei barrierefreien Wohnungen",
+          "wichtig für Rollstuhl und Pflege"
+        ],
+        [
+          "Schrägen mit Höhenlinie",
+          "im Dachgeschoss immer",
+          "erklärt die angerechnete Fläche"
+        ],
+        [
+          "Wandaufbau, Achsen, Höhenkoten",
+          "nein",
+          "gehört in die Ausführung"
+        ],
+        [
+          "Möblierung",
+          "ja, zurückhaltend",
+          "zeigt Nutzung und Maßstab"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Raumnamen, die jeder versteht",
+      "body": "„Zimmer 1“ lässt offen, wofür der Raum gedacht ist. „Kinderzimmer“ schließt aus, dass jemand dort arbeitet. Gut funktioniert die neutrale Mitte: Schlafen, Zimmer, Arbeiten, Kochen und Essen. Benutzen Sie dieselben Begriffe in Preisliste, Exposé und Website. Heißt derselbe Raum einmal Abstellraum und einmal HWR, wird nachgefragt."
+    },
+    {
+      "type": "table",
+      "heading": "Häufige Abkürzungen und ihre Bedeutung",
+      "columns": [
+        "Abkürzung",
+        "Bedeutung",
+        "Besser schreiben"
+      ],
+      "rows": [
+        [
+          "HWR",
+          "Hauswirtschaftsraum",
+          "Hauswirtschaft"
+        ],
+        [
+          "AR oder Abst.",
+          "Abstellraum",
+          "Abstellraum"
+        ],
+        [
+          "Du / Ba",
+          "Dusche, Bad",
+          "Duschbad, Bad"
+        ],
+        [
+          "WM / TR",
+          "Waschmaschine, Trockner",
+          "Symbol mit Legende"
+        ],
+        [
+          "BRH",
+          "Brüstungshöhe",
+          "nur im Detailplan"
+        ],
+        [
+          "WE",
+          "Wohneinheit",
+          "Wohnung"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Die Flächenprobe: drei Minuten Rechnen",
+      "body": "Addieren Sie alle Raumflächen und vergleichen Sie mit der Preisliste. Ein Beispiel: Wohnen und Kochen 31,40 m², Schlafen 14,20 m², Zimmer 11,60 m², Bad 6,30 m², Gäste-WC 2,10 m², Flur 8,40 m², Abstellraum 2,00 m². Das ergibt 76,00 m². Der Balkon misst 9,20 m² und wird hier zu einem Viertel angerechnet, also mit 2,30 m². Zusammen sind es 78,30 m².\n\nStehen in der Preisliste 80,60 m², wurde der Balkon dort zur Hälfte gezählt. Keine der beiden Zahlen muss falsch sein, aber beide dürfen nicht nebeneinander stehen. Wie Balkone gezählt werden, erklärt der Beitrag zur [Wohnfläche mit Balkon](/blog/wohnflaeche-balkon-neubau)."
+    },
+    {
+      "type": "steps",
+      "heading": "Vom Architektenplan zum Verkaufsgrundriss",
+      "items": [
+        {
+          "title": "Datei wählen",
+          "text": "Den freigegebenen Planstand verwenden und dessen Datum notieren."
+        },
+        {
+          "title": "Reduzieren",
+          "text": "Achsen, Schraffuren, Installationen und Höhenangaben ausblenden."
+        },
+        {
+          "title": "Beschriften",
+          "text": "Raumnamen und Flächen in einer Schriftgröße, die auf dem Smartphone lesbar bleibt."
+        },
+        {
+          "title": "Orientieren",
+          "text": "Nordpfeil, Wohnungsnummer und eine kleine Lageskizze im Geschoss ergänzen."
+        },
+        {
+          "title": "Prüfen",
+          "text": "Flächenprobe, Vergleich mit Baubeschreibung und Freigabe durch das Planungsbüro."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Lesbar auf dem Smartphone",
+      "body": "Viele Interessenten sehen den Grundriss zuerst auf einem schmalen Bildschirm. Schrumpft ein A4-Blatt auf sieben Zentimeter Breite, wird aus einer 10-Punkt-Schrift eine mit gut drei Punkt. Testen Sie jede Datei auf dem Telefon. Sind die Flächen nicht lesbar, setzen Sie sie größer und lassen Sie die Maße in der kleinen Fassung weg."
+    },
+    {
+      "type": "checklist",
+      "heading": "Freigabe vor der Veröffentlichung",
+      "items": [
+        "Wohnungsnummer stimmt mit Preisliste und Aufteilungsplan überein",
+        "Raumsumme und Gesamtfläche sind gleich",
+        "Nordpfeil zeigt in die richtige Richtung, auch bei gespiegelten Wohnungen",
+        "Möbel haben übliche Größen",
+        "Hinweis „Möblierung nicht im Kaufpreis enthalten“ steht dabei",
+        "Planstand und Datum sind vermerkt"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Gespiegelte Wohnungen",
+      "body": "Wird ein Grundriss gespiegelt, drehen sich Nordpfeil und Türanschläge nicht von selbst mit. Dieser Fehler fällt oft erst auf, wenn ein Käufer nach der Abendsonne fragt."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Müssen Maße im Exposé stehen?",
+      "a": "Für die Haupträume sind sie sehr hilfreich. Weisen Sie darauf hin, dass sich Maße durch die Ausführung ändern können, und lassen Sie die Formulierung zum Kaufvertrag passen."
+    },
+    {
+      "q": "Reicht ein Foto des Architektenplans?",
+      "a": "Nein. Schrift und Linien werden unleserlich, und der Plan enthält oft interne Angaben. Nutzen Sie die Originaldatei."
+    }
+  ],
+  "related": [
+    "3d-grundriss-erstellen",
+    "wohnflaeche-balkon-neubau",
+    "etagenplan-online-darstellen"
+  ],
+  "cta": {
+    "title": "Grundriss, Fläche und Status zusammen",
+    "text": "Im Wohnungsfinder gehört zu jeder Wohnung ein Grundriss mit denselben Angaben wie in der Preisliste."
+  }
+}

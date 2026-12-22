@@ -1,0 +1,118 @@
+{
+  "slug": "bautraeger-website-aufbau",
+  "title": "Bauträger-Website: Aufbau, der Käufer, Bank und Grundstückseigner überzeugt",
+  "seoTitle": "Bauträger-Website: Aufbau und Seitenplan",
+  "description": "Bauträger-Website aufbauen: Seitenplan für Käufer, Grundstückseigentümer und Banken, Abgrenzung zur Projektseite und Prüfliste vor dem Start.",
+  "date": "2027-01-21",
+  "category": "Marketing",
+  "keyword": "bauträger website",
+  "keywords": [
+    "website für bauträger",
+    "homepage bauträger",
+    "bauträger webseite aufbau"
+  ],
+  "image": "bautraeger-website-aufbau.webp",
+  "imageAlt": "Entwurf einer Unternehmenswebsite auf einem Bildschirm neben Architekturplänen",
+  "intro": "Eine Bauträger-Website braucht mindestens fünf Bereiche: aktuelle Projekte, Referenzen, Unternehmen, Grundstücksankauf und Kontakt. Wer nur Wohnungen zeigt, verschenkt die Hälfte der Besucher, denn auch Grundstückseigentümer, Banken, Gemeinden und Bewerber schauen vorbei.\n\nHier geht es um die Seite des Unternehmens. Wie die Seite eines einzelnen Bauvorhabens aussieht, steht im Beitrag zur [Projektwebseite im Neubau](/blog/projektwebseite-neubau).",
+  "takeaways": [
+    "Eine Bauträger-Website hat vier Zielgruppen, Käufer sind nur eine davon.",
+    "Projekte bekommen eigene Seiten, die Unternehmensseite beweist Verlässlichkeit.",
+    "Abgeschlossene Projekte bleiben online, aber mit klarem Status."
+  ],
+  "sections": [
+    {
+      "type": "table",
+      "heading": "Wer kommt auf die Seite und was sucht er?",
+      "columns": [
+        "Besucher",
+        "Frage",
+        "Seite, die antwortet"
+      ],
+      "rows": [
+        [
+          "Kaufinteressent",
+          "Was ist gerade frei?",
+          "Aktuelle Projekte"
+        ],
+        [
+          "Käufer nach der Reservierung",
+          "Kann ich diesem Unternehmen vertrauen?",
+          "Referenzen, Unternehmen"
+        ],
+        [
+          "Grundstückseigentümer",
+          "Kaufen Sie bei uns, und wie läuft das?",
+          "Grundstücksankauf"
+        ],
+        [
+          "Bank oder Investor",
+          "Was wurde bereits fertiggestellt?",
+          "Referenzen mit Eckdaten"
+        ],
+        [
+          "Handwerksbetrieb, Bewerber",
+          "Mit wem arbeite ich zusammen?",
+          "Unternehmen, Karriere"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Der Seitenplan",
+      "body": "Halten Sie die Navigation klein. Fünf bis sechs Punkte reichen auch für größere Unternehmen.\n\n- **Startseite:** in einem Satz, was Sie wo bauen, darunter die laufenden Projekte.\n- **Projekte:** eine Übersicht mit Ort, Status und Baufortschritt. Jeder Eintrag führt auf die eigene Projektseite.\n- **Referenzen:** fertige Häuser mit Baujahr, Zahl der Einheiten und Ort.\n- **Grundstück anbieten:** was Sie suchen, wie die Prüfung abläuft, wer antwortet.\n- **Unternehmen:** Ansprechpersonen, Arbeitsweise, Partner.\n- **Kontakt:** Telefon, Adresse, Formular. Impressum und Datenschutz von jeder Seite erreichbar."
+    },
+    {
+      "type": "text",
+      "heading": "Unternehmensseite und Projektseite trennen",
+      "body": "Projekte haben ein Ablaufdatum, das Unternehmen nicht. Auf der Unternehmensseite steht das Projekt deshalb als Karte mit wenigen Angaben. Grundrisse, Preise und verfügbare Wohnungen gehören auf die Projektseite. Das spart doppelte Pflege: Ändert sich ein Status, muss er nur an einer Stelle gepflegt werden.\n\nIst das letzte Haus verkauft, wandert die Karte in die Referenzen. Die Adresse der Projektseite sollte erreichbar bleiben, denn sie steht noch in Exposés, auf Schildern und in Zeitungsartikeln."
+    },
+    {
+      "type": "text",
+      "heading": "Referenzen, die mehr zeigen als ein Foto",
+      "body": "Ein Bild der Fassade sagt wenig. Ergänzen Sie nachprüfbare Angaben: Zahl der Wohnungen, Baubeginn, Übergabe, Besonderheit des Grundstücks. Nennen Sie nur, was Sie belegen können, und holen Sie für Namen von Käufern, Architektinnen oder Fotografen die Zustimmung ein. Visualisierungen und Fotos sollten sich nicht vermischen. Bei einem fertigen Gebäude wirkt ein Rendering, als gäbe es das Haus noch nicht."
+    },
+    {
+      "type": "text",
+      "heading": "Die Seite für Grundstückseigentümer",
+      "body": "Dieser Bereich fehlt am häufigsten, obwohl hier das nächste Projekt beginnt. Vier Angaben genügen: gewünschte Lagen, Mindestgröße, Ablauf der Prüfung und eine Person mit Telefonnummer. Sagen Sie auch, was mit den Unterlagen geschieht. Wer ein geerbtes Grundstück anbietet, möchte Diskretion und keine Rundmail."
+    },
+    {
+      "type": "checklist",
+      "heading": "Prüfliste vor dem Start",
+      "items": [
+        "Telefonnummer auf dem Handy antippbar",
+        "laufende Projekte in höchstens zwei Klicks erreichbar",
+        "Formulare fragen nur ab, was für die Antwort nötig ist",
+        "Bilder komprimiert, Seite lädt auch im Mobilfunk zügig",
+        "Schrift und Kontraste für ältere Leser geprüft",
+        "Weiterleitungen von der alten Seite eingerichtet",
+        "eine Person benannt, die monatlich den Projektstatus prüft"
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Der häufigste Fehler nach einem Jahr",
+      "body": "Auf der Startseite steht „Vertriebsstart in Kürze“, obwohl die Wohnungen längst verkauft sind. Verbinden Sie die Übersicht mit einer Quelle, die der Vertrieb ohnehin pflegt, oder tragen Sie sich einen festen Termin im Monat ein."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Reicht für ein kleines Unternehmen eine einzelne Seite?",
+      "a": "Für den Anfang ja, wenn laufendes Projekt, fertige Häuser, Ansprechperson und Impressum darauf stehen. Ab dem zweiten Projekt lohnt sich die Trennung."
+    },
+    {
+      "q": "Eigene Domain je Projekt oder Unterseite?",
+      "a": "Beides funktioniert. Eine eigene Domain lässt sich leicht auf Schilder drucken, eine Unterseite stärkt das Unternehmen. Wichtig ist, dass beide aufeinander verweisen."
+    }
+  ],
+  "related": [
+    "projektwebseite-neubau",
+    "projektentwicklung-vertriebsplanung",
+    "barrierefreiheit-immobilien-website"
+  ],
+  "cta": {
+    "title": "Projekte auf Ihrer Website zeigen",
+    "text": "Der Wohnungsfinder lässt sich in Ihre bestehende Seite einbinden oder unter eigener Domain betreiben. Wir zeigen Ihnen beides."
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "slug": "musterwohnung-einrichten-kosten",
+  "title": "Musterwohnung einrichten: Kosten planen und Nutzen prüfen",
+  "seoTitle": "Musterwohnung einrichten: Kosten und Rechnung",
+  "description": "Musterwohnung einrichten: alle Kostenposten, eine Rechnung je verkaufter Wohnung, Kriterien für die richtige Einheit und Alternativen.",
+  "date": "2027-02-09",
+  "category": "Marketing",
+  "keyword": "musterwohnung einrichten",
+  "keywords": [
+    "musterwohnung kosten",
+    "musterwohnung neubau",
+    "musterwohnung bauträger"
+  ],
+  "image": "musterwohnung-einrichten-kosten.webp",
+  "imageAlt": "Eingerichtetes Wohnzimmer einer Neubauwohnung mit Blick auf den Balkon",
+  "intro": "Die Kosten einer Musterwohnung bestehen aus vier Teilen: Einrichtung, vorgezogener Ausbau, laufender Betrieb und das Kapital, das in der Wohnung gebunden bleibt. Der letzte Punkt wird am häufigsten vergessen und ist oft der größte.\n\nEinen allgemeingültigen Betrag nennen wir nicht, dafür unterscheiden sich Größe und Standard zu stark. Mit der folgenden Rechnung kommen Sie in einer halben Stunde zu Ihrer eigenen Zahl.",
+  "takeaways": [
+    "Zu den Möbeln kommen gebundenes Kapital, Reinigung, Aufsicht und Rückbau.",
+    "Die richtige Einheit ist die, von der es die meisten Grundrisse gibt.",
+    "Bis zur Fertigstellung überbrückt eine virtuelle Musterwohnung die Zeit."
+  ],
+  "sections": [
+    {
+      "type": "table",
+      "heading": "Rechenbeispiel für neun Monate",
+      "intro": "Alle Beträge sind angenommen und dienen nur dazu, den Rechenweg zu zeigen. Tragen Sie Ihre Werte ein.",
+      "columns": [
+        "Posten",
+        "Annahme",
+        "Betrag"
+      ],
+      "rows": [
+        [
+          "Möbel, Leuchten, Textilien",
+          "Kauf für 75 m²",
+          "22.000 €"
+        ],
+        [
+          "Planung und Aufbau",
+          "pauschal",
+          "4.000 €"
+        ],
+        [
+          "Vorgezogener Ausbau",
+          "Mehrkosten der Gewerke",
+          "6.000 €"
+        ],
+        [
+          "Reinigung, Strom, Heizung",
+          "9 × 250 €",
+          "2.250 €"
+        ],
+        [
+          "Gebundenes Kapital",
+          "450.000 € × 4 % × 9/12",
+          "13.500 €"
+        ],
+        [
+          "Restwert der Möbel",
+          "Verkauf an Käufer",
+          "− 8.000 €"
+        ],
+        [
+          "Summe",
+          "",
+          "39.750 €"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Was die Zahl aussagt",
+      "body": "Verteilt auf 30 Wohnungen sind das im Beispiel 1.325 € je Einheit. Jetzt lässt sich die Frage sinnvoll stellen: Verkauft sich das Projekt mit Musterwohnung schneller? Verkürzt sich die Vermarktung um einen Monat und kostet ein Monat Zwischenfinanzierung und Vertrieb mehr als 39.750 €, lohnt sie sich. Ist der Betrag kleiner, reicht eine einfachere Lösung.\n\nDie Rechnung hängt am Projekt. Bei acht Wohnungen in guter Lage fällt sie meist anders aus als bei sechzig Einheiten in einem neuen Quartier."
+    },
+    {
+      "type": "list",
+      "heading": "Welche Wohnung eignet sich?",
+      "items": [
+        "Der Grundriss kommt im Projekt am häufigsten vor.",
+        "Sie liegt nah am Eingang und ist ohne Gang über die Baustelle erreichbar.",
+        "Sie hat eine typische Aussicht, nicht die beste. Sonst enttäuscht jede andere.",
+        "Sie verkauft sich voraussichtlich spät, etwa im Erdgeschoss.",
+        "Ein Bad und eine Küche sind vollständig fertig."
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Einrichten für den Grundriss, nicht für das Magazin",
+      "body": "Zeigen Sie, wie der Raum funktioniert. Ein Esstisch für sechs Personen beweist, dass er passt. Ein kleiner Tisch in einem großen Zimmer wirft Fragen auf. Verwenden Sie Möbel in üblicher Größe und kennzeichnen Sie, was zur Ausstattung gehört und was Dekoration ist. Gerade bei Leuchten, Einbauschränken und Küchen gibt es sonst Streit bei der Übergabe.\n\nLegen Sie die Baubeschreibung aus und markieren Sie am Objekt, was Standard und was Aufpreis ist. Ein kleines neutrales Schild am Parkett genügt."
+    },
+    {
+      "type": "steps",
+      "heading": "Von der Idee bis zum Rückbau",
+      "items": [
+        {
+          "title": "Entscheidung",
+          "text": "Rechnung aufstellen und eine Einheit bestimmen, bevor die Gewerke vergeben sind."
+        },
+        {
+          "title": "Vorziehen",
+          "text": "Mit der Bauleitung klären, welche Arbeiten früher möglich sind und wie Besucher sicher hineinkommen."
+        },
+        {
+          "title": "Einrichten",
+          "text": "Möbel nach Grundriss planen, zwei Wochen vor Eröffnung aufbauen."
+        },
+        {
+          "title": "Betrieb",
+          "text": "Feste Besuchszeiten, Zuständigkeit für Reinigung und Schlüssel, Terminbuchung."
+        },
+        {
+          "title": "Verkauf",
+          "text": "Regel für Möbel und Gebrauchsspuren festhalten, bevor die Wohnung selbst verkauft wird."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "heading": "Musterwohnung, Musterraum oder digital?",
+      "columns": [
+        "Lösung",
+        "Stärke",
+        "Grenze"
+      ],
+      "rows": [
+        [
+          "Eingerichtete Musterwohnung",
+          "Raumgefühl, Material, Licht",
+          "erst spät verfügbar, bindet Kapital"
+        ],
+        [
+          "Musterraum im Verkaufsbüro",
+          "Materialien früh anfassbar",
+          "zeigt keinen echten Grundriss"
+        ],
+        [
+          "Virtuelle Musterwohnung",
+          "ab Planungsstand, für alle Grundrisse",
+          "Material bleibt ein Bild"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Die Zeit davor überbrücken",
+      "body": "Zwischen Vertriebsstart und begehbarer Wohnung liegen oft viele Monate. In dieser Zeit entscheidet das digitale Material. Wie eine [virtuelle Musterwohnung](/blog/virtuelle-musterwohnung) entsteht und wofür sie taugt, haben wir gesondert beschrieben. Wer beides plant, sollte dieselben Möbelmaße und Oberflächen verwenden, damit der Besuch vor Ort nichts anderes zeigt als der Bildschirm."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Kaufen oder mieten?",
+      "a": "Bei wenigen Monaten kann Miete günstiger sein. Vergleichen Sie die gesamte Mietdauer einschließlich Aufbau und Abholung mit Kaufpreis minus Restwert."
+    },
+    {
+      "q": "Darf die Musterwohnung später verkauft werden?",
+      "a": "Ja. Halten Sie Gebrauchsspuren, übernommene Möbel und den Beginn der Gewährleistung im Vertrag fest und lassen Sie die Regelung rechtlich prüfen."
+    },
+    {
+      "q": "Ab wie vielen Wohnungen lohnt es sich?",
+      "a": "Eine feste Grenze gibt es nicht. Teilen Sie die Summe durch die Zahl der Einheiten und vergleichen Sie sie mit den Kosten eines weiteren Vertriebsmonats."
+    }
+  ],
+  "related": [
+    "virtuelle-musterwohnung",
+    "tag-der-offenen-tuer-neubau",
+    "vermarktungsbudget-neubau-planen"
+  ],
+  "cta": {
+    "title": "Wohnungen zeigen, bevor sie gebaut sind",
+    "text": "Mit Grundriss, Rundgang und Status je Einheit sehen Interessenten alle Wohnungen und nicht nur die eingerichtete."
+  }
+}

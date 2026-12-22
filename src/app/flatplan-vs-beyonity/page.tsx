@@ -9,7 +9,7 @@ import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
 
 export const metadata: Metadata = pageMetadata({
-  title: "flatplan und beyonity im Vergleich: Wohnungsfinder, Configurator, Preise",
+  title: "flatplan und beyonity im Vergleich: Funktionen und Preise",
   description:
     "Sachlicher Vergleich zweier Lösungen für den Immobilienvertrieb: Funktionen, Schnittstellen und Preismodell nach Anbieterangaben, mit Quelle und Stand.",
   path: "/flatplan-vs-beyonity",
@@ -43,7 +43,7 @@ export default function Page() {
             "@context": "https://schema.org",
             "@type": "WebPage",
             "@id": `${site.url}/flatplan-vs-beyonity#webpage`,
-            name: "flatplan und beyonity im Vergleich: Wohnungsfinder, Configurator, Preise",
+            name: "flatplan und beyonity im Vergleich: Funktionen und Preise",
             url: `${site.url}/flatplan-vs-beyonity`,
             inLanguage: "de-DE",
             datePublished: "2026-12-18",

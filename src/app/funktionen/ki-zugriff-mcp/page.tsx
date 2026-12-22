@@ -6,7 +6,7 @@ import { IconChart, IconCode, IconKey, IconLeads, IconShield, IconExpose } from 
 export const metadata: Metadata = pageMetadata({
   title: "MCP-Zugriff: flatplan aus Claude und ChatGPT bedienen",
   description:
-    "Der Wohnungsfinder als MCP-Server: Projekte, Wohnungen und Anfragen aus Claude oder ChatGPT lesen und bearbeiten, mit Anmeldung, Rollen, Protokoll und Bestätigung vor kritischen Aktionen.",
+    "Der Wohnungsfinder als MCP-Server: Wohnungen und Anfragen aus Claude oder ChatGPT lesen und bearbeiten, mit Rollen, Protokoll und Bestätigung.",
   path: "/funktionen/ki-zugriff-mcp",
 });
 

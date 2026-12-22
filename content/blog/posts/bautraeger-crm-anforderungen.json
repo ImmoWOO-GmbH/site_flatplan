@@ -1,0 +1,143 @@
+{
+  "slug": "bautraeger-crm-anforderungen",
+  "title": "Bauträger-CRM: Anforderungen, die im Neubau wirklich zählen",
+  "seoTitle": "Bauträger-CRM: Anforderungen und Testfälle",
+  "description": "Bauträger-CRM auswählen: Pflichtenheft mit Muss und Kann, sechs Testfälle für die Vorführung und wann ein CRM gar nicht nötig ist.",
+  "date": "2027-01-14",
+  "category": "Vertrieb",
+  "keyword": "bauträger crm",
+  "keywords": [
+    "crm für bauträger",
+    "crm bauträger software",
+    "crm neubau anforderungen"
+  ],
+  "image": "bautraeger-crm-anforderungen.webp",
+  "imageAlt": "Besprechungstisch mit Gebäudemodell und Laptop in einem Bauträgerbüro",
+  "intro": "Ein CRM für Bauträger muss drei Dinge verbinden: das Projekt, die einzelne Wohnung und die Person, die sich dafür interessiert. Fehlt eine dieser Ebenen, führt der Vertrieb nebenher wieder Tabellen.\n\nViele Systeme stammen aus dem Maklergeschäft. Dort ist ein Objekt ein Auftrag. Im Neubau gehören vierzig Einheiten zusammen, und ein Interessent fragt oft nach drei Wohnungen gleichzeitig. An dieser Stelle trennt sich, was passt und was nur ähnlich aussieht.",
+  "takeaways": [
+    "Ein Bauträger-CRM muss Wohnung, Interessent und Projekt getrennt führen und miteinander verknüpfen.",
+    "Prüfen Sie Systeme mit eigenen Testfällen statt mit der Vorführung des Anbieters.",
+    "Bei einem kleinen Einzelprojekt reicht oft eine Anfragenverwaltung ohne eigenes CRM."
+  ],
+  "sections": [
+    {
+      "type": "table",
+      "heading": "Pflichtenheft: Muss, Soll und Kann",
+      "intro": "Übernehmen Sie die Tabelle und streichen Sie, was für Ihr Unternehmen nicht gilt. Drei bis fünf Muss-Punkte genügen, sonst fällt jedes System durch.",
+      "columns": [
+        "Anforderung",
+        "Einstufung",
+        "Woran Sie es erkennen"
+      ],
+      "rows": [
+        [
+          "Projekt mit Häusern und Einheiten",
+          "Muss",
+          "Eine Einheit gehört sichtbar zu Haus und Projekt"
+        ],
+        [
+          "Ein Kontakt, mehrere Wohnungen",
+          "Muss",
+          "Zweite Anfrage erzeugt keinen zweiten Kontakt"
+        ],
+        [
+          "Status je Einheit",
+          "Muss",
+          "frei, reserviert, verkauft mit Datum und Person"
+        ],
+        [
+          "Rollen und Änderungsprotokoll",
+          "Muss",
+          "Wer hat wann den Preis geändert?"
+        ],
+        [
+          "Herkunft der Anfrage",
+          "Soll",
+          "Portal, Website, Bauzaun getrennt auswertbar"
+        ],
+        [
+          "Datenexport",
+          "Soll",
+          "Kontakte und Einheiten als CSV ohne Hilfe des Anbieters"
+        ],
+        [
+          "Sonderwünsche und Bemusterung",
+          "Kann",
+          "oft besser in der Bauleitung aufgehoben"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Sechs Testfälle für die Vorführung",
+      "body": "Lassen Sie sich keine fertige Demo zeigen. Geben Sie dem Anbieter diese Fälle vorab und schauen Sie zu, wie viele Klicks er braucht.\n\n1. Eine Interessentin fragt nach Wohnung 7 und eine Woche später nach Wohnung 12.\n2. Wohnung 7 wird reserviert, zwei weitere Personen warten darauf.\n3. Der Preis von Wohnung 12 steigt. Wer hatte noch das alte Exposé?\n4. Ein Makler soll nur das Projekt am Stadtpark sehen, sonst nichts.\n5. Die Bank möchte den Verkaufsstand zum Monatsende.\n6. Eine Person verlangt Auskunft und Löschung ihrer Daten.\n\nFall drei und sechs trennen gute von mittelmäßigen Systemen. Beide kommen im Alltag vor, aber selten in Verkaufsgesprächen."
+    },
+    {
+      "type": "checklist",
+      "heading": "Fragen zu Vertrag und Daten",
+      "items": [
+        "Wo stehen die Server, und liegt ein Vertrag zur Auftragsverarbeitung vor?",
+        "Wird nach Nutzern, Projekten oder Einheiten abgerechnet?",
+        "Was geschieht mit den Daten nach der Kündigung?",
+        "Gibt es eine dokumentierte Schnittstelle, und ist sie im Preis enthalten?",
+        "Wer übernimmt vorhandene Kontakte, und wer prüft deren Einwilligungen?"
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Wann Sie kein eigenes CRM brauchen",
+      "body": "Bei einem einzelnen Projekt mit zehn oder zwanzig Wohnungen und zwei Personen im Vertrieb ist ein großes System schnell mehr Pflege als Hilfe. Hier reicht eine Liste der Anfragen, die Wohnung, Kanal und Bearbeitungsstand kennt. In unserem Wohnungsfinder steckt genau das: Anfragen kommen mit Wohnungsnummer an und werden als neu, in Arbeit oder erledigt geführt. Ein CRM ist dafür keine Voraussetzung.\n\nAnders sieht es aus, wenn mehrere Projekte parallel laufen, Kapitalanleger über Jahre betreut werden oder ein Maklerteam bereits in einem System arbeitet. Dann lohnt sich die Anbindung. Welche Daten dabei wohin fließen, erklärt der Beitrag zur [CRM-Anbindung im Neubauvertrieb](/blog/crm-integration-neubauvertrieb)."
+    },
+    {
+      "type": "steps",
+      "heading": "In vier Wochen zur Entscheidung",
+      "items": [
+        {
+          "title": "Woche 1",
+          "text": "Muss-Kriterien festlegen und den heutigen Ablauf einer Anfrage aufschreiben, vom Eingang bis zum Notartermin."
+        },
+        {
+          "title": "Woche 2",
+          "text": "Drei Anbieter mit den sechs Testfällen einladen."
+        },
+        {
+          "title": "Woche 3",
+          "text": "Ein System mit einem echten Projekt und fünf erfundenen Kontakten ausprobieren."
+        },
+        {
+          "title": "Woche 4",
+          "text": "Datenexport testen, Vertrag lesen, entscheiden."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "tone": "tip",
+      "title": "Den Export zuerst testen",
+      "body": "Der einfachste Prüfstein ist die Rückgabe Ihrer Daten. Exportieren Sie schon in der Testphase alle Kontakte. Klappt das nicht ohne Rückfrage, wird es beim Wechsel nicht besser."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Was unterscheidet ein Bauträger-CRM von einer Maklersoftware?",
+      "a": "Im Bauträger-CRM stehen Projekt und Einheiten im Mittelpunkt, in der Maklersoftware das einzelne Objekt mit seinem Auftrag. Viele Maklersysteme bilden Projekte inzwischen ab. Prüfen Sie es an einem Interessenten mit mehreren Wohnungen."
+    },
+    {
+      "q": "Ersetzt ein CRM den Wohnungsfinder?",
+      "a": "Nein. Das CRM ist für Ihr Team, der Wohnungsfinder für die Interessenten. Beide sollten denselben Status zeigen."
+    },
+    {
+      "q": "Wann sollte das System stehen?",
+      "a": "Vor der ersten Werbung. Kontakte, die in der Vormerkphase per Mail eingehen, lassen sich später nur mühsam nachtragen."
+    }
+  ],
+  "related": [
+    "crm-integration-neubauvertrieb",
+    "interessentenverwaltung-neubau",
+    "vertriebskonzept-neubauprojekt"
+  ],
+  "cta": {
+    "title": "Anfragen und Wohnungen an einer Stelle",
+    "text": "Zeigen Sie uns in der Demo, wie Ihr Vertrieb heute arbeitet. Wir klären, ob Sie ein CRM anbinden müssen oder nicht."
+  }
+}
