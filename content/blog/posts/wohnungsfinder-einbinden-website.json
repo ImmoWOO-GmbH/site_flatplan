@@ -2,7 +2,7 @@
   "slug": "wohnungsfinder-einbinden-website",
   "title": "Wohnungsfinder einbinden: iframe, Subdomain oder Link im Vergleich",
   "seoTitle": "Wohnungsfinder einbinden: iframe, Subdomain oder Link",
-  "description": "Wohnungsfinder einbinden: iframe, Subdomain oder Link im Vergleich, mit Folgen für SEO, Ladezeit, Tracking und Datenschutz. Inklusive Anleitung.",
+  "description": "Wohnungsfinder einbinden per iframe, Subdomain oder Link: Unterschiede, Schritte und sieben Tests für die Prüfung nach dem Livegang.",
   "date": "2026-09-23",
   "category": "Technik",
   "keyword": "wohnungsfinder einbinden",
@@ -18,6 +18,7 @@
   "imageAlt": "Arbeitsplatz eines Entwicklers mit Code-Editor und Browservorschau eines Gebäudes in einem dunklen Raum mit Monitorlicht",
   "intro": "Wer einen Wohnungsfinder einbinden möchte, steht vor einer scheinbar technischen Frage, die große Auswirkungen auf Nutzerführung, Auffindbarkeit und Messbarkeit hat: Soll der Wohnungsfinder per iframe direkt in die Projektwebseite eingebettet werden, auf einer eigenen Subdomain laufen oder einfach verlinkt werden? Jede Variante hat Vor- und Nachteile, und die beste Wahl hängt davon ab, wie Ihre Webseite aufgebaut ist und wer sie betreut.\n\nDieser Beitrag vergleicht die drei Einbindungsvarianten, erklärt ihre Auswirkungen auf SEO, mobile Darstellung und Ladezeit, zeigt, wie Tracking über Domaingrenzen funktioniert und was Sie in den Datenschutzhinweisen anpassen sollten. Am Ende finden Sie eine Schritt-für-Schritt-Anleitung für die Umsetzung.\n\nDer Text richtet sich an Bauträger und Vertriebsverantwortliche, die mit ihrer Webagentur eine fundierte Entscheidung treffen möchten. Technische Details sind so erklärt, dass sie auch ohne Entwicklerkenntnisse verständlich sind.",
   "takeaways": [
+    "Nach dem Livegang zeigen sieben kurze Tests, ob Anfrage, Status und Herkunft wirklich ankommen.",
     "Ein iframe bettet den Wohnungsfinder direkt in die bestehende Seite ein; Interessenten bleiben auf Ihrer Domain.",
     "Eine Subdomain wie wohnungen.projektname.de verbindet eigene Adresse mit vollem Funktionsumfang und guter Auffindbarkeit.",
     "Ein einfacher Link ist schnell umgesetzt, erzeugt aber einen spürbaren Bruch in der Nutzerführung.",
@@ -196,6 +197,68 @@
       ]
     },
     {
+      "type": "table",
+      "heading": "Prüfung nach dem Livegang: sieben Tests in 20 Minuten",
+      "intro": "Führen Sie die Tests im privaten Fenster durch, damit keine alte Anmeldung und kein Zwischenspeicher das Ergebnis verfälscht.",
+      "columns": [
+        "Test",
+        "Erwartetes Ergebnis",
+        "Wenn nicht"
+      ],
+      "rows": [
+        [
+          "Seite auf dem Smartphone öffnen",
+          "keine doppelte Scrollleiste",
+          "Höhe des iframes anpassen"
+        ],
+        [
+          "Wohnung antippen",
+          "Details öffnen sich vollständig",
+          "Vollbild-Knopf anbieten"
+        ],
+        [
+          "Testanfrage senden",
+          "Eingang im Dashboard mit Wohnungsnummer",
+          "Pflichtfelder und Domainfreigabe prüfen"
+        ],
+        [
+          "Exposé anfordern",
+          "Bestätigungsmail kommt an",
+          "Spamordner und Absender prüfen"
+        ],
+        [
+          "Status im Dashboard ändern",
+          "neuer Stand nach dem Neuladen sichtbar",
+          "Zwischenspeicher der Website prüfen"
+        ],
+        [
+          "Link mit Kampagnenangabe öffnen",
+          "Herkunft steht an der Testanfrage",
+          "Parameter am iframe weitergeben"
+        ],
+        [
+          "Zurück-Taste drücken",
+          "Besucher bleibt auf Ihrer Seite",
+          "Einbindung mit dem Anbieter klären"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Was Sie Ihrer Webagentur schicken",
+      "body": "Eine kurze, vollständige Nachricht spart Rückfragen. Sie sollte die Adresse des Finders, die Zielseite, die gewünschte Breite, das Startdatum und eine Kontaktperson enthalten. Bitten Sie außerdem darum, dass die Seite keinen Zwischenspeicher für den eingebetteten Bereich verwendet und die Datenschutzhinweise ergänzt werden. Die einzelnen Handgriffe stehen in der [Anleitung zum Einbinden](/anleitungen/wohnungsfinder-einbinden)."
+    },
+    {
+      "type": "list",
+      "heading": "Nach vier Wochen noch einmal hinsehen",
+      "items": [
+        "Kommen Anfragen vom Smartphone in ähnlichem Anteil wie die Besuche?",
+        "Wurde die Projektseite umgebaut und der Finder dabei nach unten geschoben?",
+        "Stimmt die Adresse auf Bauschild, Exposé und Portalinserat noch?",
+        "Sind Testanfragen gelöscht, damit die Auswertung stimmt?"
+      ]
+    },
+    {
       "type": "text",
       "heading": "Welche Variante zu welchem Projekt passt",
       "body": "Für ein Projekt mit bestehender Unternehmenswebseite und einer Unterseite je Bauvorhaben ist der iframe auf dieser Unterseite plus Subdomain für Vollbild und QR-Codes meist die beste Lösung. Für ein großes Quartier mit eigener Projektmarke und eigener Domain kann die Subdomain die Hauptanwendung sein, während die Projektwebseite Geschichte, Lage und Ausstattung erzählt. Für einen schnellen Start oder eine Übergangsphase ist ein Link ausreichend, sollte aber später ersetzt werden.\n\nflatplan.de lässt sich per iframe einbetten oder unter einer eigenen Domain betreiben. Welche Funktionen dabei zur Verfügung stehen, sehen Sie unter [Funktionen](/features). Wie ein Wohnungsfinder grundsätzlich funktioniert, erklärt der Beitrag [Was ist ein interaktiver Wohnungsfinder?](/blog/interaktiver-wohnungsfinder-was-ist-das), und für Bauträger mit mehreren Projekten lohnt ein Blick auf [Bauträger](/branchen/bautraeger)."
@@ -231,5 +294,6 @@
   "cta": {
     "title": "Wohnungsfinder per iframe oder eigener Domain",
     "text": "flatplan.de lässt sich per iframe in Ihre Projektwebseite einbetten oder unter eigener Domain betreiben. Sprechen Sie uns an, welche Variante zu Ihrem Projekt passt."
-  }
+  },
+  "updated": "2027-02-11"
 }
