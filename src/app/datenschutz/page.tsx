@@ -204,9 +204,13 @@ export default function Datenschutz() {
               dienen ausschließlich der technischen und vertrieblichen
               Optimierung der Plattform (Art. 6 Abs. 1 lit. f DSGVO).
             </p>
+            <p>
+              Zur Reichweitenmessung nutzen wir Plausible Analytics auf einem
+              eigenen Server (s.immowoo-group.de).
+            </p>
 
             <p>
-              <em>Stand der Datenschutzerklärung: Juli 2026</em>
+              <em>Stand der Datenschutzerklärung: Dezember 2026</em>
             </p>
           </div>
         </div>
