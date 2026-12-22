@@ -392,7 +392,7 @@ export default function Home() {
             </div>
           </div>
           <div className="card reveal" style={{ padding: "0.5rem 0.5rem 1rem" }}>
-            <div className="table-wrap">
+            <div className="table-wrap" tabIndex={0} role="region" aria-label="Beispiel-Preisliste">
               <table className="unit-table">
                 <caption className="sr-only">Beispiel einer Preisliste mit Live-Status</caption>
                 <thead>

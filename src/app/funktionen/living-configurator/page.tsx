@@ -70,8 +70,8 @@ export default function LivingConfiguratorPage() {
         </h2>
         <UseCase
           title="Die Bemusterungsliste liegt als PDF vor, und jede Rückfrage landet bei Ihnen."
-          href="/blog/bemusterung-neubau-ablauf"
-          linkText="Ratgeber: Ablauf der Bemusterung"
+          href="/blog/sonderwuensche-neubau"
+          linkText="Ratgeber: Sonderwünsche im Neubau"
           shot="ausstattungswahl"
           alt="Ausstattungswahl ohne 3D für eine Wohnung eines Beispielprojekts: Schritte Wohnen/Essen, Bad und Zusammenfassung, Bodenbelag und Innentüren mit Mehrpreisen"
         >
