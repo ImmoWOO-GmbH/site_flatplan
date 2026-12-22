@@ -2,7 +2,7 @@
   "slug": "neubau-restvermarktung",
   "title": "Restvermarktung im Neubau: So verkaufen Sie die letzten Wohnungen",
   "seoTitle": "Restvermarktung im Neubau: die letzten Wohnungen verkaufen",
-  "description": "Restvermarktung im Neubau: warum die letzten Wohnungen liegen bleiben, wie Daten die Ursache zeigen und wie Sie mit Preis und Zielgruppe nachsteuern.",
+  "description": "Restvermarktung im Neubau: Ursachen erkennen, Kosten je Monat Leerstand berechnen und entscheiden, ob Nachlass, Paket oder Geduld sich lohnt.",
   "date": "2026-07-15",
   "category": "Vertrieb",
   "keyword": "restvermarktung neubau",
@@ -18,6 +18,7 @@
   "imageAlt": "Fertiges modernes Mehrfamilienhaus an einem sonnigen Tag, ein Balkon noch leer, die anderen bereits bepflanzt",
   "intro": "Die Restvermarktung im Neubau beginnt oft unbemerkt: Der Vorverkauf lief gut, die Bankquote ist erreicht, das Gebäude wächst, und plötzlich stehen fünf oder sechs Wohnungen seit Monaten auf „frei“. Jede dieser Einheiten bindet Kapital, verursacht laufende Kosten und kann den Projektabschluss verzögern. Gleichzeitig wird das Vertriebsteam häufig schon für das nächste Projekt gebraucht.\n\nDieser Beitrag zeigt, warum gerade die letzten Wohnungen liegen bleiben, wie Sie mit Abruf- und Anfragedaten die Ursache finden und welche Stellschrauben es gibt: Preis, Ausstattung, Zielgruppe, Besichtigung und Kanäle. Zum Schluss finden Sie einen Zeitplan, mit dem sich die Restvermarktung planbar steuern lässt.\n\nDie Hinweise richten sich an Bauträger, Projektentwickler und Vertriebsleiter. Sie sind bewusst praxisnah gehalten und funktionieren unabhängig von der eingesetzten Software.",
   "takeaways": [
+    "Rechnen Sie die Kosten je Monat Leerstand aus, bevor Sie über einen Nachlass sprechen.",
     "Die letzten Einheiten bleiben selten zufällig liegen; meist gibt es eine erkennbare Ursache in Lage, Zuschnitt, Preis oder Darstellung.",
     "Abrufe und Anfragen je Wohnung zeigen, ob ein Sichtbarkeits-, Überzeugungs- oder Preisproblem vorliegt.",
     "Preisanpassungen wirken am besten gezielt je Einheit und mit klarer Begründung, nicht pauschal.",
@@ -99,6 +100,59 @@
       "tone": "tip",
       "title": "Vergleich mit verkauften Einheiten",
       "body": "Stellen Sie jede Restwohnung der ähnlichsten bereits verkauften Einheit gegenüber: Fläche, Etage, Ausrichtung, Freifläche, Preis. Oft wird erst in diesem direkten Vergleich sichtbar, dass der Preisunterschied den Nachteil der Einheit nicht ausgleicht."
+    },
+    {
+      "type": "table",
+      "heading": "Was eine leere Wohnung im Monat kostet",
+      "intro": "Beispiel mit angenommenen Werten: Preis 420.000 €, darauf entfallen 300.000 € Kredit zu 5 Prozent Zinsen.",
+      "columns": [
+        "Posten",
+        "Rechnung",
+        "Je Monat"
+      ],
+      "rows": [
+        [
+          "Zinsen",
+          "300.000 € × 5 % ÷ 12",
+          "1.250 €"
+        ],
+        [
+          "Hausgeld",
+          "laut Wirtschaftsplan",
+          "320 €"
+        ],
+        [
+          "Heizen, Reinigung, Rundgänge",
+          "geschätzt",
+          "130 €"
+        ],
+        [
+          "Werbung für diese Einheit",
+          "geschätzt",
+          "300 €"
+        ],
+        [
+          "Summe",
+          "",
+          "2.000 €"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Nachlass oder Geduld? So rechnen Sie",
+      "body": "Im Beispiel kosten sechs weitere Monate 12.000 €. Das sind knapp 2,9 Prozent des Preises. Ein Nachlass von 8.000 €, der den Verkauf um ein halbes Jahr vorzieht, wäre also günstiger als Abwarten. Ein Nachlass von 25.000 € wäre es nicht.\n\nSetzen Sie Ihre eigenen Zahlen ein und tun Sie es für jede Einheit getrennt. Danach steht die Obergrenze fest, bevor jemand verhandelt. Das schützt vor beidem: vor stolzem Festhalten und vor einem Nachlass aus Ungeduld."
+    },
+    {
+      "type": "checklist",
+      "heading": "Vermieten statt verkaufen? Vorher klären",
+      "items": [
+        "Erlaubt die Finanzierung eine Vermietung?",
+        "Wie ändern sich Preis und Käuferkreis einer vermieteten Wohnung?",
+        "Welche steuerlichen Folgen hat der Wechsel?",
+        "Wer übernimmt Verwaltung und Mietersuche?",
+        "Passt eine Vermietung zu dem, was den anderen Käufern gesagt wurde?"
+      ]
     },
     {
       "type": "text",
@@ -237,5 +291,5 @@
     "title": "Restbestände gezielt sichtbar machen",
     "text": "flatplan.de zeigt Abrufe und Anfragen je Wohnung, informiert Interessenten per Suchagent und Preis-Alarm und hält den Status überall aktuell. So finden auch die letzten Einheiten ihre Käufer."
   },
-  "updated": "2026-12-05"
+  "updated": "2027-04-27"
 }
