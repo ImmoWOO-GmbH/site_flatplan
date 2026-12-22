@@ -1,8 +1,8 @@
 {
   "slug": "grundriss-visualisierung-neubau",
   "title": "Grundriss-Visualisierung im Neubau: vom Plan zur Wohnungsentscheidung",
-  "seoTitle": "Grundriss-Visualisierung im Neubau: 2D, 3D, interaktiv",
-  "description": "Wie Grundriss-Visualisierungen im Neubauvertrieb wirken, welche Form zu welchem Zweck passt und wie Grundrisse je Wohnung mit Status und Preis verknüpft werden.",
+  "seoTitle": "Grundriss visualisieren: 2D, 3D, interaktiv im Neubau",
+  "description": "Grundriss visualisieren im Neubau: 2D, 3D, isometrisch oder interaktiv. Welche Form wofür passt und wie Pläne mit Status und Preis zusammenhängen.",
   "date": "2026-12-07",
   "category": "Visualisierung",
   "keyword": "grundriss visualisierung",
@@ -22,6 +22,33 @@
     "Planänderungen brauchen von Anfang an eine Versionierung und eine klare Zuständigkeit."
   ],
   "sections": [
+    {
+      "type": "table",
+      "heading": "Grundriss visualisieren: Welche Darstellung passt wofür?",
+      "intro": "Für Maße und Vertragsunterlagen bleibt der 2D-Grundriss die Grundlage. Sollen Käufer sich die Wohnung vorstellen, hilft eine 3D-Darstellung. Bei vielen Wohnungen gehört der Grundriss zusätzlich in eine interaktive Übersicht.",
+      "columns": [
+        "Ziel",
+        "Passende Darstellung"
+      ],
+      "rows": [
+        [
+          "Maße und Flächen prüfen",
+          "2D-Grundriss"
+        ],
+        [
+          "Raum und Material zeigen",
+          "3D-Grundriss in Draufsicht"
+        ],
+        [
+          "Raumtiefe verständlich machen",
+          "Isometrischer 3D-Grundriss"
+        ],
+        [
+          "Wohnungen vergleichen, Status und Preis sehen",
+          "Grundriss je Wohnung im Wohnungsfinder"
+        ]
+      ]
+    },
     {
       "type": "text",
       "heading": "Welche Formen der Grundriss-Visualisierung es gibt",
