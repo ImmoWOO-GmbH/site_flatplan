@@ -2,19 +2,18 @@
  "/": [
   "https://flatplan.de/images/finder-3d-fassade.webp",
   "https://flatplan.de/images/demo-hafentuerme.webp",
-  "https://flatplan.de/images/app/configurator-konfiguriert-mobil.webp",
-  "https://flatplan.de/images/app/dashboard-mobil.webp",
   "https://flatplan.de/images/neubau-fassade-sued.webp",
   "https://flatplan.de/images/neubau-wohnen.webp",
   "https://flatplan.de/images/neubau-abendlicht.webp",
   "https://flatplan.de/images/neubau-kueche.webp",
   "https://flatplan.de/images/neubau-loggien.webp",
-  "https://flatplan.de/images/quartier-luftbild.webp",
-  "https://flatplan.de/images/rundgang-tablet-wohnung.webp",
   "https://flatplan.de/images/neubau-bauzaun.webp",
   "https://flatplan.de/images/verkaufsgespraech-tablet.webp",
   "https://flatplan.de/blog-media/maklerprovision-neubau-bautraeger.webp",
-  "https://flatplan.de/blog-media/energieausweis-neubau-anzeige-vor-fertigstellung.webp"
+  "https://flatplan.de/blog-media/energieausweis-neubau-anzeige-vor-fertigstellung.webp",
+  "https://flatplan.de/images/app/vertriebsstand-mobil.webp",
+  "https://flatplan.de/images/app/interessenten-mobil.webp",
+  "https://flatplan.de/images/app/ausstattungswahl-mobil.webp"
  ],
  "/ablauf": [
   "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
@@ -508,7 +507,8 @@
  "/funktionen/lead-generierung": [
   "https://flatplan.de/images/bauzaun-qr-scan.webp",
   "https://flatplan.de/images/neubau-loggien.webp",
-  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp",
+  "https://flatplan.de/images/app/interessenten-mobil.webp"
  ],
  "/funktionen/live-status": [
   "https://flatplan.de/images/finder-3d-fassade.webp",
@@ -524,7 +524,8 @@
   "https://flatplan.de/images/dashboard-vertrieb-laptop.webp",
   "https://flatplan.de/images/app/einrichtung-uebersicht-mobil.webp",
   "https://flatplan.de/images/app/einrichtung-modell-mobil.webp",
-  "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+  "https://flatplan.de/images/verkaufsgespraech-tablet.webp",
+  "https://flatplan.de/images/app/ausstattungswahl-mobil.webp"
  ],
  "/funktionen/matterport-rundgang": [
   "https://flatplan.de/images/rundgang-tablet-wohnung.webp",
@@ -611,5 +612,9 @@
  "/wohnungsfinder-fuer-bautraeger": [
   "https://flatplan.de/images/wohnungsfinder-fuer-bautraeger-hero.webp",
   "https://flatplan.de/images/verkaufsgespraech-tablet.webp"
+ ],
+ "/funktionen/vertriebsstand": [
+  "https://flatplan.de/images/bank-finanzierung-gespraech.webp",
+  "https://flatplan.de/images/app/vertriebsstand-mobil.webp"
  ]
 }

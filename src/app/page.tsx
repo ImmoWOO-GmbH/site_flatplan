@@ -24,10 +24,11 @@ import { faqSchema, type FaqItem } from "@/lib/faq";
 import UnterlagenTeaser from "@/components/site/UnterlagenTeaser";
 import { CtaSection } from "@/components/site/CtaSection";
 import DemoFrame from "@/components/site/DemoFrame";
-import { AppShot, AppShotGrid } from "@/components/site/AppShot";
+import { UseCase } from "@/components/site/UseCase";
 import {
   IconBuilding,
   IconChart,
+  IconClock,
   IconExpose,
   IconFacade,
   IconGlobe,
@@ -42,7 +43,7 @@ export const metadata: Metadata = {
   ...pageMetadata({
     title: "Interaktiver Wohnungsfinder für den Neubau | flatplan.de",
     description:
-      "Wohnungsfinder für den Neubau: Wohnungen auf der Fassade wählen, Live-Status, Grundriss und 360°-Rundgang, Anfragen mit Wohnungsnummer. Für Bauträger.",
+      "Käufer wählen die Wohnung auf der Fassade. Ihr Vertrieb sieht Vorverkaufsquote, Anfragen mit Wohnungsnummer und passende Nachrücker.",
     path: "/",
   }),
   title: { absolute: "Interaktiver Wohnungsfinder für den Neubau | flatplan.de" },
@@ -89,41 +90,9 @@ const features = [
   },
   {
     title: "Living Configurator",
-    text: "Möbel, Boden, Wandfarbe und Küche im 3D-Modell wählen, Aufpreis live, Konfiguration als Anfrage.",
+    text: "Ausstattung im 3D-Modell oder Raum für Raum wählen, Mehrpreis sofort, Auswahl als Anfrage.",
     image: "/images/neubau-kueche.webp",
     href: "/funktionen/living-configurator",
-  },
-];
-
-const overview = [
-  {
-    title: "Für Käufer",
-    links: [
-      { href: "/funktionen/3d-grundrisse", label: "Fassade, Etagenplan und 3D-Grundriss" },
-      { href: "/use-cases/virtuelle-besichtigung", label: "360°-Rundgang aus dem 3D-Modell" },
-      { href: "/funktionen/matterport-rundgang", label: "Matterport-Rundgang je Wohnung" },
-      { href: "/funktionen/sonnenstand", label: "Sonnenstand-Simulation" },
-      { href: "/funktionen/living-configurator", label: "Living Configurator" },
-      { href: "/funktionen/live-status", label: "Live-Status und Merkliste" },
-    ],
-  },
-  {
-    title: "Für den Vertrieb",
-    links: [
-      { href: "/funktionen/lead-generierung", label: "Anfragen mit Wohnungsnummer und Suchagent" },
-      { href: "/funktionen/fragebogen-und-berichte", label: "Fragebogen, Vorab-Link und Wochenbericht" },
-      { href: "/funktionen/pdf-expose", label: "Exposé, Preisliste und QR-Codes" },
-      { href: "/funktionen/ab-tests", label: "A/B-Test für den Einstiegstext" },
-    ],
-  },
-  {
-    title: "Für Projektleitung und IT",
-    links: [
-      { href: "/funktionen/integrationen", label: "Dashboard, CRM und OpenImmo" },
-      { href: "/funktionen/anmeldung-passkey", label: "Anmeldung mit Passkey, Rollen, Protokoll" },
-      { href: "/funktionen/ki-zugriff-mcp", label: "MCP-Zugriff aus Claude und ChatGPT" },
-      { href: "/flatplan-vs-beyonity", label: "flatplan und beyonity im Vergleich" },
-    ],
   },
 ];
 
@@ -156,10 +125,6 @@ const faq: FaqItem[] = [
     a: "Er macht den Vertrieb unabhängig von ihr. Fassade, Grundriss, 360°-Rundgang und Sonnenstand zeigen die Wohnung, bevor gebaut ist. Ob zusätzlich eine Musterwohnung sinnvoll ist, hängt vom Projekt ab.",
   },
   {
-    q: "Was brauchen Sie von uns für den Start?",
-    a: "Die Wohnungsliste mit Flächen, Zimmern und Preisen sowie die Pläne. 3D-Modell und Renderings erstellen wir, Grundrisse ebenfalls, wenn sie fehlen. Vorhandenes Material bereiten wir auf.",
-  },
-  {
     q: "Brauchen wir ein CRM?",
     a: "Nein. Anfragen, Status und Auswertung liegen im Dashboard. Nutzen Sie onOffice, Propstack oder Flowfact, binden wir es an. Zusätzlich gibt es Webhook, lesende REST-API und OpenImmo-Export.",
   },
@@ -172,20 +137,16 @@ const faq: FaqItem[] = [
     a: "Ihr Team, im Dashboard. Eine Änderung erscheint sofort auf Fassade, Etagenplan, Preisliste, Exposé und QR-Seite. Über Rollen legen Sie fest, wer was ändern darf.",
   },
   {
-    q: "Können Interessenten die Ausstattung im 3D-Modell wählen?",
-    a: "Ja, mit dem Living Configurator, einer optionalen Erweiterung. Interessenten wählen Möbel, Boden, Wandfarbe oder Küche, sehen jeden Aufpreis und senden die Konfiguration als Anfrage. Er braucht ein vorbereitetes 3D-Modell und wird pro Projekt eingeschaltet.",
+    q: "Sehen wir, wie weit der Vorverkauf ist?",
+    a: "Ja. Der Vertriebsstand zeigt Verkaufsvolumen und Vorverkaufsquote je Projekt, auf Wunsch mit Zielwert, zum Drucken oder als CSV. Zur Quote zählt nur, was als verkauft gepflegt ist, Reservierungen nicht.",
   },
   {
-    q: "Lässt sich ein Matterport-Rundgang einbinden?",
-    a: "Ja. Link oder Modell-ID des Matterport-Rundgangs im Dashboard eintragen und der Wohnung zuordnen. Im Finder öffnet der Knopf 3D-Rundgang ihn an der Wohnung. Den Rundgang selbst erstellen Sie bei Matterport.",
+    q: "Was passiert, wenn eine Reservierung platzt?",
+    a: "Die Wohnung geht zurück auf frei. In der Wohnung sehen Sie, wer sie angefragt hat und wer laut Fragebogen zu Preis und Zimmerzahl passt. Interessenten mit passendem Suchagenten werden benachrichtigt.",
   },
   {
-    q: "Kann ich den Wohnungsfinder aus Claude oder ChatGPT bedienen?",
-    a: "Ja, über den MCP-Zugriff. Sie verbinden Claude oder ChatGPT mit Ihrem Konto und lesen oder pflegen Projekte, Wohnungen und Anfragen. Es gelten Ihre Rollen, kritische Aktionen verlangen eine Bestätigung.",
-  },
-  {
-    q: "Wie unterscheidet sich flatplan von beyonity?",
-    a: "Beides sind Anbieter für digitalen Wohnungsvertrieb mit unterschiedlichem Zuschnitt. Einen sachlichen Vergleich mit Quelle und Stand finden Sie auf der Seite flatplan und beyonity im Vergleich.",
+    q: "Können Interessenten die Ausstattung wählen?",
+    a: "Ja, mit dem Living Configurator, einer optionalen Erweiterung: im 3D-Modell oder ohne Modell Raum für Raum. Interessenten sehen die Mehrpreise und senden ihre Auswahl unverbindlich als Anfrage.",
   },
   {
     q: "Wie wird abgerechnet?",
@@ -211,8 +172,8 @@ export default function Home() {
         }
         lead={
           <p>
-            Grundriss, Preis, 360°-Rundgang und ob sie noch frei ist: alles mit einem Klick auf das Rendering. Die Anfrage erreicht Sie mit der Wohnungsnummer, nicht als
-            „Interesse am Projekt“.
+            Grundriss, Preis, 360°-Rundgang und ob sie noch frei ist: alles mit einem Klick auf das Rendering. Ihr Vertrieb bekommt Anfragen mit Wohnungsnummer
+            und sieht, wie weit der Vorverkauf ist.
           </p>
         }
         actions={
@@ -273,9 +234,6 @@ export default function Home() {
               <IconCard key={p.title} icon={p.icon} title={p.title} text={p.text} />
             ))}
           </div>
-          <p className="note-box" style={{ marginTop: "2rem" }}>
-            Der Wohnungsfinder macht aus Plänen eine Ansicht, in der jede Wohnung ihren Platz, ihren Preis und ihren aktuellen Status hat.
-          </p>
         </div>
       </div>
 
@@ -292,24 +250,73 @@ export default function Home() {
         </div>
       </Section>
 
-      {/* App-Ansichten */}
-      <Section labelledBy="app-title">
-        <h2 id="app-title" className="type-section">
-          Living Configurator und Dashboard.
+      {/* Neue Funktionen im Vertriebsalltag */}
+      <Section id="vertrieb" tone="page" labelledBy="vertrieb-title">
+        <p className="eyebrow">Neu im Dashboard</p>
+        <h2 id="vertrieb-title" className="type-section">
+          Drei Fragen, die Ihr Vertrieb jede Woche hat.
         </h2>
         <p className="type-lead" style={{ marginTop: "1.25rem", maxWidth: "56rem" }}>
-          Die Ansichten zeigen ein Beispielprojekt mit Demodaten.
+          Die Ansichten stammen aus der Anwendung und zeigen ein Beispielprojekt mit erfundenen Daten.
         </p>
-        <div style={{ marginTop: "2rem" }}>
-          <AppShotGrid>
-            <AppShot name="configurator-konfiguriert" alt="Living Configurator: 3D-Musterwohnung mit Ecksofa, Kücheninsel und Wandfarbe Salbei, daneben die Optionen mit Aufpreisen und der Gesamtpreis" />
-            <AppShot name="dashboard" alt="Dashboard mit Projektübersicht: offene Anfragen, Aufgaben und zuletzt bearbeitete Wohnungen" />
-          </AppShotGrid>
+        <div style={{ display: "grid", gridTemplateColumns: "minmax(0, 1fr)", gap: "4rem", marginTop: "2.5rem" }}>
+          <UseCase
+            title="„Wie weit sind wir?“ Die Bank fragt, die Quote steht da."
+            href="/funktionen/vertriebsstand"
+            linkText="Vertriebsstand und Vorverkaufsquote"
+            shot="vertriebsstand"
+            alt="Vertriebsstand: 46,6 Prozent des Volumens verkauft, 2 Wohnungen reserviert, 4 offen, bis zum Ziel fehlen 767.400 Euro"
+          >
+            <p>
+              Verkauft, reserviert, offen und was bis zum Ziel fehlt: als PDF für den Termin, als CSV zum Weiterrechnen, auf Wunsch jede Woche per Mail.
+            </p>
+          </UseCase>
+          <UseCase
+            title="„Die Reservierung ist geplatzt.“ Wen rufen wir an?"
+            href="/funktionen/lead-generierung#nachruecker"
+            linkText="Passende Interessenten je Wohnung"
+            shot="interessenten"
+            alt="Interessentenliste zur Wohnung WE03: eine Anfrage zu genau dieser Wohnung und zwei passende Personen laut Fragebogen"
+          >
+            <p>
+              In der Wohnung steht, wer sie angefragt hat und wer laut Fragebogen zu Preis und Zimmerzahl passt. Fehlt eine Werbe-Einwilligung, sehen Sie das.
+              Verschickt wird nichts von selbst.
+            </p>
+          </UseCase>
+          <UseCase
+            title="„Welche Böden kann ich wählen?“ Auch ohne 3D-Modell."
+            href="/funktionen/living-configurator#ohne-3d"
+            linkText="Ausstattungswahl im Living Configurator"
+            shot="ausstattungswahl"
+            alt="Ausstattungswahl für eine Wohnung: Bodenbelag und Innentüren mit Mehrpreisen, Schritte je Raum"
+          >
+            <p>
+              Interessenten gehen Raum für Raum durch Ihre Bemusterungsliste, sehen jeden Mehrpreis und senden die Auswahl als Anfrage. Teil des Living
+              Configurator, einer optionalen Erweiterung.
+            </p>
+          </UseCase>
+        </div>
+        <div className="grid grid-2" style={{ marginTop: "4rem" }}>
+          <IconCard icon={<IconLeads size={20} />} title="Anrufen statt Formular suchen">
+            <p>
+              Wer eine Wohnung ansieht, findet den Ansprechpartner von Wohnung oder Haus mit den Knöpfen „Anrufen“ und „E-Mail“. Dazu die Angaben zum
+              Energieausweis mit Art und Ausstellungsdatum.
+            </p>
+          </IconCard>
+          <IconCard icon={<IconClock size={20} />} title="Online gehen, wenn alles steht">
+            <p>
+              Die Launch-Checkliste zeigt, was noch fehlt. Ihr Verwalter veröffentlicht das Projekt dort selbst, auf Wunsch erst nach Freigabe durch eine
+              zweite Person.
+            </p>
+          </IconCard>
+        </div>
+        <div className="actions" style={{ marginTop: "2.5rem" }}>
+          <ButtonLink href="/demo?utm_source=website&utm_medium=startseite&utm_campaign=vertrieb">Demo anfragen</ButtonLink>
         </div>
       </Section>
 
       {/* Funktionen */}
-      <Section tone="page" labelledBy="funktionen-title">
+      <Section labelledBy="funktionen-title">
         <PanelHead
           id="funktionen-title"
           eyebrow="Was Käufer sehen"
@@ -328,40 +335,6 @@ export default function Home() {
           <ButtonLink href="/features" variant="text">
             Alle Funktionen
           </ButtonLink>
-        </div>
-      </Section>
-
-      {/* Alle Funktionen */}
-      <Section labelledBy="uebersicht-title">
-        <PanelHead
-          id="uebersicht-title"
-          eyebrow="Funktionsüberblick"
-          title="Für Käufer, Vertrieb und Projektleitung."
-          aside={<p>Jede Funktion hat eine eigene Seite mit Ablauf und ehrlichen Grenzen. Die ganze Liste steht unter Funktionen.</p>}
-        />
-        <div className="panel-body grid grid-3">
-          {overview.map((g) => (
-            <article key={g.title} className="card icon-card reveal">
-              <h3 className="type-card" style={{ marginTop: 0 }}>
-                {g.title}
-              </h3>
-              <ul className="stack" style={{ listStyle: "none", padding: 0, margin: "1rem 0 0" }}>
-                {g.links.map((l) => (
-                  <li key={l.href}>
-                    <Link href={l.href} className="inline-link">
-                      {l.label}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </article>
-          ))}
-        </div>
-        <div className="section-foot">
-          <p>
-            <strong>Sie wollen es sehen?</strong> Die Demo zeigt Finder und Dashboard an einem laufenden Projekt.
-          </p>
-          <ButtonLink href="/demo?utm_source=website&utm_medium=startseite&utm_campaign=funktionsueberblick">Demo anfragen</ButtonLink>
         </div>
       </Section>
 
@@ -400,6 +373,17 @@ export default function Home() {
             <p className="type-lead">
               Preis geändert, Wohnung reserviert: Sie setzen den Stand im Dashboard. Fassade, Etagenplan, Preisliste, Exposé, QR-Seite und der Export an die Portale ziehen
               sofort nach.
+            </p>
+            <p className="text-body" style={{ marginTop: "1rem" }}>
+              So kursiert keine{" "}
+              <Link href="/blog/pdf-preisliste-ersetzen" className="inline-link">
+                alte PDF-Preisliste
+              </Link>
+              , und der{" "}
+              <Link href="/funktionen/live-status" className="inline-link">
+                Reservierungsstatus
+              </Link>{" "}
+              stimmt auch für Vertriebspartner.
             </p>
             <div className="actions">
               <ButtonLink href="/funktionen/integrationen" variant="text">
@@ -443,88 +427,6 @@ export default function Home() {
           </div>
         </div>
       </Section>
-
-      {/* Vergleich */}
-      <Section labelledBy="vergleich-title">
-        <PanelHead
-          id="vergleich-title"
-          eyebrow="Statt PDF und Portal-Inserat"
-          title="Was der Wohnungsfinder besser macht als Preisliste und Inserat."
-          aside={<p>Portale bringen Reichweite, PDF-Listen sind schnell verschickt. Beide zeigen aber nicht, welche Wohnung heute noch frei ist und wie sie liegt.</p>}
-        />
-        <div className="panel-body grid grid-3">
-          <article className="card icon-card reveal">
-            <h3 className="type-card" style={{ marginTop: 0 }}>PDF-Preisliste</h3>
-            <p>Ein Stand zum Zeitpunkt des Versands. Nach der nächsten Reservierung kursieren mehrere Fassungen, Rückfragen sind die Folge.</p>
-          </article>
-          <article className="card icon-card reveal">
-            <h3 className="type-card" style={{ marginTop: 0 }}>Portal-Inserat</h3>
-            <p>Gute Reichweite für das Projekt, aber meist ohne Lage der einzelnen Wohnung im Haus. Anfragen kommen oft ohne Bezug zu einer Einheit.</p>
-          </article>
-          <article className="card icon-card reveal" style={{ borderColor: "var(--brand)" }}>
-            <h3 className="type-card" style={{ marginTop: 0 }}>Interaktiver Wohnungsfinder</h3>
-            <p>Jede Wohnung an ihrem Platz auf der Fassade, mit Live-Status, Grundriss und Preis. Portale verlinken auf den Finder, Anfragen tragen die Wohnungsnummer.</p>
-          </article>
-        </div>
-        <div className="section-foot">
-          <p>
-            <strong>Portale bleiben wichtig:</strong> Per OpenImmo-Export gehen dieselben Daten an die Immobilienportale.
-          </p>
-          <ButtonLink href="/blog/pdf-preisliste-ersetzen" variant="text">
-            Warum die PDF-Preisliste veraltet
-          </ButtonLink>
-        </div>
-      </Section>
-
-      {/* Projekttypen */}
-      <Section tone="page" labelledBy="projekttypen-title">
-        <PanelHead
-          id="projekttypen-title"
-          eyebrow="Projekttypen"
-          title="Ein Wohnungsfinder für jede Art von Wohnungsneubau."
-          aside={<p>Ob ein Haus mit wenigen Einheiten oder ein Quartier in Bauabschnitten: Jedes Bauvorhaben bekommt seinen eigenen Finder.</p>}
-        />
-        <div className="panel-body grid grid-3">
-          <ServiceCard
-            title="Mehrfamilienhaus"
-            text="Eine Fassade, mehrere Etagen, klare Übersicht. Häufig der schnellste Weg zum laufenden Finder."
-            image="/images/neubau-fassade-sued.webp"
-            href="/branchen/bautraeger"
-          />
-          <ServiceCard
-            title="Quartier und Bauabschnitte"
-            text="Mehrere Häuser und Ansichten in einem Finder, Status und Preise an einer Stelle gepflegt."
-            image="/images/quartier-luftbild.webp"
-            href="/branchen/projektentwicklung"
-          />
-          <ServiceCard
-            title="Reihen- und Doppelhäuser"
-            text="Auch Häuser statt Wohnungen lassen sich als Einheiten auf der Ansicht auswählen."
-            image="/images/neubau-abendlicht.webp"
-            href="/use-cases/neubauvertrieb"
-          />
-        </div>
-      </Section>
-
-      <SplitImage
-        id="musterwohnung-title"
-        eyebrow="Ohne Musterwohnung"
-        title="Besichtigen lassen, was noch nicht gebaut ist."
-        image="/images/rundgang-tablet-wohnung.webp"
-        imageAlt="Tablet mit 360°-Ansicht einer Wohnung in einem hellen Neubau"
-        reverse
-      >
-        <p>
-          Eine Musterwohnung entsteht meist erst mit dem Rohbau. Der Wohnungsfinder zeigt die Wohnung vorher: Lage auf der Fassade, Grundriss, 360°-Rundgang aus dem
-          3D-Modell und die <Link href="/funktionen/sonnenstand" className="inline-link">Sonnenstand-Simulation</Link> für Licht und Schatten.
-        </p>
-        <CheckList items={["Rund um die Uhr im Browser besichtigen", "Termine direkt in der Wohnungsansicht buchen", "Im Verkaufsbüro auf dem Tablet zeigen"]} />
-        <p>
-          <Link href="/use-cases/virtuelle-besichtigung" className="inline-link">
-            Mehr zum virtuellen Rundgang
-          </Link>
-        </p>
-      </SplitImage>
 
       {/* Zielgruppen */}
       <Section tone="page" labelledBy="zielgruppen-title">

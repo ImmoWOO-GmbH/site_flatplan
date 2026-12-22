@@ -52,6 +52,7 @@ export const pageOgImages: Record<string, { url: string; width: number; height: 
   "/funktionen/3d-grundrisse": { url: "/images/grundriss-plaene-tisch.webp", width: 1600, height: 1067, alt: "Ausgedruckte Grundrisspläne eines Neubaus auf einem Besprechungstisch" },
   "/funktionen/lead-generierung": { url: "/images/bauzaun-qr-scan.webp", width: 1600, height: 1067, alt: "Person scannt mit dem Smartphone einen QR-Code am Bauzaun eines Neubaus" },
   "/funktionen/pdf-expose": { url: "/images/expose-preisliste.webp", width: 1600, height: 1067, alt: "Gedrucktes Exposé und Preisliste einer Neubauwohnung auf einem Schreibtisch" },
+  "/funktionen/vertriebsstand": { url: "/images/bank-finanzierung-gespraech.webp", width: 1600, height: 1067, alt: "Gespräch zur Projektfinanzierung mit Unterlagen auf dem Tisch" },
   "/funktionen/integrationen": { url: "/images/vertriebsteam-buero.webp", width: 1600, height: 1067, alt: "Vertriebsteam bespricht im Büro Anfragen zu einem Neubauprojekt am Bildschirm" },
   "/funktionen/live-status": { url: "/images/finder-3d-fassade.webp", width: 1800, height: 1253, alt: "Fassade eines Neubaus mit farbig markiertem Wohnungsstatus im Wohnungsfinder" },
   "/funktionen/sonnenstand": { url: "/images/sonnenstand-loggia.webp", width: 1600, height: 1067, alt: "Sonnige Loggia eines Neubaus mit langen Schatten am Abend" },

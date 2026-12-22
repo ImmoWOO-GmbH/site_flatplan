@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/features", priority: 0.9, changeFrequency: "monthly" },
     { path: "/funktionen/3d-grundrisse", priority: 0.9, changeFrequency: "monthly" },
     { path: "/funktionen/lead-generierung", priority: 0.9, changeFrequency: "monthly" },
+    { path: "/funktionen/vertriebsstand", priority: 0.8, changeFrequency: "monthly" },
     { path: "/funktionen/pdf-expose", priority: 0.8, changeFrequency: "monthly" },
     { path: "/funktionen/integrationen", priority: 0.8, changeFrequency: "monthly" },
     { path: "/funktionen/live-status", priority: 0.8, changeFrequency: "monthly" },

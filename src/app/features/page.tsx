@@ -42,6 +42,8 @@ const jump = [
   { href: "/funktionen/living-configurator", label: "Living Configurator" },
   { href: "/funktionen/matterport-rundgang", label: "Matterport-Rundgang je Wohnung" },
   { href: "#anfragen", label: "Anfragen mit Wohnungsnummer" },
+  { href: "/funktionen/lead-generierung#nachruecker", label: "Passende Interessenten je Wohnung" },
+  { href: "/funktionen/vertriebsstand", label: "Vertriebsstand und Vorverkaufsquote" },
   { href: "#expose", label: "Exposé und Preisliste" },
   { href: "#suchagent", label: "Suchagent und Preis-Alarm" },
   { href: "#qr-utm", label: "QR-Codes und UTM" },
@@ -61,6 +63,9 @@ const team = [
   { icon: <IconChart size={20} />, title: "Auswertung ohne Cookie", text: "Aufrufe, geöffnete Wohnungen und Anfragen je Kanal. Ohne Banner und ohne IP-Speicherung." },
   { icon: <IconKey size={20} />, title: "Rollen und Protokoll", text: "Wer darf was ändern. Jede Änderung wird protokolliert, Anmeldung mit zweitem Faktor." },
   { icon: <IconCode size={20} />, title: "Schnittstellen", text: "onOffice, Propstack, Flowfact. Dazu Webhook, lesende REST-API und OpenImmo-Export." },
+  { icon: <IconChart size={20} />, title: "Vertriebsstand", text: "Vorverkaufsquote mit Ziel, Stand je Haus, als PDF oder CSV." },
+  { icon: <IconLeads size={20} />, title: "Nachrücker je Wohnung", text: "Wer angefragt hat und wer laut Fragebogen passt, wenn eine Wohnung wieder frei wird." },
+  { icon: <IconShield size={20} />, title: "Veröffentlichen mit Checkliste", text: "Die Launch-Checkliste zeigt, was fehlt. Verwalter veröffentlichen dort selbst." },
 ];
 
 const faqs: FaqItem[] = [
@@ -487,7 +492,7 @@ export default function FeaturesPage() {
           <ServiceCard title="Integrationen" text="CRM, Webhook, OpenImmo." image="/images/neubau-loggien.webp" href="/funktionen/integrationen" />
           <ServiceCard title="Matterport-Rundgang" text="3D-Rundgang je Wohnung." image="/images/rundgang-tablet-wohnung.webp" href="/funktionen/matterport-rundgang" />
           <ServiceCard title="Fragebogen und Berichte" text="Fragebogen, Vorab-Link, Wochenbericht." image="/images/expose-preisliste.webp" href="/funktionen/fragebogen-und-berichte" />
-          <ServiceCard title="A/B-Tests" text="Einstiegstext testen." image="/images/dashboard-vertrieb-laptop.webp" href="/funktionen/ab-tests" />
+          <ServiceCard title="Vertriebsstand" text="Vorverkaufsquote für Bank und Leitung." image="/images/bank-finanzierung-gespraech.webp" href="/funktionen/vertriebsstand" />
           <ServiceCard title="MCP und Anmeldung" text="Claude, ChatGPT, Passkey." image="/images/vertriebsteam-buero.webp" href="/funktionen/ki-zugriff-mcp" />
         </div>
       </Section>

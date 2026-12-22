@@ -6,6 +6,7 @@ import { faqSchema, type FaqItem } from "@/lib/faq";
 import Link from "next/link";
 import { Faq } from "@/components/site/Faq";
 import { StageHero } from "@/components/site/StageHero";
+import { UseCase } from "@/components/site/UseCase";
 import { ButtonLink, IconCard, PanelHead, Section, SplitImage, CheckList, StepRail } from "@/components/site/blocks";
 import { CtaSection } from "@/components/site/CtaSection";
 import { PraxisLinks } from "@/components/site/PraxisLinks";
@@ -16,7 +17,7 @@ export const revalidate = 300;
 export const metadata: Metadata = pageMetadata({
   title: "Leads mit Wohnungsnummer für Bauträger",
   description:
-    "Jede Anfrage trägt die Wohnungsnummer. QR-Code je Wohnung am Bauzaun, UTM-Auswertung, Suchagent für vergebene Einheiten. Messung ohne Cookie-Banner.",
+    "Anfragen mit Wohnungsnummer, passende Nachrücker je Wohnung, QR-Code am Bauzaun, Suchagent und UTM-Auswertung ohne Cookie-Banner.",
   path: "/funktionen/lead-generierung",
 });
 
@@ -45,6 +46,10 @@ const faqs: FaqItem[] = [
   {
     q: "Brauchen wir für die Auswertung einen Cookie-Banner?",
     a: "Die Messung im Finder kommt ohne Cookies und ohne IP-Speicherung aus. Ob Ihre Website insgesamt einen Banner braucht, hängt von den übrigen eingesetzten Diensten ab. Das ist keine Rechtsberatung, im Zweifel klären Sie es mit Ihrem Datenschutzbeauftragten.",
+  },
+  {
+    q: "Wen können wir ansprechen, wenn eine Wohnung wieder frei wird?",
+    a: "In der Wohnung sehen Sie offene Anfragen, die diese Wohnung nennen, und Personen, deren Fragebogen zu Budget und Zimmerzahl passt. Die Liste zeigt, wo eine Werbe-Einwilligung fehlt, und verschickt nichts.",
   },
   {
     q: "Welche Felder muss ein Interessent ausfüllen?",
@@ -149,7 +154,29 @@ export default function AnfragenPage() {
         </div>
       </Section>
 
-      <Section labelledBy="beispiel-title">
+      <Section id="nachruecker" labelledBy="nachruecker-title">
+        <h2 id="nachruecker-title" className="type-section" style={{ marginBottom: "2rem" }}>
+          Eine Reservierung platzt. Die Nachrückliste ist schon da.
+        </h2>
+        <UseCase
+          title="Die Bank des Käufers sagt ab, WE03 soll schnell wieder weg."
+          href="/funktionen/fragebogen-und-berichte"
+          linkText="So kommt der Fragebogen zum Interessenten"
+          shot="interessenten"
+          alt="Interessentenliste zur Wohnung WE03 eines Beispielprojekts: eine Anfrage zu dieser Wohnung, zwei passende Personen laut Fragebogen, eine davon ohne Werbe-Einwilligung"
+        >
+          <p>
+            In der Wohnung öffnet „Interessenten“ zwei Listen: offene Anfragen, die genau diese Wohnung nennen, und Personen, deren Fragebogen zu Budget und
+            Zimmerzahl passt. Liegt der Preis bis zu 5 % über dem Budget, steht „knapp“ daneben.
+          </p>
+          <p>
+            Erledigte und unbestätigte Anfragen bleiben draußen, ebenso Personen, die der Werbung widersprochen haben. Fehlt eine Werbe-Einwilligung, steht das an
+            der Zeile. flatplan verschickt von sich aus nichts, ob Sie jemanden anschreiben dürfen, entscheiden Sie. Die Ansicht zeigt Beispieldaten.
+          </p>
+        </UseCase>
+      </Section>
+
+      <Section tone="page" labelledBy="beispiel-title">
         <div className="split center">
           <div>
             <p className="eyebrow">Beispiel</p>
@@ -194,7 +221,7 @@ export default function AnfragenPage() {
       </Section>
 
 
-      <Section tone="page" labelledBy="qr-title">
+      <Section labelledBy="qr-title">
         <PanelHead
           id="qr-title"
           title="QR-Code je Wohnung und ein klares UTM-Schema."
@@ -240,7 +267,7 @@ export default function AnfragenPage() {
           passende Wohnung frei, etwa nach einer geplatzten Reservierung, oder ändert sich ein Preis, bekommt er eine Nachricht.
         </p>
         <p>
-          Für Sie entsteht eine Liste von Nachrückern mit klaren Kriterien. Wie Sie diese Liste nutzen, steht in{" "}
+          Der Suchagent informiert Interessenten selbst, die Liste oben hilft Ihrem Team beim Anruf. Wie Sie beides nutzen, steht in{" "}
           <Link href="/blog/suchagent-neubau-nachruecker" className="inline-link">
             Suchagent im Neubau
           </Link>
@@ -288,6 +315,7 @@ export default function AnfragenPage() {
         objectPosition="60% center"
       >
         <p>Viele Teams arbeiten direkt im Dashboard. Wer bereits ein CRM nutzt, bekommt die Anfragen dort mit allen Angaben hinein.</p>
+        <p>Für den direkten Weg steht an der Wohnung der Ansprechpartner von Wohnung oder Haus, mit den Knöpfen „Anrufen“ und „E-Mail“.</p>
         <CheckList items={["onOffice, Propstack, Flowfact", "Webhook für eigene Systeme", "Pflichtfelder nach Ihrer Vorgabe"]} />
         <p>
           <Link href="/funktionen/integrationen" className="inline-link">
