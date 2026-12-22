@@ -189,7 +189,7 @@ const faq: FaqItem[] = [
   },
   {
     q: "Wie wird abgerechnet?",
-    a: "Einmalig für das Setup mit Modell, Renderings und Einrichtung, danach monatlich nach Zahl der Wohneinheiten und Ansichten, nicht nach Klicks oder Anfragen. Ein konkretes Angebot erhalten Sie nach der Demo.",
+    a: "Einmalig für das Setup mit Modell, Renderings und Einrichtung, danach monatlich nach Zahl der Wohneinheiten und Ansichten, nicht nach Klicks oder Anfragen. Für ein Projekt mit 10 Wohnungen beginnt der Preis bei 6.500 €, Ihr Angebot kalkulieren wir nach der Demo individuell.",
   },
 ];
 

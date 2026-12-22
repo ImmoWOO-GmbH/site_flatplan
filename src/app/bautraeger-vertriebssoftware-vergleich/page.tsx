@@ -26,7 +26,7 @@ const rows: { topic: string; vesturium: string; flatplan: string }[] = [
   { topic: "Schnittstellen", vesturium: "API; Investagon, TeamProQ, HubSpot, Pipedrive (Tarif Pro).", flatplan: "onOffice, Propstack, Flowfact, Webhook, lesende REST-API, OpenImmo-Export." },
   { topic: "Projektanlage", vesturium: "KI-Projektanlage aus PDFs (Tarif Pro).", flatplan: "3D-Modell, Renderings und fehlende Grundrisse erstellt die Immowoo Group im Setup." },
   { topic: "Test", vesturium: "14 Tage und Demo laut Anbieterangabe.", flatplan: "Demo am Beispielprojekt, danach Angebot nach Sichtung Ihrer Unterlagen." },
-  { topic: "Preis", vesturium: "Starter 69 €, Pro 299 €, Business 699 € pro Monat, netto, Enterprise auf Anfrage (Stand Oktober 2026, Quelle unten).", flatplan: "Einmaliges Setup und monatliche Lizenz nach Einheiten und Ansichten, Betrag nach der Demo." },
+  { topic: "Preis", vesturium: "Starter 69 €, Pro 299 €, Business 699 € pro Monat, netto, Enterprise auf Anfrage (Stand Oktober 2026, Quelle unten).", flatplan: "Einmaliges Setup und monatliche Lizenz nach Einheiten und Ansichten. Ab 6.500 € für ein Projekt mit 10 Wohnungen, der genaue Preis ist individuell." },
 ];
 
 const faqs: FaqItem[] = [

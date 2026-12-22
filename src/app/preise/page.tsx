@@ -14,7 +14,7 @@ import { CtaSection } from "@/components/site/CtaSection";
 export const metadata: Metadata = pageMetadata({
   title: "Wohnungsfinder Preise und Pakete",
   description:
-    "Was ein Wohnungsfinder je Bauvorhaben kostet und was enthalten ist: Modell, Funktionen, Hosting, Support. Angebot für Ihr Projekt anfragen.",
+    "Wohnungsfinder ab 6.500 € für 10 Wohnungen, Preis individuell je Bauvorhaben. Was enthalten ist: Modell, Funktionen, Hosting, Support.",
   path: "/preise",
 });
 
@@ -43,7 +43,7 @@ const faqs: FaqItem[] = [
   },
   {
     q: "Wie viel kostet ein Wohnungsfinder?",
-    a: "Das hängt vor allem von der Zahl der Wohneinheiten, Häuser und Ansichten ab und davon, wie viel Material schon vorhanden ist. Einen Pauschalpreis nennen wir deshalb nicht. Nach der Demo und einer Sichtung Ihrer Unterlagen erhalten Sie ein konkretes Angebot.",
+    a: "Das hängt vor allem von der Zahl der Wohneinheiten, Häuser und Ansichten ab und davon, wie viel Material schon vorhanden ist. Für ein Projekt mit 10 Wohnungen beginnt der Preis bei 6.500 €. Er wird immer individuell kalkuliert: Nach der Demo und einer Sichtung Ihrer Unterlagen erhalten Sie ein konkretes Angebot.",
   },
   {
     q: "Kostet die CRM-Anbindung extra?",
@@ -87,7 +87,7 @@ export default function PreisePage() {
       <PageHead
         crumbs={t.visible}
         title="Kosten für den Wohnungsfinder: einmal Setup, danach eine Lizenz nach Wohneinheiten."
-        lead="Bezahlt wird nach Zahl der Wohnungen und Ansichten, nicht nach Klicks oder Anfragen. Modelle, Renderings und bei Bedarf Grundrisse gehören zum Setup, Updates zur Lizenz. Eine konkrete Zahl nennen wir nach der Demo."
+        lead="Bezahlt wird nach Zahl der Wohnungen und Ansichten, nicht nach Klicks oder Anfragen. Modelle, Renderings und bei Bedarf Grundrisse gehören zum Setup, Updates zur Lizenz. Für ein Projekt mit 10 Wohnungen beginnt der Preis bei 6.500 €, Ihr Angebot kalkulieren wir individuell."
       />
 
       <Section labelledBy="tarife-title" tight>
@@ -109,7 +109,7 @@ export default function PreisePage() {
           ))}
         </div>
         <p className="small text-body" style={{ marginTop: "1.5rem" }}>
-          Alle Tarife: Hosting in Deutschland, Messung ohne Cookie-Banner, Angebot nach der Demo.
+          Ab 6.500 € für 10 Wohnungen, Preis immer individuell nach Projekt. Alle Tarife: Hosting in Deutschland, Messung ohne Cookie-Banner, Angebot nach der Demo.
         </p>
         <TarifFinder />
       </Section>
@@ -167,7 +167,7 @@ export default function PreisePage() {
           id="faktoren-title"
           eyebrow="Preisfaktoren"
           title="Wovon der Preis abhängt."
-          aside={<p>Deshalb nennen wir eine Zahl erst, wenn Einheiten, Ansichten und Material klar sind.</p>}
+          aside={<p>Ab 6.500 € für 10 Wohnungen. Den genauen Preis nennen wir, wenn Einheiten, Ansichten und Material klar sind.</p>}
         />
         <div className="panel-body grid grid-3">
           <IconCard icon={<IconBuilding size={20} />} title="Wohneinheiten" text="Die Zahl der Wohnungen bestimmt den Umfang von Grundrissen, Etagenplänen und Pflege." />
@@ -251,7 +251,7 @@ export default function PreisePage() {
 
       <CtaSection
         title="Ihr Angebot nach der Demo."
-        text="Wir sehen uns Einheiten und Ansichten an, klären die CRM-Frage und nennen Ihnen danach eine Zahl."
+        text="Wir sehen uns Einheiten und Ansichten an, klären die CRM-Frage und nennen Ihnen danach den genauen Preis."
       />
     </main>
   );

@@ -51,7 +51,7 @@ export default function Page() {
       faq={[
         { q: "Ersetzt der Finder die Excel-Liste ganz?", a: "Der Status wird im Dashboard gepflegt. Eine Preisliste als CSV oder Excel exportieren Sie bei Bedarf aus denselben Daten." },
         { q: "Wer darf den Status ändern?", a: "Das legen Sie über Rollen im Dashboard fest. Jede Änderung wird protokolliert." },
-        { q: "Was kostet es?", a: "Setup einmalig, Lizenz monatlich nach Wohneinheiten, Häusern und Ansichten. Eine Zahl nennen wir nach der Demo, siehe Preise." },
+        { q: "Was kostet es?", a: "Setup einmalig, Lizenz monatlich nach Wohneinheiten, Häusern und Ansichten. Ab 6.500 € für ein Projekt mit 10 Wohnungen, der genaue Preis ist individuell, siehe Preise." },
         { q: "Ersetzt der Status eine Reservierungsvereinbarung?", a: "Nein. Der Status zeigt die Reservierung an. Die Vereinbarung schließen Sie wie bisher, die Gestaltung klären Sie mit Rechtsberatung oder Notar." },
       ]}
     />

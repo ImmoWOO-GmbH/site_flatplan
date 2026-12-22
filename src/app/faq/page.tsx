@@ -147,7 +147,7 @@ const groups: FaqGroup[] = [
     items: [
       {
         q: "Was kostet der Wohnungsfinder?",
-        a: "Das hängt vom Projekt ab, vor allem von der Zahl der Wohnungen und davon, ob 3D-Modell und Renderings neu entstehen. Was enthalten ist, steht auf der Preisseite. Ein konkretes Angebot erhalten Sie nach einem kurzen Gespräch über Ihr Bauvorhaben.",
+        a: "Das hängt vom Projekt ab, vor allem von der Zahl der Wohnungen und davon, ob 3D-Modell und Renderings neu entstehen. Für 10 Wohnungen beginnt der Preis bei 6.500 €. Was enthalten ist, steht auf der Preisseite. Ein konkretes Angebot erhalten Sie nach einem kurzen Gespräch über Ihr Bauvorhaben.",
       },
       {
         q: "Wie lange läuft der Finder?",

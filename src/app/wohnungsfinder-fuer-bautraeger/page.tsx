@@ -39,7 +39,7 @@ const faqs: FaqItem[] = [
   },
   {
     q: "Was kostet das?",
-    a: "Einmaliges Setup plus monatliche Lizenz nach Wohneinheiten, Häusern und Ansichten. Eine feste Zahl nennen wir nach der Demo, die Systematik steht unter Preise.",
+    a: "Einmaliges Setup plus monatliche Lizenz nach Wohneinheiten, Häusern und Ansichten. Ab 6.500 € für ein Projekt mit 10 Wohnungen, der genaue Preis ist individuell. Die Systematik steht unter Preise.",
   },
 ];
 

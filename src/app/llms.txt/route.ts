@@ -20,7 +20,7 @@ export function GET() {
     ...navGroups.flatMap((g) => [`## ${g.label}`, "", ...g.items.map((i) => `- [${i.label}](${site.url}${i.href}): ${i.desc ?? ""}`), ""]),
     "## Angebot",
     "",
-    `- [Preise](${site.url}/preise)`,
+    `- [Preise](${site.url}/preise): individuell, ab 6.500 € für ein Projekt mit 10 Wohnungen`,
     `- [Ablauf und Unterlagen](${site.url}/ablauf)`,
     `- [Wohnungsfinder auswählen](${site.url}/wohnungsfinder-auswaehlen)`,
     `- [Vertriebssoftware für Bauträger](${site.url}/vertriebssoftware-bautraeger)`,

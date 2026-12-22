@@ -24,12 +24,12 @@ const rows: { topic: string; beyonity: string; flatplan: string }[] = [
   { topic: "Sonnenstand", beyonity: "Als Add-on (Sun Simulation) genannt.", flatplan: "Sonnenstand-Simulation je Wohnung." },
   { topic: "Schnittstellen", beyonity: "Laut Integrationsseite u. a. ERP, Portale, CRM, E-Signatur, DMS, REST-API, Webhooks, OpenImmo.", flatplan: "onOffice, Propstack, Flowfact, Webhook, lesende REST-API, OpenImmo-Export." },
   { topic: "Demo", beyonity: "30 Minuten Live-Demo buchen.", flatplan: "Demo am Beispielprojekt anfragen." },
-  { topic: "Preismodell", beyonity: "Keine Beträge öffentlich: Setup, Lizenz nach Einheiten oder Projekten, Services; ab 4 Einheiten oder 1 Projekt pro Jahr.", flatplan: "Keine Beträge öffentlich: einmaliges Setup, monatliche Lizenz nach Einheiten und Ansichten." },
+  { topic: "Preismodell", beyonity: "Keine Beträge öffentlich: Setup, Lizenz nach Einheiten oder Projekten, Services; ab 4 Einheiten oder 1 Projekt pro Jahr.", flatplan: "Einmaliges Setup, monatliche Lizenz nach Einheiten und Ansichten. Ab 6.500 € für ein Projekt mit 10 Wohnungen, der genaue Preis ist individuell." },
 ];
 
 const faqs: FaqItem[] = [
   { q: "Ist flatplan ein Ersatz für beyonity?", a: "Nur teilweise. Beide zeigen Wohnungen in 3D und bieten einen Configurator. beyonity beschreibt darüber hinaus Bewerbung, Prüfung und digitale Signatur, die flatplan nicht abdeckt. flatplan konzentriert sich auf Verfügbarkeit, Live-Status und Anfragen." },
-  { q: "Warum gibt es keinen Preisvergleich?", a: "Beide Anbieter nennen keine öffentlichen Beträge und die Produkte haben einen unterschiedlichen Umfang. Ein Preisvergleich wäre daher nicht belastbar." },
+  { q: "Warum gibt es keinen Preisvergleich?", a: "beyonity nennt keine öffentlichen Beträge, und die Produkte haben einen unterschiedlichen Umfang. flatplan beginnt bei 6.500 € für ein Projekt mit 10 Wohnungen. Ein Preisvergleich wäre daher nicht belastbar." },
   { q: "Wie aktuell sind die Angaben zu beyonity?", a: "Sie geben die öffentlichen Seiten von beyonity.com wieder, abgerufen am 18.12.2026. Maßgeblich sind die aktuellen Angaben des Anbieters." },
   { q: "Kann ich beide kombinieren?", a: "flatplan lässt sich per iframe einbinden, Status und Preise gibt es als Export und über Webhook und API. Ob eine Kombination sinnvoll ist, klären wir in der Demo." },
 ];

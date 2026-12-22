@@ -51,7 +51,7 @@ export default function Page() {
       sources={[{ href: "/preise", label: "Preise" }, { href: "/wohnungsfinder-auswaehlen", label: "Kriterien-Checkliste" }, { href: "/blog/wohnungsfinder-anbieter-vergleich", label: "Anbieter im Vergleich" }]}
       faq={[
         { q: "Lohnt sich ein Eigenbau?", a: "Das hängt von Ihrem Entwicklungs- und Pflegeaufwand ab. Neben der Software brauchen Sie Modell, Renderings, Grundrisse, Hosting und laufende Updates. Rechnen Sie alle Posten über die gesamte Vermarktungsdauer." },
-        { q: "Was kostet die Beauftragung?", a: "Einmaliges Setup plus monatliche Lizenz nach Wohneinheiten, Häusern und Ansichten. Eine konkrete Zahl nennen wir nach der Demo, siehe Preise." },
+        { q: "Was kostet die Beauftragung?", a: "Einmaliges Setup plus monatliche Lizenz nach Wohneinheiten, Häusern und Ansichten. Ab 6.500 € für ein Projekt mit 10 Wohnungen, der genaue Preis ist individuell, siehe Preise." },
         { q: "Können wir vorhandenes Material nutzen?", a: "Ja. Vorhandenes Material bereiten wir auf, das gehört zum Setup." },
         { q: "Wie vergleiche ich mehrere Angebote?", a: "Mit demselben Kriterienkatalog und gleichen Kostenposten, siehe Checkliste zur Auswahl." },
       ]}

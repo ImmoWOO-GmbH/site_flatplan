@@ -52,7 +52,7 @@ const faqs: FaqItem[] = [
   },
   {
     q: "Was kostet die Einrichtung?",
-    a: "Die Preise sind individuell und richten sich nach Wohneinheiten, Häusern und Ansichten. Ein Angebot erstellen wir, sobald Einheiten und Ansichten klar sind. Die Systematik steht unter Preise.",
+    a: "Die Preise sind individuell und richten sich nach Wohneinheiten, Häusern und Ansichten. Für ein Projekt mit 10 Wohnungen beginnen sie bei 6.500 €. Ein Angebot erstellen wir, sobald Einheiten und Ansichten klar sind. Die Systematik steht unter Preise.",
   },
   {
     q: "Wer prüft die Daten vor der Veröffentlichung?",

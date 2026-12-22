@@ -47,12 +47,12 @@ export default function Page() {
         { href: "/funktionen/live-status", label: "Live-Status" },
         { href: "/vertriebssoftware-bautraeger", label: "Vertriebssoftware für Bauträger" },
       ]}
-      summary="Ein interaktiver Wohnungsfinder zeigt Wohnungen auf der 3D-Fassade mit Grundriss, Fläche, Preis und Live-Status. flatplan.de ergänzt Rundgang, Sonnenstand, Exposé und Anfrage mit Wohnungsnummer. Es gibt ein einmaliges Setup und eine monatliche Lizenz nach Einheiten; eine Zahl nennen wir nach der Demo."
+      summary="Ein interaktiver Wohnungsfinder zeigt Wohnungen auf der 3D-Fassade mit Grundriss, Fläche, Preis und Live-Status. flatplan.de ergänzt Rundgang, Sonnenstand, Exposé und Anfrage mit Wohnungsnummer. Es gibt ein einmaliges Setup und eine monatliche Lizenz nach Einheiten, ab 6.500 € für ein Projekt mit 10 Wohnungen, individuell kalkuliert."
       sources={[{ href: "/features", label: "Funktionen" }, { href: "/preise", label: "Preise" }, { href: "/funktionen/live-status", label: "Live-Status" }]}
       faq={[
         { q: "Was ist ein interaktiver Wohnungsfinder?", a: "Eine Webansicht des Projekts, in der Interessenten Wohnungen auf der Fassade anklicken und Grundriss, Fläche, Preis und Status sehen." },
         { q: "Ist das ein Reservierungssystem?", a: "Nein. Interessenten fragen an, Ihr Vertrieb setzt den Status im Dashboard. Einen Vergleich mit Vertriebssoftware finden Sie auf der Vergleichsseite." },
-        { q: "Was kostet der Finder?", a: "Einmaliges Setup und monatliche Lizenz nach Einheiten und Ansichten. Eine Zahl nennen wir nach der Demo, Details unter Preise." },
+        { q: "Was kostet der Finder?", a: "Einmaliges Setup und monatliche Lizenz nach Einheiten und Ansichten. Ab 6.500 € für ein Projekt mit 10 Wohnungen, der genaue Preis ist individuell. Details unter Preise." },
         { q: "Lässt er sich auf unserer Projektseite einbinden?", a: "Ja, per iframe oder unter einer eigenen Domain je Projekt." },
       ]}
     />
