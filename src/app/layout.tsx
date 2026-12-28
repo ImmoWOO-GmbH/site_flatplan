@@ -9,6 +9,7 @@ import Script from 'next/script';
 import MobileBar from "@/components/site/MobileBar";
 import ClickTracker from '@/components/ClickTracker';
 import { site } from "@/lib/site";
+import { LeadDq } from "@/components/LeadDq";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -108,6 +109,7 @@ export default function RootLayout({
     >
       <body suppressHydrationWarning>
         <Script defer data-domain="flatplan.de" src="https://s.immowoo-group.de/js/script.js" strategy="afterInteractive" />
+        <LeadDq />
         <ClickTracker />
         <EntryTracker />
         <JsonLd data={organizationSchema} />

@@ -209,6 +209,15 @@ export default function Datenschutz() {
               eigenen Server (s.immowoo-group.de).
             </p>
 
+            <h3>Erkennung von Unternehmen mit LeadDQ</h3>
+            <p>Wir nutzen auf dieser Website LeadDQ. Diesen Dienst betreiben wir selbst. Damit erkennen wir, welche Unternehmen unsere Website besuchen und welche Seiten sie aufrufen. Einzelne Personen werden nicht identifiziert.</p>
+            <p>Verarbeitet werden die gekürzte IP-Adresse, aufgerufene Seite, zuvor besuchte Seite (Referrer), Zeitpunkt, Browserkennung (User-Agent) und eine auf dem Server berechnete Sitzungskennung, die täglich wechselt. LeadDQ setzt keine Cookies und speichert nichts in Ihrem Browser.</p>
+            <p>Anhand der IP-Adresse wird abgefragt, auf welche Organisation das Netz eingetragen ist. Netze von Internet- und Mobilfunkanbietern werden nicht als Unternehmen angezeigt.</p>
+            <p>Die Server stehen in Deutschland und werden von der Hetzner Online GmbH betrieben. Zur Abfrage des Netzes wird die gekürzte IP-Adresse an die Auskunftsdienste ip.guide und RIPEstat (RIPE NCC, Amsterdam) übermittelt.</p>
+            <p>Datensätze einzelner Besuche werden nach 90 Tagen gelöscht. Wurde ein Unternehmen erkannt, speichern wir den Treffer mit der gekürzten IP-Adresse, bis wir ihn löschen.</p>
+            <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse besteht darin, zu verstehen, welche Unternehmen sich für unser Angebot interessieren, und unseren Vertrieb danach auszurichten.</p>
+            <p>Sie können der Verarbeitung aus Gründen, die sich aus Ihrer besonderen Situation ergeben, jederzeit widersprechen (Art. 21 DSGVO). Schreiben Sie dazu an info@flatplan.de. Damit wir Ihre Besuche finden, brauchen wir die IP-Adresse und den ungefähren Zeitpunkt des Besuchs.</p>
+
             <p>
               <em>Stand der Datenschutzerklärung: Dezember 2026</em>
             </p>
