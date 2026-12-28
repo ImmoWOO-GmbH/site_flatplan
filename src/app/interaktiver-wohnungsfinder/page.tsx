@@ -42,6 +42,7 @@ export default function Page() {
       ]}
       links={[
         { href: "/bautraeger-vertriebssoftware-vergleich", label: "Vertriebssoftware im Vergleich" },
+        { href: "/wohnungsfinder-fuer-bautraeger", label: "Vertrieb ohne PDF-Preisliste" },
         { href: "/wohnungsfinder-auswaehlen", label: "Wohnungsfinder auswählen" },
         { href: "/funktionen/3d-grundrisse", label: "3D-Grundrisse" },
         { href: "/funktionen/live-status", label: "Live-Status" },

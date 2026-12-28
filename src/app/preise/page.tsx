@@ -12,15 +12,19 @@ import UnterlagenTeaser from "@/components/site/UnterlagenTeaser";
 import { CtaSection } from "@/components/site/CtaSection";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Wohnungsfinder Preise und Pakete",
+  title: "Wohnungsfinder Kosten: ab 6.500 €",
   description:
-    "Wohnungsfinder ab 6.500 € für 10 Wohnungen, Preis individuell je Bauvorhaben. Was enthalten ist: Modell, Funktionen, Hosting, Support.",
+    "Was kostet ein Wohnungsfinder? Ab 6.500 € für 10 Wohnungen, Preis individuell je Bauvorhaben. Was enthalten ist und wovon der Preis abhängt.",
   path: "/preise",
 });
 
 const t = trail([{ name: "Preise", path: "/preise" }]);
 
 const faqs: FaqItem[] = [
+  {
+    q: "Was kostet ein Wohnungsfinder?",
+    a: "Das hängt vor allem von der Zahl der Wohneinheiten, Häuser und Ansichten ab und davon, wie viel Material schon vorhanden ist. Für ein Projekt mit 10 Wohnungen beginnt der Preis bei 6.500 €. Er wird immer individuell kalkuliert: Nach der Demo und einer Sichtung Ihrer Unterlagen erhalten Sie ein konkretes Angebot.",
+  },
   {
     q: "Woraus setzen sich die Kosten zusammen?",
     a: "Aus zwei Teilen: dem einmaligen Setup mit 3D-Modell, Renderings und Grundrissen, von uns erstellt oder aus Ihrem Material aufbereitet, und einer monatlichen Lizenz für Hosting, Betrieb und Updates. Die Lizenz richtet sich nach Wohneinheiten, Häusern und Ansichten, nicht nach Besucherzahl.",
@@ -40,10 +44,6 @@ const faqs: FaqItem[] = [
   {
     q: "Wie lange läuft der Vertrag?",
     a: "So lange das Projekt läuft. Ist die letzte Einheit verkauft, archivieren wir den Finder oder Sie behalten ihn als Dokumentation. Eine automatische Verlängerung über das Projekt hinaus gibt es nicht.",
-  },
-  {
-    q: "Wie viel kostet ein Wohnungsfinder?",
-    a: "Das hängt vor allem von der Zahl der Wohneinheiten, Häuser und Ansichten ab und davon, wie viel Material schon vorhanden ist. Für ein Projekt mit 10 Wohnungen beginnt der Preis bei 6.500 €. Er wird immer individuell kalkuliert: Nach der Demo und einer Sichtung Ihrer Unterlagen erhalten Sie ein konkretes Angebot.",
   },
   {
     q: "Kostet die CRM-Anbindung extra?",
@@ -93,6 +93,15 @@ export default function PreisePage() {
           <ButtonLink href="/demo">Demo anfragen</ButtonLink>
         </div>
       </PageHead>
+
+      <Section labelledBy="kosten-title" tight>
+        <h2 id="kosten-title" className="type-section">
+          Was kostet ein Wohnungsfinder?
+        </h2>
+        <p className="text-body" style={{ marginTop: "1rem", maxWidth: "46rem", lineHeight: 1.7 }}>
+          {faqs[0].a}
+        </p>
+      </Section>
 
       <Section labelledBy="tarife-title" tight>
         <h2 id="tarife-title" className="sr-only">
