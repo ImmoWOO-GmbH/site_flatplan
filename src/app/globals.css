@@ -3321,6 +3321,7 @@ a.thumb-row:hover .thumb img {
 }
 .vq-liste dd {
   margin: 0;
+  white-space: nowrap;
   font-weight: 700;
   text-align: right;
 }
