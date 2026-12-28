@@ -12,6 +12,8 @@ export type Integration = {
   facts: { text: string; source: { label: string; url: string } }[];
   /** Was flatplan tut, formuliert ohne Zusage über Zertifizierung oder Partnerschaft. */
   flow: string[];
+  /** Angaben im Export, belegt durch den Code von flatplan3. */
+  felder?: { angabe: string; imExport: string }[];
   status: string;
   faq: FaqItem[];
 };
@@ -113,10 +115,10 @@ export const integrations: Integration[] = [
     slug: "openimmo",
     name: "OpenImmo",
     kind: "standard",
-    title: "OpenImmo-XML-Export für Neubauprojekte",
+    title: "OpenImmo-Export aus dem Wohnungsfinder",
     description:
-      "OpenImmo-Export aus dem Wohnungsfinder: Was der Standard ist, wer ihn pflegt und wie Wohnungsdaten aus dem Finder an Portale und Software gehen.",
-    h1: "OpenImmo-XML-Export: Wohnungsdaten aus dem Finder an Portale und Software.",
+      "Wohnungsdaten einmal pflegen und als OpenImmo-XML ausgeben: Vorprüfung, Feed mit API-Schlüssel, Felder und Grenzen des Exports.",
+    h1: "OpenImmo-Export aus dem Wohnungsfinder.",
     lead: "Der Wohnungsfinder kann dieselben Wohnungsdaten als OpenImmo-XML ausgeben. Sie pflegen die Einheiten einmal im Dashboard.",
     facts: [
       {
@@ -130,14 +132,29 @@ export const integrations: Integration[] = [
     ],
     flow: [
       "Einheiten, Preise und Status einmal im Dashboard pflegen",
-      "Export als OpenImmo-XML aus denselben Daten wie im Finder",
+      "Vorprüfung lesen: Sie nennt je Wohnung, welche Pflichtangaben fehlen",
+      "Export-Paket als ZIP herunterladen oder den Feed mit einem API-Schlüssel abrufen lassen",
       "Welche Portale oder Systeme die Datei annehmen, klären Sie mit dem jeweiligen Anbieter",
+    ],
+    felder: [
+      { angabe: "Adresse und Etage", imExport: "Ja, mit der Angabe, ob die Adresse gezeigt werden darf" },
+      { angabe: "Kaufpreis oder Kaltmiete", imExport: "Ja. „Preis auf Anfrage“ bleibt ohne Betrag" },
+      { angabe: "Wohnfläche und Zimmerzahl", imExport: "Ja" },
+      { angabe: "Status", imExport: "Ja, als offen, reserviert oder verkauft" },
+      { angabe: "Energieausweis", imExport: "Ja. Wohnungen ohne Pflichtangaben bleiben aus dem Feed" },
+      { angabe: "Ansprechpartner", imExport: "Ja, von der Wohnung oder vom Haus" },
+      { angabe: "Titel und Beschreibung", imExport: "Ja" },
+      { angabe: "Bilder, Grundrisse und Dokumente", imExport: "Nein, laden Sie diese beim Portal hoch" },
+      { angabe: "360°-Rundgang und 3D-Ansicht", imExport: "Nein" },
+      { angabe: "Ausstattungsmerkmale als eigene Felder", imExport: "Nein, nur im Beschreibungstext" },
+      { angabe: "Käuferprovision", imExport: "Nein" },
     ],
     status: "Export verfügbar. Welche Version und welche Felder Ihr Zielsystem erwartet, stimmen wir vorab ab.",
     faq: [
       { q: "Was ist OpenImmo-XML?", a: "OpenImmo ist ein Standard für den Datenaustausch zwischen Maklersoftware und Portalen, gepflegt vom OpenImmo e.V. Die XML-Version ist weit verbreitet. Der Wohnungsfinder gibt seine Wohnungsdaten in diesem Format aus." },
       { q: "Wohin kann ich den Export senden?", a: "An Portale und Software, die OpenImmo annehmen. Ob und wie ein bestimmtes Portal Dateien akzeptiert, bestimmt das Portal." },
       { q: "Ist der Export zertifiziert?", a: "Wir behaupten keine Zertifizierung. Wir geben die Daten im OpenImmo-Format aus und stimmen Version und Felder mit Ihnen ab." },
+      { q: "Welche Wohnungen stehen im Export?", a: "Nur die, die auch Besucher im Wohnungsfinder sehen. Ist das Projekt nicht öffentlich, liefert der Feed eine Fehlermeldung statt einer leeren Datei, damit ein Portal keine Inserate löscht." },
       { q: "Was ist mit OpenImmo 2.0?", a: "Die Beschreibung der REST-API ist laut OpenImmo e.V. seit Mitte November 2026 endgültig, Hersteller setzen sie nach und nach um. Unser Export erzeugt heute eine XML-Datei." },
     ],
   },

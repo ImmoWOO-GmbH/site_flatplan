@@ -69,7 +69,40 @@ export default async function IntegrationPage({ params }: { params: Promise<{ sl
         </div>
       </Section>
 
-      <Section labelledBy="faq-title">
+      {i.felder ? (
+        <Section labelledBy="felder-title">
+          <h2 id="felder-title" className="type-section">
+            Was im Export steht und was nicht.
+          </h2>
+          <div className="pb-table">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Angabe</th>
+                  <th scope="col">Im Export</th>
+                </tr>
+              </thead>
+              <tbody>
+                {i.felder.map((f) => (
+                  <tr key={f.angabe}>
+                    <td>{f.angabe}</td>
+                    <td>{f.imExport}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-body" style={{ marginTop: "1.5rem" }}>
+            Wie die Datei aussieht, zeigt das{" "}
+            <Link href="/blog/openimmo-schnittstelle-erklaert" className="inline-link">
+              XML-Beispiel für ein Neubauprojekt
+            </Link>
+            .
+          </p>
+        </Section>
+      ) : null}
+
+      <Section labelledBy="faq-title" tone={i.felder ? "page" : undefined}>
         <PanelHead id="faq-title" title={`Fragen zu ${i.name}.`} />
         <div className="panel-body">
           <Faq items={i.faq} />
