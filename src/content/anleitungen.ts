@@ -231,7 +231,7 @@ export const ANLEITUNGEN: Anleitung[] = [
       },
       {
         title: "Vorprüfung lesen",
-        text: "Die Vorprüfung nennt, wie viele Wohnungen exportiert würden. Wohnungen, denen Pflichtangaben zur Energie nach GEG § 87 fehlen, bleiben aus dem Export draußen. Die Liste zeigt je Wohnung, was fehlt. Ergänzen Sie die Angaben an der Wohnung und rufen Sie die Seite neu auf.",
+        text: "Die Vorprüfung nennt, wie viele Wohnungen exportiert würden. Wohnungen, denen Pflichtangaben zur Energie nach § 87 GEG (für ab dem 1. Januar 2027 ausgestellte Ausweise § 87 GModG) fehlen, bleiben aus dem Export draußen. Die Liste zeigt je Wohnung, was fehlt. Ergänzen Sie die Angaben an der Wohnung und rufen Sie die Seite neu auf.",
       },
       {
         title: "Export-Paket erstellen",
