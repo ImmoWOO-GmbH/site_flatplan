@@ -14,9 +14,9 @@ import { IconBuilding, IconCalendar, IconClock, IconGlobe, IconHelp, IconOrbit, 
 export const revalidate = 300;
 
 export const metadata: Metadata = pageMetadata({
-  title: "Virtueller Rundgang im Neubau – vor Fertigstellung",
+  title: "Virtuelle Besichtigung im Neubau vor Baubeginn",
   description:
-    "Besichtigen, bevor gebaut ist: 360°-Rundgang, 3D-Grundriss und Sonnenstand je Wohnung. Eine Alternative zur teuren Musterwohnung.",
+    "Wohnung besichtigen, bevor gebaut ist: 360°-Rundgang, 3D-Grundriss und Sonnenstand je Einheit, verknüpft mit Preis und Status.",
   path: "/use-cases/virtuelle-besichtigung",
 });
 
@@ -100,7 +100,7 @@ export default function RundgangPage() {
         id="rundgang-title"
         crumbs={t.visible}
         eyebrow="360°-Rundgang"
-        title="Virtueller Rundgang im Neubau: besichtigen, bevor gebaut ist."
+        title="Virtuelle Besichtigung im Neubau: ansehen, bevor gebaut ist."
         lead={
           <p>
             Wer auf der Fassade eine Wohnung wählt, geht weiter in die Räume. Die Panoramen hängen an der Wohnungsnummer und sind kein Video, das irgendwo im Netz liegt.
@@ -138,10 +138,14 @@ export default function RundgangPage() {
               Besichtigen ohne Musterwohnung.
             </h2>
             <p className="type-lead" style={{ marginTop: "1.25rem" }}>
-              Eine Musterwohnung muss gebaut, eingerichtet, betreut und irgendwann verkauft werden. Sie kommt spät und zeigt nur einen Grundriss.
+              Eine Musterwohnung kommt spät und zeigt nur einen Grundriss. Die virtuelle Besichtigung zeigt von Anfang an jede Wohnung, für die ein Rundgang erstellt wurde.
             </p>
             <p className="text-body" style={{ marginTop: "1rem", lineHeight: 1.7 }}>
-              Die virtuelle Besichtigung zeigt dagegen von Anfang an jede Wohnung, für die ein Rundgang erstellt wurde. Wie das in der Praxis abläuft, beschreibt der Artikel{" "}
+              Den Vergleich mit Kosten und Zeitpunkt lesen Sie unter{" "}
+              <Link href="/blog/virtuelle-musterwohnung" className="inline-link">
+                Virtuelle Musterwohnung oder gebaute
+              </Link>
+              , den Ablauf unter{" "}
               <Link href="/blog/virtueller-rundgang-neubau" className="inline-link">
                 Virtueller Rundgang vor Fertigstellung
               </Link>
