@@ -252,7 +252,7 @@ export const ANLEITUNGEN: Anleitung[] = [
     ],
     related: [
       { href: "/integrationen/openimmo", label: "OpenImmo-XML-Export" },
-      { href: "/blog/openimmo-schnittstelle-erklaert", label: "Ratgeber: OpenImmo-Schnittstelle erklärt" },
+      { href: "/blog/openimmo-schnittstelle-erklaert", label: "OpenImmo-Schnittstelle mit XML-Beispiel" },
       { href: "/wissen/glossar", label: "Glossar" },
     ],
     published: "2026-12-19",

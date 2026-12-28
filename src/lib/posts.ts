@@ -16,6 +16,7 @@ export type Block =
   | { type: "steps"; heading?: string; intro?: string; items: { title: string; text: string }[] }
   | { type: "table"; heading?: string; intro?: string; columns: string[]; rows: string[][] }
   | { type: "callout"; tone?: "info" | "tip" | "warning"; title: string; body: string }
+  | { type: "code"; heading?: string; intro?: string; label: string; code: string }
   | { type: "image"; src: string; alt: string }
   | { type: "cards"; heading?: string; items: { title: string; text: string }[] }
   | { type: "compare"; heading?: string; left: { title: string; items: string[] }; right: { title: string; items: string[] } };

@@ -173,6 +173,16 @@ export function BlockView({ block }: { block: Block }) {
           </div>
         </section>
       );
+    case "code":
+      return (
+        <section className="pb-section">
+          <H text={block.heading} />
+          {block.intro ? <Rich text={block.intro} /> : null}
+          <pre className="pb-code" tabIndex={0} role="group" aria-label={block.label}>
+            <code>{block.code}</code>
+          </pre>
+        </section>
+      );
     case "callout":
       return (
         <aside className={`pb-callout tone-${block.tone ?? "info"}`}>

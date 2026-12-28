@@ -1,13 +1,14 @@
 {
   "slug": "openimmo-schnittstelle-erklaert",
-  "title": "OpenImmo-Schnittstelle erklärt: Neubauprojekte auf Portale exportieren",
-  "seoTitle": "OpenImmo-Schnittstelle: Neubau-Export auf Portale",
-  "description": "OpenImmo-Schnittstelle erklärt: Aufbau der XML, Neubauprojekt und Einheiten, Bilder, Statusänderungen und typische Fehler beim Export auf Portale.",
+  "title": "OpenImmo-Schnittstelle erklärt: Aufbau und XML-Beispiel für Neubauprojekte",
+  "seoTitle": "OpenImmo-Schnittstelle: XML-Beispiel für den Neubau",
+  "description": "OpenImmo-XML verstehen: Aufbau, kommentiertes Beispiel für ein Neubauprojekt mit Wohnungen, Bilder, Statuswechsel und typische Fehler.",
   "date": "2026-09-08",
   "category": "Technik",
   "keyword": "openimmo schnittstelle",
   "keywords": [
     "openimmo export",
+    "openimmo xml beispiel",
     "openimmo xml",
     "neubauprojekt portale",
     "immobilienportale schnittstelle",
@@ -81,6 +82,64 @@
           "steuert, was beim Portal passiert"
         ]
       ]
+    },
+    {
+      "type": "code",
+      "heading": "OpenImmo-XML: Beispiel für ein Neubauprojekt",
+      "intro": "Projekt, Firma und Werte sind erfunden. Aufbau und Feldnamen entsprechen dem, was unser Export für OpenImmo 1.2.7 schreibt. Die zweite Wohnung ist gekürzt: Wo ein Kommentar steht, müssen in einer echten Datei die vollständigen Angaben stehen.",
+      "label": "OpenImmo-XML mit zwei Wohnungen",
+      "code": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<openimmo>\n  <uebertragung art=\"OFFLINE\" umfang=\"VOLL\" modus=\"NEW\" version=\"1.2.7\" sendersoftware=\"Beispiel\" senderversion=\"1.0\" timestamp=\"2026-12-28T09:00:00Z\"/>\n  <anbieter>\n    <firma>Muster Wohnbau GmbH</firma>\n    <openimmo_anid>lindenhof</openimmo_anid>\n    <immobilie>\n      <objektkategorie>\n        <nutzungsart WOHNEN=\"true\" GEWERBE=\"false\"/>\n        <vermarktungsart KAUF=\"true\" MIETE_PACHT=\"false\"/>\n        <objektart><wohnung wohnungtyp=\"ETAGE\"/></objektart>\n      </objektkategorie>\n      <geo>\n        <plz>12345</plz>\n        <ort>Musterstadt</ort>\n        <strasse>Musterweg 1</strasse>\n        <etage>1</etage>\n      </geo>\n      <kontaktperson>\n        <email_direkt>vertrieb@example.com</email_direkt>\n        <name>Vertriebsteam Lindenhof</name>\n        <firma>Muster Wohnbau GmbH</firma>\n      </kontaktperson>\n      <preise>\n        <kaufpreis>489000</kaufpreis>\n        <waehrung iso_waehrung=\"EUR\"/>\n      </preise>\n      <flaechen>\n        <wohnflaeche>78.4</wohnflaeche>\n        <anzahl_zimmer>3</anzahl_zimmer>\n      </flaechen>\n      <zustand_angaben>\n        <baujahr>2026</baujahr>\n        <energiepass>\n          <epart>BEDARF</epart>\n          <endenergiebedarf>24</endenergiebedarf>\n          <primaerenergietraeger>Umweltwärme</primaerenergietraeger>\n          <wertklasse>A+</wertklasse>\n          <baujahr>2026</baujahr>\n          <epasstext>Ausstellungsdatum: 02.11.2026 · Jahres-Primärenergie: 18 kWh/(m²·a)</epasstext>\n        </energiepass>\n        <verkaufstatus stand=\"OFFEN\"/>\n      </zustand_angaben>\n      <freitexte>\n        <objekttitel>Beispielprojekt Lindenhof · WE 1.01</objekttitel>\n      </freitexte>\n      <verwaltung_objekt>\n        <objektadresse_freigeben>true</objektadresse_freigeben>\n      </verwaltung_objekt>\n      <verwaltung_techn>\n        <objektnr_extern>WE 1.01</objektnr_extern>\n        <aktion aktionart=\"CHANGE\"/>\n        <openimmo_obid>lindenhof-we-101</openimmo_obid>\n        <kennung_ursprung>Beispiel</kennung_ursprung>\n        <stand_vom>2026-12-28</stand_vom>\n      </verwaltung_techn>\n    </immobilie>\n    <immobilie>\n      <!-- objektkategorie, geo und kontaktperson wie bei WE 1.01 -->\n      <preise>\n        <kaufpreis>352000</kaufpreis>\n        <waehrung iso_waehrung=\"EUR\"/>\n      </preise>\n      <flaechen>\n        <wohnflaeche>54.1</wohnflaeche>\n        <anzahl_zimmer>2</anzahl_zimmer>\n      </flaechen>\n      <zustand_angaben>\n        <!-- baujahr und energiepass wie bei WE 1.01 -->\n        <verkaufstatus stand=\"RESERVIERT\"/>\n      </zustand_angaben>\n      <!-- freitexte und verwaltung_objekt wie bei WE 1.01 -->\n      <verwaltung_techn>\n        <objektnr_extern>WE 1.02</objektnr_extern>\n        <aktion aktionart=\"CHANGE\"/>\n        <openimmo_obid>lindenhof-we-102</openimmo_obid>\n        <kennung_ursprung>Beispiel</kennung_ursprung>\n        <stand_vom>2026-12-28</stand_vom>\n      </verwaltung_techn>\n    </immobilie>\n  </anbieter>\n</openimmo>"
+    },
+    {
+      "type": "table",
+      "heading": "Das Beispiel Block für Block",
+      "columns": [
+        "Block",
+        "Was drinsteht",
+        "Worauf es im Neubau ankommt"
+      ],
+      "rows": [
+        [
+          "uebertragung",
+          "umfang VOLL oder TEIL, dazu die Version",
+          "VOLL heißt: Die Datei enthält den ganzen Bestand"
+        ],
+        [
+          "anbieter",
+          "Firma und Anbieterkennung",
+          "openimmo_anid stimmen Sie mit dem Portal ab"
+        ],
+        [
+          "objektkategorie",
+          "Wohnen, Kauf, Art der Wohnung",
+          "ETAGE, ERDGESCHOSS oder SOUTERRAIN ergibt sich aus der Etage"
+        ],
+        [
+          "geo",
+          "Adresse und Etage",
+          "Bei allen Wohnungen eines Hauses gleich, nur die Etage wechselt"
+        ],
+        [
+          "preise und flaechen",
+          "Kaufpreis, Wohnfläche, Zimmer",
+          "Punkt statt Komma, ohne Tausenderpunkt und ohne Einheit"
+        ],
+        [
+          "zustand_angaben",
+          "Baujahr, Energieausweis, Verkaufsstand",
+          "verkaufstatus kennt OFFEN, RESERVIERT und VERKAUFT"
+        ],
+        [
+          "verwaltung_techn",
+          "Objektnummer, Aktion, eindeutige Kennung, Datum",
+          "An diesen Angaben erkennt das Portal die Wohnung wieder"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Wenn eine Wohnung verkauft ist: Voll- und Teilübertragung",
+      "body": "Angenommen, WE 1.02 wird beurkundet. Bei der **Vollübertragung** schickt die Software wieder die ganze Datei. WE 1.01 bleibt gleich, bei WE 1.02 ändern sich nur zwei Zeilen: verkaufstatus steht auf VERKAUFT, stand_vom bekommt das neue Datum. Soll das Inserat verschwinden, fehlt WE 1.02 in der nächsten Vollübertragung.\n\nBei der **Teilübertragung** steht oben umfang=\"TEIL\", und die Datei enthält nur WE 1.02. Mit aktionart=\"CHANGE\" wird der Datensatz geändert, mit aktionart=\"DELETE\" gelöscht. Fehlende Wohnungen bleiben in diesem Fall unverändert.\n\nWas ein Portal mit VERKAUFT macht, ob es das Inserat kennzeichnet oder abschaltet, regelt das Portal. Fragen Sie das vor dem ersten Import. Der Export von flatplan.de arbeitet mit Vollübertragungen."
     },
     {
       "type": "text",
@@ -256,5 +315,5 @@
     "title": "Ein Bestand für Website und Portale",
     "text": "Pflegen Sie Wohnungen, Preise und Status an einer Stelle und exportieren Sie per OpenImmo an Portale. Wir zeigen Ihnen, wie der Export mit flatplan.de für Ihr Projekt aussieht."
   },
-  "updated": "2026-12-22"
+  "updated": "2026-12-28"
 }
