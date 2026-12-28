@@ -72,6 +72,7 @@ export default function Page() {
         { q: "Kann die Geschäftsführung den Stand per Mail bekommen?", a: "Ja, über den Wochenbericht. Sie schalten den Vertriebsstand je Projekt dazu und sehen dabei, wer den Bericht erhält." },
       ]}
       related={[
+        { href: "/vorverkaufsquote-rechner", label: "Vorverkaufsquote-Rechner" },
         { href: "/funktionen/live-status", label: "Live-Status" },
         { href: "/funktionen/lead-generierung", label: "Anfragen und Nachrücker" },
         { href: "/funktionen/fragebogen-und-berichte", label: "Wochenbericht" },

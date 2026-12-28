@@ -83,6 +83,24 @@ export default function LivingConfiguratorPage() {
         </UseCase>
       </Section>
 
+      <Section id="bemusterung" labelledBy="bemusterung-title">
+        <h2 id="bemusterung-title" className="type-section">
+          Welche Wohnung ist noch nicht bemustert?
+        </h2>
+        <div className="stack text-body" style={{ marginTop: "1.25rem" }}>
+          <p>Die Seite „Bemusterung“ im Dashboard listet alle Wohnungen mit Ausstattungswahl, mit Frist und Stand.</p>
+          <CheckList
+            items={[
+              "Eigene Frist je Wohnung oder eine Frist für alle offenen Wohnungen eines Hauses",
+              "Ohne eigene Frist gilt das Datum, das im Configurator hinterlegt ist",
+              "Interessenten sehen die Frist ihrer Wohnung in der Auswahl ohne 3D",
+              "„Festgelegt am“ trägt Ihr Team ein, sobald die Auswahl abgestimmt ist",
+            ]}
+          />
+          <p>Es gehen keine Erinnerungen per E-Mail raus, und nach Ablauf der Frist wird die Auswahl nicht gesperrt.</p>
+        </div>
+      </Section>
+
       <Section tone="page" labelledBy="interessent-title">
         <PanelHead id="interessent-title" title="Im 3D-Modell: was Interessenten tun können." aside={<p>Im Browser, ohne App und ohne Plug-in, auf Smartphone, Tablet und Desktop.</p>} />
         <div className="panel-body grid grid-3">

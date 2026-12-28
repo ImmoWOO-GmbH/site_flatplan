@@ -20,6 +20,7 @@ export function GET() {
     ...navGroups.flatMap((g) => [`## ${g.label}`, "", ...g.items.map((i) => `- [${i.label}](${site.url}${i.href}): ${i.desc ?? ""}`), ""]),
     "## Angebot",
     "",
+    `- [Vorverkaufsquote-Rechner](${site.url}/vorverkaufsquote-rechner): Quote nach Volumen und Wohnungen, Fehlbetrag bis zum Ziel und nötige Verkäufe`,
     `- [Preise](${site.url}/preise): individuell, ab 6.500 € für ein Projekt mit 10 Wohnungen`,
     `- [Ablauf und Unterlagen](${site.url}/ablauf)`,
     `- [Wohnungsfinder auswählen](${site.url}/wohnungsfinder-auswaehlen)`,

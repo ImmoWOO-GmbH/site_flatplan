@@ -59,6 +59,7 @@ export const wissenNav: NavGroup = {
     { href: "/faq", label: "Häufige Fragen", desc: "Technik, Ablauf, Datenschutz" },
     { href: "/anleitungen", label: "Anleitungen", desc: "Einbinden, pflegen, anbinden" },
     { href: "/wohnungsfinder-auswaehlen", label: "Finder auswählen", desc: "Kriterien und Checkliste" },
+    { href: "/vorverkaufsquote-rechner", label: "Vorverkaufsquote-Rechner", desc: "Quote, Fehlbetrag, nötige Verkäufe" },
     { href: "/wissen/glossar", label: "Glossar", desc: "Begriffe von WE bis OpenImmo" },
     { href: "/ueber-uns", label: "Über uns", desc: "Immowoo Group GmbH, Grünwald" },
   ],

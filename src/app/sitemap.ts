@@ -41,6 +41,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/bautraeger-vertriebssoftware-vergleich", priority: 0.8, changeFrequency: "monthly" },
     { path: "/interaktiver-wohnungsfinder", priority: 0.8, changeFrequency: "monthly" },
     { path: "/verfuegbarkeitsliste-neubau-online", priority: 0.9, changeFrequency: "monthly" },
+    { path: "/vorverkaufsquote-rechner", priority: 0.8, changeFrequency: "monthly" },
     { path: "/wohnungsfinder-eigenbau-oder-anbieter", priority: 0.9, changeFrequency: "monthly" },
     { path: "/integrationen/onoffice", priority: 0.7, changeFrequency: "monthly" },
     { path: "/integrationen/propstack", priority: 0.7, changeFrequency: "monthly" },

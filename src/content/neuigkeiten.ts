@@ -3,6 +3,20 @@ export type Neuigkeit = { datum: string; titel: string; text: string; href: stri
 // Neueste zuerst. Nur Dinge, die auf der Seite bereits nutzbar sind.
 export const NEUIGKEITEN: Neuigkeit[] = [
   {
+    datum: "2026-12-28",
+    titel: "Rechner für die Vorverkaufsquote",
+    text: "Quote nach Volumen und Wohnungen, fehlender Betrag bis zur Vorgabe der Bank und Zahl der nötigen Verkäufe, mit Rechenweg und ohne Anmeldung.",
+    href: "/vorverkaufsquote-rechner",
+    linkText: "Quote berechnen",
+  },
+  {
+    datum: "2026-12-28",
+    titel: "Bemusterung: Frist und Stand je Wohnung",
+    text: "Das Dashboard zeigt für jede Wohnung mit Ausstattungswahl die Frist und ob die Auswahl festgelegt ist. Eine Frist lässt sich auch für ein ganzes Haus setzen.",
+    href: "/funktionen/living-configurator#bemusterung",
+    linkText: "Bemusterung ansehen",
+  },
+  {
     datum: "2026-12-22",
     titel: "Vertriebsstand mit Vorverkaufsquote und Nachrückliste",
     text: "Das Dashboard zeigt Verkaufsvolumen und Vorverkaufsquote eines Projekts, zum Drucken oder als CSV. Je Wohnung listet es passende Interessenten aus Anfragen und Fragebogen.",
