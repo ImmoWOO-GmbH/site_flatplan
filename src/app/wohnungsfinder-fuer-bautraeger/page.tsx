@@ -6,9 +6,10 @@ import JsonLd from "@/components/JsonLd";
 import { pageMetadata, site } from "@/lib/site";
 import { trail } from "@/lib/crumbs";
 import { faqSchema, type FaqItem } from "@/lib/faq";
-import { ButtonLink, CheckList, ExternalButton, PageHead, PanelHead, Section } from "@/components/site/blocks";
+import { ButtonLink, CheckList, ExternalButton, IconCard, PageHead, PanelHead, Section } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import { IconCrm, IconDatabase, IconFacade, IconLayers, IconLeads, IconShield } from "@/components/icons";
 
 export const metadata: Metadata = pageMetadata({
   title: "Neubau-Vertrieb ohne PDF-Preisliste",
@@ -36,6 +37,10 @@ const faqs: FaqItem[] = [
     q: "Was kostet das?",
     a: "Einmaliges Setup plus monatliche Lizenz nach Wohneinheiten, Häusern und Ansichten. Ab 6.500 € für ein Projekt mit 10 Wohnungen, der genaue Preis ist individuell. Die Systematik steht unter Preise.",
   },
+  {
+    q: "Was ist ein interaktiver Wohnungsfinder für Bauträger?",
+    a: "Eine Webanwendung, in der Interessenten Wohnungen auf der Fassade oder im Etagenplan wählen und Grundriss, Fläche, Preis und Status sehen. Der Bauträger pflegt die Daten einmal, der Finder zeigt sie live.",
+  },
 ];
 
 const alltag: [string, string, string][] = [
@@ -61,9 +66,9 @@ export default function Page() {
         </div>
       </PageHead>
 
-      <Section labelledBy="nutzen-title">
+      <Section labelledBy="alltag-title">
         <Image src="/images/wohnungsfinder-fuer-bautraeger-hero.webp" alt="Zwei Wohntürme im Wohnungsfinder, Einheiten farbig nach Status markiert" width={1600} height={900} sizes="(min-width: 1200px) 1152px, 100vw" style={{ width: "100%", height: "auto", borderRadius: 12, marginBottom: "3rem" }} priority />
-        <PanelHead id="nutzen-title" title="PDF-Preisliste oder Wohnungsfinder: der Alltag im Vergleich." />
+        <PanelHead id="alltag-title" title="PDF-Preisliste oder Wohnungsfinder: der Alltag im Vergleich." />
         <div className="pb-table">
           <table>
             <thead>
@@ -88,9 +93,21 @@ export default function Page() {
         </div>
       </Section>
 
+      <Section labelledBy="nutzen-title">
+        <PanelHead id="nutzen-title" title="Was der Wohnungsfinder im Neubauvertrieb ändert." />
+        <div className="panel-body grid grid-3">
+          <IconCard icon={<IconFacade size={20} />} title="Wohnung auf der Fassade" text="Jede Einheit ist anklickbar, mit Grundriss, Fläche, Preis und Status. Dazu Filter und Etagenpläne." />
+          <IconCard icon={<IconLayers size={20} />} title="Live-Status" text="Frei, reserviert, verkauft: Käufer und Vertrieb sehen denselben Stand, ohne Rückfrage." />
+          <IconCard icon={<IconLeads size={20} />} title="Anfragen mit Wohnungsnummer" text="Jede Anfrage nennt die gewählte Einheit. Exposé-Gate mit Double-Opt-in, Suchagent und Terminbuchung sind möglich." />
+          <IconCard icon={<IconDatabase size={20} />} title="Eine Datenbasis" text="Exposé, Preisliste und QR-Code stammen aus den Live-Daten. Export auch als OpenImmo-XML." />
+          <IconCard icon={<IconCrm size={20} />} title="CRM optional" text="Anfragen lassen sich an onOffice, Propstack oder Flowfact übergeben, wenn Ihr Vertrieb dort arbeitet." />
+          <IconCard icon={<IconShield size={20} />} title="Datenschutz im Betrieb" text="Hosting in Deutschland, Messung ohne Cookie-Banner." />
+        </div>
+      </Section>
+
       <Section tone="page" labelledBy="vergleich-title">
         <h2 id="vergleich-title" className="type-section">
-          Was dafür im Finder steckt.
+          Wohnungsfinder statt PDF-Preisliste.
         </h2>
         <div className="stack text-body" style={{ marginTop: "1.25rem" }}>
           <CheckList

@@ -138,10 +138,10 @@ export default function RundgangPage() {
               Besichtigen ohne Musterwohnung.
             </h2>
             <p className="type-lead" style={{ marginTop: "1.25rem" }}>
-              Eine Musterwohnung kommt spät und zeigt nur einen Grundriss. Die virtuelle Besichtigung zeigt von Anfang an jede Wohnung, für die ein Rundgang erstellt wurde.
+              Eine Musterwohnung muss gebaut, eingerichtet, betreut und irgendwann verkauft werden. Sie kommt spät und zeigt nur einen Grundriss.
             </p>
             <p className="text-body" style={{ marginTop: "1rem", lineHeight: 1.7 }}>
-              Den Vergleich mit Kosten und Zeitpunkt lesen Sie unter{" "}
+              Die virtuelle Besichtigung zeigt dagegen von Anfang an jede Wohnung, für die ein Rundgang erstellt wurde. Den Vergleich mit Kosten und Zeitpunkt lesen Sie unter{" "}
               <Link href="/blog/virtuelle-musterwohnung" className="inline-link">
                 Virtuelle Musterwohnung oder gebaute
               </Link>
