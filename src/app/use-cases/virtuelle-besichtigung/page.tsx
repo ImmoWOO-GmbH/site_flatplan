@@ -149,6 +149,10 @@ export default function RundgangPage() {
               <Link href="/blog/virtueller-rundgang-neubau" className="inline-link">
                 Virtueller Rundgang vor Fertigstellung
               </Link>
+              . Die Wege für fertige und geplante Wohnungen Schritt für Schritt:{" "}
+              <Link href="/blog/virtuelle-wohnungsbesichtigung-erstellen" className="inline-link">
+                Virtuelle Wohnungsbesichtigung erstellen
+              </Link>
               .
             </p>
           </div>

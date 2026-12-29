@@ -545,6 +545,17 @@ export default function Home() {
               </Link>
             ))}
           </div>
+          <p className="text-body" style={{ marginTop: "1.75rem", lineHeight: 1.8, maxWidth: "62rem" }}>
+            Oft gelesen:{" "}
+            <Link href="/blog/3d-grundriss-erstellen" className="inline-link">3D-Grundriss erstellen lassen</Link>,{" "}
+            <Link href="/blog/grundriss-visualisierung-neubau" className="inline-link">Grundriss visualisieren</Link>,{" "}
+            <Link href="/integrationen/openimmo" className="inline-link">OpenImmo-Schnittstelle</Link>,{" "}
+            <Link href="/blog/virtuelle-wohnungsbesichtigung-erstellen" className="inline-link">virtuelle Wohnungsbesichtigung erstellen</Link>,{" "}
+            <Link href="/blog/virtuelle-musterwohnung" className="inline-link">Musterwohnung für Bauträger</Link>,{" "}
+            <Link href="/blog/expose-neubau-erstellen" className="inline-link">Exposé Neubau</Link>,{" "}
+            <Link href="/blog/neubau-vermarkten-leitfaden" className="inline-link">Neubauprojekt vermarkten</Link> und{" "}
+            <Link href="/blog/bautraegerfinanzierung-grundlagen" className="inline-link">Bauträgerfinanzierung</Link>.
+          </p>
         </div>
       </Section>
       ) : null}

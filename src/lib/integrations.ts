@@ -115,11 +115,11 @@ export const integrations: Integration[] = [
     slug: "openimmo",
     name: "OpenImmo",
     kind: "standard",
-    title: "OpenImmo-Export aus dem Wohnungsfinder",
+    title: "OpenImmo-Schnittstelle: Export aus dem Wohnungsfinder",
     description:
-      "Wohnungsdaten einmal pflegen und als OpenImmo-XML ausgeben: Vorprüfung, Feed mit API-Schlüssel, Felder und Grenzen des Exports.",
-    h1: "OpenImmo-Export aus dem Wohnungsfinder.",
-    lead: "Der Wohnungsfinder kann dieselben Wohnungsdaten als OpenImmo-XML ausgeben. Sie pflegen die Einheiten einmal im Dashboard.",
+      "OpenImmo-Schnittstelle im Wohnungsfinder: Wohnungsdaten einmal pflegen und als OpenImmo-XML ausgeben. Vorprüfung, Feed mit API-Schlüssel, Felder, Grenzen.",
+    h1: "OpenImmo-Schnittstelle: Export aus dem Wohnungsfinder.",
+    lead: "Über die OpenImmo-Schnittstelle gibt der Wohnungsfinder dieselben Wohnungsdaten als OpenImmo-XML aus, die auch auf der Fassade stehen. Sie pflegen die Einheiten einmal im Dashboard.",
     facts: [
       {
         text: "OpenImmo ist ein Standard für den Datenaustausch in der Immobilienwirtschaft zwischen Maklersoftware und Internetportalen. Gepflegt wird er vom OpenImmo e.V.",
@@ -151,6 +151,7 @@ export const integrations: Integration[] = [
     ],
     status: "Export verfügbar. Welche Version und welche Felder Ihr Zielsystem erwartet, stimmen wir vorab ab.",
     faq: [
+      { q: "Was ist die OpenImmo-Schnittstelle?", a: "Der Weg, auf dem eine Software Immobiliendaten im OpenImmo-Format an Portale oder andere Programme übergibt, als XML-Datei mit festgelegten Feldern. Bei flatplan ist das ein Export: als ZIP zum Herunterladen oder als Feed, den das Zielsystem mit einem API-Schlüssel abruft." },
       { q: "Was ist OpenImmo-XML?", a: "OpenImmo ist ein Standard für den Datenaustausch zwischen Maklersoftware und Portalen, gepflegt vom OpenImmo e.V. Die XML-Version ist weit verbreitet. Der Wohnungsfinder gibt seine Wohnungsdaten in diesem Format aus." },
       { q: "Wohin kann ich den Export senden?", a: "An Portale und Software, die OpenImmo annehmen. Ob und wie ein bestimmtes Portal Dateien akzeptiert, bestimmt das Portal." },
       { q: "Ist der Export zertifiziert?", a: "Wir behaupten keine Zertifizierung. Wir geben die Daten im OpenImmo-Format aus und stimmen Version und Felder mit Ihnen ab." },

@@ -1,8 +1,8 @@
 {
   "slug": "3d-grundriss-erstellen",
-  "title": "3D-Grundriss erstellen lassen: Ablauf, Daten, Einsatz im Vertrieb",
-  "seoTitle": "3D-Grundriss erstellen lassen: Ablauf und Daten",
-  "description": "3D-Grundriss erstellen lassen für den Neubau: welche Varianten es gibt, welche Pläne nötig sind und wie Sie Grundrisse in Exposé und Wohnungsfinder nutzen.",
+  "title": "3D-Grundriss erstellen lassen: Wege, Kosten, Ablauf und Einsatz im Vertrieb",
+  "seoTitle": "3D-Grundriss erstellen lassen: Wege, Kosten, Ablauf",
+  "description": "3D-Grundriss erstellen lassen oder selbst zeichnen: drei Wege im Vergleich, Kosten ab 89 € je Grundriss, nötige Pläne und der Ablauf bis zur fertigen Datei.",
   "date": "2026-07-28",
   "category": "Visualisierung",
   "keyword": "3d grundriss erstellen",
@@ -12,11 +12,13 @@
     "2d grundriss vs 3d",
     "3d grundriss erstellen lassen",
     "isometrischer grundriss",
-    "grundriss neubau"
+    "grundriss neubau",
+    "3d grundriss erstellen lassen kosten",
+    "grundriss in 3d umwandeln"
   ],
   "image": "3d-grundriss-erstellen.webp",
   "imageAlt": "Fotorealistischer isometrischer 3D-Grundriss einer möblierten Dreizimmerwohnung von oben mit weichen Schatten",
-  "intro": "Einen 3D-Grundriss erstellen zu lassen gehört im Neubau inzwischen zum Standard der Vermarktung. Der Grund ist einfach: Vor Baubeginn gibt es nichts zu besichtigen. Käufer müssen sich eine Wohnung vorstellen, die nur als Plan existiert, und ein technischer 2D-Grundriss mit Wandstärken und Maßketten hilft dabei nur begrenzt.\n\nEin 3D-Grundriss zeigt Räume, Proportionen, Möblierbarkeit und Lichtverhältnisse auf einen Blick. Er beantwortet die Fragen, die Käufer sonst im Beratungsgespräch stellen: Passt das Sofa an diese Wand? Wie groß wirkt das Bad wirklich? Wo liegt der Balkon im Verhältnis zur Küche?\n\nDieser Beitrag erklärt die Varianten vom 2D- bis zum isometrischen 3D-Grundriss, die Unterlagen, die ein Visualisierer braucht, den typischen Ablauf mit Abstimmungsrunden und den sinnvollen Einsatz in Exposé, Wohnungsfinder und Verkaufsbüro.",
+  "intro": "**Kurz beantwortet:** Einen 3D-Grundriss bekommen Sie auf drei Wegen. Sie zeichnen ihn selbst in einer Planungssoftware, Sie geben ihn als Einzelauftrag an einen Zeichenservice, oder Sie lassen ihn für ein ganzes Neubauprojekt zusammen mit dem 3D-Modell erstellen. Für eine einzelne Wohnung reicht der Zeichenservice, bei unserer Schwestermarke FotoEstate ab 89 € netto je 3D-Grundriss. Bei vielen Wohnungen lohnt es sich, die Grundrisse aus einem Modell zu erzeugen und je Wohnung mit Preis und Status zu verknüpfen.\n\nEinen 3D-Grundriss erstellen zu lassen gehört im Neubau inzwischen zum Standard der Vermarktung. Der Grund ist einfach: Vor Baubeginn gibt es nichts zu besichtigen. Käufer müssen sich eine Wohnung vorstellen, die nur als Plan existiert, und ein technischer 2D-Grundriss mit Wandstärken und Maßketten hilft dabei nur begrenzt.\n\nEin 3D-Grundriss zeigt Räume, Proportionen, Möblierbarkeit und Lichtverhältnisse auf einen Blick. Er beantwortet die Fragen, die Käufer sonst im Beratungsgespräch stellen: Passt das Sofa an diese Wand? Wie groß wirkt das Bad wirklich? Wo liegt der Balkon im Verhältnis zur Küche?\n\nDieser Beitrag erklärt die Varianten vom 2D- bis zum isometrischen 3D-Grundriss, die Unterlagen, die ein Visualisierer braucht, den typischen Ablauf mit Abstimmungsrunden und den sinnvollen Einsatz in Exposé, Wohnungsfinder und Verkaufsbüro.",
   "takeaways": [
     "Ein 3D-Grundriss übersetzt technische Pläne in ein Bild, das Käufer ohne Vorkenntnisse verstehen.",
     "Grundlage sind aktuelle Werk- oder Genehmigungspläne als DWG oder PDF, ergänzt um Ausstattungsangaben.",
@@ -25,6 +27,51 @@
     "Planänderungen sollten von Anfang an eingeplant werden, damit Grundrisse aktuell bleiben."
   ],
   "sections": [
+    {
+      "type": "table",
+      "heading": "3D-Grundriss erstellen: drei Wege im Vergleich",
+      "intro": "Welcher Weg passt, entscheidet sich an der Zahl der Wohnungen und daran, wofür Sie den Grundriss brauchen.",
+      "columns": [
+        "Weg",
+        "Passt für",
+        "Was Sie liefern",
+        "Ergebnis",
+        "Kosten"
+      ],
+      "rows": [
+        [
+          "Selbst zeichnen mit Planungssoftware",
+          "Erste Idee, eigene Wohnung, privater Umbau",
+          "Maße oder einen Plan und die Zeit für Zeichnen und Möblieren",
+          "Darstellung im Stil des Programms. Die Genauigkeit hängt von Ihren Eingaben ab.",
+          "Je nach Programm kostenlos oder im Abo"
+        ],
+        [
+          "Zeichenservice als Einzelauftrag",
+          "Makler und Eigentümer mit einzelnen Wohnungen oder Häusern",
+          "Eine Vorlage: Bauplan, alter Grundriss oder Skizze mit Maßen",
+          "3D-Grundriss als Bilddatei für Exposé und Portal",
+          "Bei FotoEstate ab 89 € netto je 3D-Grundriss, 2D ab 19 € (Stand 29.12.2026)"
+        ],
+        [
+          "Im Projekt mit 3D-Modell und Wohnungsfinder",
+          "Bauträger und Projektentwickler mit vielen Wohnungen",
+          "Grundrisse, Ansichten und die Wohnungsliste",
+          "3D-Grundriss, Fassadenrendering und 360°-Rundgang aus einem Modell, je Wohnung verknüpft mit Preis und Status",
+          "flatplan ab 6.500 € für ein Projekt mit 10 Wohnungen, der genaue Preis ist individuell"
+        ]
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Was kostet es, einen 3D-Grundriss erstellen zu lassen?",
+      "body": "Der Preis hängt davon ab, ob Sie eine einzelne Zeichnung brauchen oder ein ganzes Projekt.\n\n**Einzelne Wohnung oder einzelnes Haus:** Unsere Schwestermarke FotoEstate zeichnet aus Ihrer Vorlage einen isometrischen 3D-Grundriss ab 89 € netto je Grundriss. Ein 2D-Grundriss beginnt dort bei 19 €, eine möblierte Fassung bei 29 €. Den Endpreis bestimmen die Qualität der Vorlage und die Zahl der Räume. Die Angaben stammen von der Seite [Grundriss erstellen lassen bei FotoEstate](https://fotoestate.de/lp/grundriss-erstellen-lassen?utm_source=flatplan&utm_medium=referral&utm_campaign=blog-3d-grundriss-erstellen), Stand 29.12.2026 (Angebot der Immowoo Group).\n\n**Neubauprojekt mit vielen Wohnungen:** Hier werden Grundrisse selten einzeln kalkuliert. Aus den Plänen entsteht ein 3D-Modell, aus dem Fassadenansichten, Grundrisse und Rundgänge gerendert werden. Der Wohnungsfinder von flatplan beginnt bei 6.500 € für ein Projekt mit 10 Wohnungen. Der genaue Preis ist individuell und steht fest, sobald Einheiten und Ansichten klar sind. Mehr dazu auf der Seite [Preise](/preise).\n\nDen Aufwand treiben vor allem diese Punkte:\n\n- Zahl der unterschiedlichen Wohnungstypen und gespiegelten Varianten\n- Qualität der Vorlage: CAD-Daten sind schneller verarbeitet als ein fotografierter Papierplan\n- Möblierung und Materialien je Raum\n- Zahl der Korrekturrunden und spätere Planänderungen\n- Ausgabeformate, etwa Druckdatei, Webbild oder Modell für den Wohnungsfinder\n\nWas eine vollständige Bildwelt aus Außen- und Innenansichten kostet und wovon das abhängt, steht im Beitrag [3D-Visualisierung im Neubau](/blog/3d-visualisierung-neubau-kosten)."
+    },
+    {
+      "type": "text",
+      "heading": "Grundriss in 3D umwandeln: vom 2D-Plan zum Modell",
+      "body": "Ein 3D-Grundriss entsteht fast immer aus einem 2D-Plan. Die Wände werden nachgezeichnet und in die Höhe gezogen, Türen und Fenster eingesetzt, danach kommen Böden, Möbel und Licht dazu.\n\nDamit das Ergebnis stimmt, braucht es neben dem Plan drei Angaben: die Raumhöhe, die Höhe von Fensterbrüstungen und Türen und mindestens ein gesichertes Maß, an dem der Plan skaliert wird. Liegt nur ein Foto oder Scan eines Papierplans vor, reicht das als Vorlage, wenn der Maßstab oder eine Maßkette lesbar ist.\n\nManche Programme erzeugen aus einem hochgeladenen Plan automatisch ein Modell. Das geht schnell und reicht für einen ersten Eindruck. Prüfen Sie das Ergebnis aber gegen die Maße im Plan, bevor Sie es Interessenten zeigen: Schrägen, Versprünge und Wandstärken werden dabei oft vereinfacht."
+    },
     {
       "type": "text",
       "heading": "2D, 3D und isometrisch: die Varianten des Grundrisses",
@@ -194,6 +241,18 @@
   ],
   "faq": [
     {
+      "q": "Was kostet es, einen 3D-Grundriss erstellen zu lassen?",
+      "a": "Als Einzelauftrag bei unserer Schwestermarke FotoEstate ab 89 € netto je 3D-Grundriss, ein 2D-Grundriss ab 19 € (Stand 29.12.2026). Für Neubauprojekte entstehen die Grundrisse aus dem 3D-Modell. Der Wohnungsfinder von flatplan beginnt bei 6.500 € für ein Projekt mit 10 Wohnungen, der genaue Preis ist individuell."
+    },
+    {
+      "q": "Kann ich einen 3D-Grundriss selbst erstellen?",
+      "a": "Ja, mit einer Planungssoftware. Sie zeichnen die Wände nach, setzen Türen, Fenster und Möbel und erhalten eine 3D-Ansicht. Für eine erste Idee genügt das. Für Exposé und Vertrieb sollte der Grundriss maßstäblich aus dem freigegebenen Plan entstehen und die richtige Ausrichtung jeder Wohnung zeigen."
+    },
+    {
+      "q": "Wie wird aus einem 2D-Grundriss ein 3D-Grundriss?",
+      "a": "Die Wände aus dem 2D-Plan werden nachgezeichnet und in die Höhe gezogen, dann folgen Öffnungen, Böden und Möblierung. Nötig sind der Plan mit Maßstab oder Maßkette, die Raumhöhe und die Höhen von Fenstern und Türen."
+    },
+    {
       "q": "Was brauche ich, um einen 3D-Grundriss erstellen zu lassen?",
       "a": "Grundrisse, Schnitte und Ansichten als DWG oder PDF, Flächenangaben je Wohnung, Ausstattungsangaben aus der Baubeschreibung und die Himmelsrichtung. CAD-Daten beschleunigen die Arbeit."
     },
@@ -222,5 +281,6 @@
   "cta": {
     "title": "3D-Grundrisse direkt an der Wohnung",
     "text": "Sehen Sie in der Demo, wie Käufer eine Wohnung auf der Fassade anklicken und Grundriss, 3D-Ansicht und Rundgang an einer Stelle finden."
-  }
+  },
+  "updated": "2026-12-29"
 }

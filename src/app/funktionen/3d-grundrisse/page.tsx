@@ -228,6 +228,10 @@ export default function WohnungsfinderPage() {
               <Link href="/use-cases/virtuelle-besichtigung" className="inline-link">
                 Virtuelle Besichtigung
               </Link>
+              . Wege, Kosten und Ablauf für einzelne Wohnungen und ganze Projekte vergleicht der Ratgeber{" "}
+              <Link href="/blog/3d-grundriss-erstellen" className="inline-link">
+                3D-Grundriss erstellen lassen
+              </Link>
               .
             </p>
           </div>

@@ -95,7 +95,7 @@ export default async function IntegrationPage({ params }: { params: Promise<{ sl
           <p className="text-body" style={{ marginTop: "1.5rem" }}>
             Wie die Datei aussieht, zeigt das{" "}
             <Link href="/blog/openimmo-schnittstelle-erklaert" className="inline-link">
-              XML-Beispiel für ein Neubauprojekt
+              Beispiel einer OpenImmo-XML für ein Neubauprojekt, mit Format und Aufbau erklärt
             </Link>
             .
           </p>

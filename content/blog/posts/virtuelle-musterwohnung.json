@@ -1,12 +1,14 @@
 {
   "slug": "virtuelle-musterwohnung",
-  "title": "Virtuelle Musterwohnung oder gebaute: Was passt zu Ihrem Projekt?",
-  "seoTitle": "Virtuelle Musterwohnung oder gebaute: der Vergleich",
-  "description": "Virtuelle Musterwohnung oder gebaute Fläche: Unterschiede, Grenzen und Kriterien, mit denen Bauträger die passende Lösung für ihren Vertrieb wählen.",
+  "title": "Musterwohnung für Bauträger: virtuell oder gebaut?",
+  "seoTitle": "Musterwohnung für Bauträger: virtuell oder gebaut?",
+  "description": "Musterwohnung für Bauträger: wann sich eine gebaute Musterwohnung lohnt, was die virtuelle leistet und mit welchen Fragen Sie für Ihr Projekt entscheiden.",
   "date": "2026-12-17",
   "category": "Visualisierung",
   "keyword": "virtuelle musterwohnung",
   "keywords": [
+    "musterwohnung für bauträger",
+    "musterwohnung bauträger",
     "musterwohnung oder visualisierung",
     "digitale musterwohnung",
     "musterwohnung neubau kosten nutzen",
@@ -15,7 +17,7 @@
   ],
   "image": "virtuelle-musterwohnung.webp",
   "imageAlt": "Leerer, möblierter Wohnraum mit großem Fenster und Bildschirm im Tageslicht",
-  "intro": "Eine virtuelle Musterwohnung zeigt eine geplante Wohnung als begehbare digitale Darstellung, bevor gebaut ist. Die gebaute Musterwohnung zeigt Material und Raumgefühl im Original, aber erst, wenn ein Gebäudeteil steht.\n\nBeide lösen unterschiedliche Aufgaben. Entscheidend ist, in welcher Vertriebsphase die meisten Ihrer Käufer entscheiden.",
+  "intro": "**Kurz beantwortet:** Eine Musterwohnung zeigt Käufern eine Wohnung des Projekts, bevor sie ihre eigene sehen können. Bauträger haben dafür zwei Wege. Die virtuelle Musterwohnung entsteht aus den Plänen und steht ab Vertriebsstart bereit. Die gebaute Musterwohnung zeigt Material und Raumgefühl im Original, kommt aber erst, wenn ein Gebäudeteil steht. Wer vor Baubeginn verkauft, beginnt deshalb virtuell und prüft nach dem Rohbau, ob sich eine gebaute Fläche noch lohnt.\n\nEine virtuelle Musterwohnung zeigt eine geplante Wohnung als begehbare digitale Darstellung, bevor gebaut ist. Die gebaute Musterwohnung zeigt Material und Raumgefühl im Original, aber erst, wenn ein Gebäudeteil steht.\n\nBeide lösen unterschiedliche Aufgaben. Entscheidend ist, in welcher Vertriebsphase die meisten Ihrer Käufer entscheiden.",
   "takeaways": [
     "Die virtuelle Lösung steht ab Vertriebsstart zur Verfügung, die gebaute erst später.",
     "Material und Haptik kann nur ein Muster oder ein realer Raum zeigen.",
@@ -179,6 +181,14 @@
   ],
   "faq": [
     {
+      "q": "Braucht ein Bauträger eine Musterwohnung?",
+      "a": "Sie ist ein Vertriebsmittel und keine Voraussetzung für den Verkauf. Vor Baubeginn übernimmt die virtuelle Musterwohnung die Aufgabe. Eine gebaute Musterwohnung kommt in Frage, wenn nach dem Rohbau noch viele gleichartige Wohnungen zu verkaufen sind und Käufer Material und Raumhöhe erleben sollen."
+    },
+    {
+      "q": "Wann lohnt sich eine gebaute Musterwohnung?",
+      "a": "Eher bei vielen gleichartigen Einheiten und mehreren Bauabschnitten, weil die Fläche dann lange genutzt wird. Rechnen Sie vorgezogene Bauleistungen, sichere Zugänge, Betreuung, Reinigung und den späteren Verkauf der Musterwohnung selbst mit ein."
+    },
+    {
       "q": "Ersetzt eine virtuelle Musterwohnung die gebaute?",
       "a": "In der Phase vor Fertigstellung übernimmt sie einen großen Teil der Aufgabe. Materialgefühl ersetzt sie nicht."
     },
@@ -211,5 +221,6 @@
   "cta": {
     "title": "Musterwohnung am Bildschirm",
     "text": "Zeigen Sie Wohnungen mit Grundriss und Rundgang direkt am Status. Fragen Sie nach einem Beispiel für Ihr Projekt."
-  }
+  },
+  "updated": "2026-12-29"
 }

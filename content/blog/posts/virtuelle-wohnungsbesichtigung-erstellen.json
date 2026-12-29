@@ -1,0 +1,196 @@
+{
+  "slug": "virtuelle-wohnungsbesichtigung-erstellen",
+  "title": "Virtuelle Wohnungsbesichtigung erstellen: drei Wege, Schritt für Schritt",
+  "seoTitle": "Virtuelle Wohnungsbesichtigung erstellen: Anleitung",
+  "description": "Virtuelle Wohnungsbesichtigung erstellen: mit 360°-Kamera oder 3D-Scan im Bestand, aus dem 3D-Modell im Neubau oder live per Video. Schritte, Kosten, Prüfliste.",
+  "date": "2026-12-29",
+  "category": "Visualisierung",
+  "keyword": "virtuelle wohnungsbesichtigung erstellen",
+  "keywords": [
+    "virtuelle wohnungsbesichtigung erstellen",
+    "virtuelle wohnungsbesichtigung",
+    "virtuelle besichtigung erstellen",
+    "360 grad wohnungsbesichtigung",
+    "virtuelle begehung immobilien",
+    "wohnung 3d besichtigung"
+  ],
+  "image": "/images/rundgang-tablet-wohnung.webp",
+  "imageAlt": "Tablet mit 360°-Rundgang durch eine Neubauwohnung",
+  "intro": "**Kurz beantwortet:** Eine virtuelle Wohnungsbesichtigung erstellen Sie auf drei Wegen. Steht die Wohnung schon, nehmen Sie sie mit einer 360°-Kamera oder einem 3D-Scan auf und verbinden die Standpunkte zu einem Rundgang. Ist sie noch nicht gebaut, entsteht der Rundgang aus dem 3D-Modell der Planung. Der dritte Weg ist die Live-Besichtigung per Videoanruf: Sie braucht keinen Vorlauf, aber für jeden Interessenten einen Termin.\n\nWelcher Weg passt, hängt also zuerst davon ab, ob es die Wohnung schon gibt. Diese Anleitung geht alle drei Wege durch, nennt die Schritte, zeigt, was vor der Veröffentlichung geprüft sein sollte, und erklärt, wie der Rundgang zur richtigen Wohnung findet.",
+  "takeaways": [
+    "Fertige Wohnungen werden vor Ort aufgenommen, geplante Wohnungen aus dem 3D-Modell gerendert.",
+    "Je Raum braucht es mindestens einen Standpunkt, Übergänge zwischen Räumen müssen nachvollziehbar sein.",
+    "Vor der Veröffentlichung prüfen: private Details im Bild, Darstellung am Smartphone, Hinweis bei Visualisierungen.",
+    "Der Rundgang wirkt dort am besten, wo auch Grundriss, Preis und Status der Wohnung stehen."
+  ],
+  "sections": [
+    {
+      "type": "table",
+      "heading": "Drei Wege zur virtuellen Wohnungsbesichtigung",
+      "intro": "Die Wege schließen sich nicht aus. Im Neubau beginnt der Vertrieb oft mit dem Rundgang aus dem Modell und ergänzt später Aufnahmen aus der fertigen Wohnung.",
+      "columns": [
+        "Weg",
+        "Voraussetzung",
+        "Aufwand",
+        "Passt für"
+      ],
+      "rows": [
+        [
+          "360°-Fotos oder 3D-Scan, zum Beispiel mit Matterport",
+          "Die Wohnung ist fertig und zugänglich",
+          "Ein Aufnahmetermin, danach Bearbeitung",
+          "Bestand, fertige Neubauwohnung, Restvermarktung"
+        ],
+        [
+          "Rundgang aus dem 3D-Modell",
+          "Freigegebene Pläne und Angaben zur Ausstattung",
+          "Modellierung, Abstimmung und Korrektur",
+          "Neubau vor Fertigstellung, Vorverkauf"
+        ],
+        [
+          "Live per Videoanruf",
+          "Wohnung oder Baustelle zugänglich, stabile Verbindung",
+          "Kein Vorlauf, aber je Interessent ein Termin",
+          "Einzelne Interessenten, Rückfragen nach dem Rundgang"
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Fertige Wohnung: Rundgang aus 360°-Aufnahmen erstellen",
+      "intro": "So entsteht ein Rundgang, wenn die Wohnung schon steht, ob im Bestand oder nach Fertigstellung des Neubaus.",
+      "items": [
+        {
+          "title": "Wohnung vorbereiten",
+          "text": "Aufräumen, alle Lampen einschalten, Innentüren öffnen, Rollläden hochziehen. Persönliche Gegenstände, Fotos und Unterlagen wegräumen."
+        },
+        {
+          "title": "Standpunkte planen",
+          "text": "Mindestens einen Standpunkt je Raum, dazu einen an jeder Tür oder im Flur. So bleibt der Weg von Raum zu Raum nachvollziehbar."
+        },
+        {
+          "title": "Aufnehmen",
+          "text": "Kamera auf dem Stativ etwa in Augenhöhe aufstellen, auslösen und selbst aus dem Bild gehen. Bei Tageslicht aufnehmen, damit Fenster nicht ausbrennen."
+        },
+        {
+          "title": "Verbinden und beschriften",
+          "text": "In der Tour-Software die Standpunkte verknüpfen, Räume benennen und den Startpunkt festlegen. Ein 3D-Scan erledigt die Verknüpfung weitgehend selbst."
+        },
+        {
+          "title": "Prüfen",
+          "text": "Den Rundgang am Smartphone durchgehen: Spiegelungen, private Details, Kennzeichen vor dem Fenster, Personen im Bild."
+        },
+        {
+          "title": "Veröffentlichen",
+          "text": "Den Link ins Exposé, auf die Objekt- oder Projektseite und in die Antwortmail an Interessenten setzen."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Selbst aufnehmen oder erstellen lassen?",
+      "body": "Mit einer 360°-Kamera und einer Tour-Software lässt sich ein einfacher Rundgang selbst erstellen. Das lohnt sich, wenn Sie regelmäßig Wohnungen aufnehmen und jemand im Team die Aufnahmen betreut.\n\nFür einzelne Objekte ist ein Dienstleister meist der kürzere Weg. Er bringt Kamera und Erfahrung mit und liefert den fertigen Rundgang. Unsere Schwestermarke FotoEstate erstellt 3D-Rundgänge mit Matterport, laut [Preisliste von FotoEstate](https://fotoestate.de/preise?utm_source=flatplan&utm_medium=referral&utm_campaign=blog-virtuelle-wohnungsbesichtigung-erstellen) ab 199 € je Rundgang (Stand 29.12.2026, Angebot der Immowoo Group). Den Preis bestimmt dort die Zahl der Aufnahmestandpunkte und damit Raumzahl und Zuschnitt."
+    },
+    {
+      "type": "steps",
+      "heading": "Neubau: virtuelle Besichtigung erstellen, bevor gebaut ist",
+      "intro": "Solange nichts steht, kann nichts fotografiert werden. Der Rundgang wird dann aus dem 3D-Modell der Planung gerendert.",
+      "items": [
+        {
+          "title": "Planstand festlegen",
+          "text": "Grundlage sind freigegebene Pläne: Grundrisse, Schnitte und Ansichten. Ein Rundgang auf Basis eines Vorentwurfs zeigt später etwas, das so nicht gebaut wird."
+        },
+        {
+          "title": "Wohnungstypen auswählen",
+          "text": "Beginnen Sie mit den Grundrissen, die am häufigsten vorkommen oder am schwersten zu erklären sind."
+        },
+        {
+          "title": "Ausstattung bestimmen",
+          "text": "Böden, Fliesen, Türen und Sanitärobjekte folgen der Baubeschreibung. Möbel dienen der Orientierung und müssen maßstäblich sein."
+        },
+        {
+          "title": "Standpunkte setzen",
+          "text": "Wohnen, Küche, Bad, Schlafzimmer und Balkon oder Loggia, jeweils so, dass der Blick zum nächsten Raum offen ist."
+        },
+        {
+          "title": "Vorschau prüfen",
+          "text": "Planung und Vertrieb kontrollieren Fensterlagen, Türanschläge und Sichtachsen, bevor final gerendert wird."
+        },
+        {
+          "title": "Wohnungen zuordnen",
+          "text": "Jeder Rundgang wird den passenden Wohnungsnummern zugeordnet. Abweichungen wie ein gespiegelter Grundriss werden benannt."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Welche Unterlagen der Rundgang aus dem Modell braucht",
+      "body": "Für den Rundgang vor Fertigstellung brauchen Sie Grundrisse je Geschoss, Schnitte und Ansichten, die Ausstattung aus der Baubeschreibung und die Himmelsrichtung. Je vollständiger das Paket ist, desto weniger Korrekturrunden entstehen.\n\nAblauf, Zeitplan und typische Fehler beschreibt der Beitrag [Virtueller Rundgang im Neubau](/blog/virtueller-rundgang-neubau). Wer zuerst nur einen Überblick über die Wohnung zeigen will, beginnt mit einem 3D-Grundriss: [3D-Grundriss erstellen lassen](/blog/3d-grundriss-erstellen)."
+    },
+    {
+      "type": "text",
+      "heading": "Live-Besichtigung per Video",
+      "body": "Die Besichtigung per Videoanruf ist die einfachste Form. Sie gehen mit dem Smartphone durch die Wohnung oder über die Baustelle und der Interessent sieht zu und fragt nach. Das passt für einzelne Interessenten und für Rückfragen, nachdem jemand den Rundgang schon allein angesehen hat.\n\nLegen Sie vorher den Weg durch die Wohnung fest, prüfen Sie die Verbindung in jedem Raum und halten Sie Grundriss und Preisliste bereit. Wie Sie Termine ohne Musterwohnung organisieren, steht im Beitrag [Besichtigung im Neubau organisieren](/blog/besichtigung-digital-organisieren)."
+    },
+    {
+      "type": "checklist",
+      "heading": "Prüfliste vor der Veröffentlichung",
+      "items": [
+        "Im Bild sind keine persönlichen Gegenstände, Fotos oder Dokumente zu erkennen.",
+        "Bei bewohnten Wohnungen wissen die Bewohner, wo der Rundgang erscheint, und sind einverstanden.",
+        "Der Rundgang läuft auf dem Smartphone flüssig und startet im richtigen Raum.",
+        "Räume sind benannt, der Weg von Raum zu Raum ist ohne Erklärung zu finden.",
+        "Visualisierungen tragen den Hinweis, dass Baubeschreibung und Vertragspläne maßgeblich sind.",
+        "Der Link führt zur richtigen Wohnung, Grundriss, Fläche und Preis stehen daneben.",
+        "Ansprechpartner und der Weg zum Termin vor Ort sind genannt."
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "Öffentlich zeigen oder nur auf Anfrage?",
+      "body": "Bei bewohnten Bestandswohnungen ist Zurückhaltung sinnvoll. Der Rundgang zeigt, wie jemand lebt und wo was steht. Viele Anbieter geben den Link deshalb nur an Interessenten weiter, die sich gemeldet haben.\n\nIm Neubau ist es umgekehrt. Der Rundgang zeigt eine geplante Wohnung ohne Bewohner und hilft gerade denen, die das Projekt noch nicht kennen. Hier gehört er auf die Projektseite, sichtbar für alle."
+    },
+    {
+      "type": "callout",
+      "tone": "warning",
+      "title": "Eine Visualisierung ist keine Zusage",
+      "body": "Ein Rundgang aus dem Modell veranschaulicht die Planung. Verbindlich sind Baubeschreibung und Kaufvertrag. Kennzeichnen Sie Möblierung und Sonderausstattung als Beispiel. Mehr dazu im Beitrag zum [gültigen Bildstand](/blog/renderings-verbindlichkeit-bautraeger). Dies ist keine Rechtsberatung."
+    },
+    {
+      "type": "text",
+      "heading": "Den Rundgang an die Wohnung hängen",
+      "body": "Ein Rundgang, der als einzelner Link irgendwo im Netz liegt, beantwortet nur eine Frage: Wie sieht es aus? Die nächsten Fragen folgen sofort: Welche Wohnung ist das, was kostet sie, ist sie noch frei?\n\nIm Wohnungsfinder von flatplan hängt der Rundgang deshalb an der Wohnungsnummer, neben Grundriss, Fläche, Preis und Status. Im Neubau entstehen die 360°-Rundgänge aus dem 3D-Modell, das die Immowoo Group aus Ihren Plänen erstellt. Liegt für eine Wohnung schon ein Matterport-Rundgang vor, binden Sie ihn im Dashboard per Link oder Modell-ID ein. Er lädt beim Besucher erst nach dessen Einwilligung.\n\nWie das im Vertrieb aussieht, zeigt die Seite [Virtuelle Besichtigung im Neubau](/use-cases/virtuelle-besichtigung). Die Einbindung vorhandener Scans beschreibt die Seite [Matterport-Rundgang](/funktionen/matterport-rundgang)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Wie erstelle ich eine virtuelle Wohnungsbesichtigung?",
+      "a": "Bei einer fertigen Wohnung mit 360°-Aufnahmen oder einem 3D-Scan: Wohnung vorbereiten, je Raum mindestens einen Standpunkt aufnehmen, Standpunkte verbinden, prüfen, Link veröffentlichen. Bei einer geplanten Wohnung wird der Rundgang aus dem 3D-Modell der Planung gerendert."
+    },
+    {
+      "q": "Was brauche ich für einen 360°-Rundgang?",
+      "a": "Eine 360°-Kamera oder einen 3D-Scanner, ein Stativ und eine Tour-Software, die die Standpunkte verbindet. Für den Rundgang aus dem Modell brauchen Sie stattdessen freigegebene Pläne und Angaben zur Ausstattung."
+    },
+    {
+      "q": "Kann man eine virtuelle Besichtigung erstellen, bevor die Wohnung gebaut ist?",
+      "a": "Ja. Aus Grundrissen, Schnitten, Ansichten und der Baubeschreibung entsteht ein 3D-Modell, aus dem die Panoramen gerendert werden. So ist die Besichtigung ab Vertriebsstart möglich."
+    },
+    {
+      "q": "Was kostet eine virtuelle Wohnungsbesichtigung?",
+      "a": "Für fertige Objekte nennt unsere Schwestermarke FotoEstate 3D-Rundgänge mit Matterport ab 199 € je Rundgang (Stand 29.12.2026). Rundgänge aus dem 3D-Modell kalkulieren wir je Projekt. Der Wohnungsfinder von flatplan beginnt bei 6.500 € für ein Projekt mit 10 Wohnungen, der genaue Preis ist individuell."
+    },
+    {
+      "q": "Ersetzt die virtuelle Besichtigung den Termin vor Ort?",
+      "a": "Bei fertigen Wohnungen sortiert sie vor: Wer nach dem Rundgang einen Termin will, meint es meist ernst. Im Vorverkauf ist sie die Besichtigung, weil es noch nichts zu begehen gibt. Die Prüfung von Baubeschreibung und Vertrag ersetzt sie nicht."
+    }
+  ],
+  "related": [
+    "virtueller-rundgang-neubau",
+    "besichtigung-digital-organisieren",
+    "virtuelle-musterwohnung"
+  ],
+  "cta": {
+    "title": "Rundgang direkt an der Wohnung",
+    "text": "Sehen Sie in der Demo, wie Interessenten auf der Fassade eine Wohnung wählen und von dort in den 360°-Rundgang gehen."
+  }
+}

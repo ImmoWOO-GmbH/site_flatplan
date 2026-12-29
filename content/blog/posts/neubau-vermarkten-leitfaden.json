@@ -1,8 +1,8 @@
 {
   "slug": "neubau-vermarkten-leitfaden",
-  "title": "Neubau vermarkten: Leitfaden vom Grundstück bis zur letzten Wohnung",
-  "seoTitle": "Neubau vermarkten: Leitfaden für Bauträger",
-  "description": "Neubau vermarkten in allen Phasen: Projektname, Projektwebseite, Kanäle, Warteliste, Vertrieb mit Live-Status und Restvermarktung. Leitfaden für Bauträger.",
+  "title": "Neubauprojekt vermarkten: Leitfaden vom Grundstück bis zur letzten Wohnung",
+  "seoTitle": "Neubauprojekt vermarkten: Leitfaden für Bauträger",
+  "description": "Neubauprojekt vermarkten in fünf Phasen: Konzept, Vorvermarktung, Vertriebsstart, Vertriebsphase und Restvermarktung. Mit Kanälen, Kennzahlen, Checkliste.",
   "date": "2026-09-16",
   "category": "Marketing",
   "keyword": "neubau vermarkten",
@@ -16,7 +16,7 @@
   ],
   "image": "neubau-vermarkten-leitfaden.webp",
   "imageAlt": "Luftaufnahme eines neuen Wohnquartiers im Bau mit mehreren Gebäuden in unterschiedlichen Bauphasen im weichen Nachmittagslicht",
-  "intro": "Einen Neubau vermarkten heißt, über einen langen Zeitraum hinweg Vertrauen in etwas aufzubauen, das noch nicht existiert. Zwischen dem Grundstückskauf und der Übergabe der letzten Wohnung liegen oft Jahre, und in jeder Phase stellen Interessenten andere Fragen. Wer die Vermarktung als Abfolge von Phasen plant statt als einmalige Kampagne, verkauft gleichmäßiger und hat weniger Restbestand am Ende.\n\nDieser Leitfaden führt durch alle Phasen der Neubauvermarktung: von der Positionierung und dem Projektnamen über die Projektwebseite und die Wahl der Kanäle bis zu Vorverkauf, aktiver Vertriebsphase und Restvermarktung. Zu jeder Phase finden Sie die wichtigsten Aufgaben, typische Fehler und Hinweise auf vertiefende Artikel.",
+  "intro": "**Kurz beantwortet:** Ein Neubauprojekt vermarkten Sie in fünf Phasen. Im Konzept legen Sie Zielgruppe und Preisrahmen fest. In der Vorvermarktung sammeln Projektseite, Bauzaun und Warteliste die ersten Interessenten. Zum Vertriebsstart gehen Preise und Wohnungen an die Warteliste und auf die Portale. In der Vertriebsphase zählt ein gleichmäßiger Abverkauf mit aktuellem Status je Wohnung. Die letzten Einheiten brauchen am Ende eine eigene Restvermarktung.\n\nEinen Neubau vermarkten heißt, über einen langen Zeitraum hinweg Vertrauen in etwas aufzubauen, das noch nicht existiert. Zwischen dem Grundstückskauf und der Übergabe der letzten Wohnung liegen oft Jahre, und in jeder Phase stellen Interessenten andere Fragen. Wer die Vermarktung als Abfolge von Phasen plant statt als einmalige Kampagne, verkauft gleichmäßiger und hat weniger Restbestand am Ende.\n\nDieser Leitfaden führt durch alle Phasen der Neubauvermarktung: von der Positionierung und dem Projektnamen über die Projektwebseite und die Wahl der Kanäle bis zu Vorverkauf, aktiver Vertriebsphase und Restvermarktung. Zu jeder Phase finden Sie die wichtigsten Aufgaben, typische Fehler und Hinweise auf vertiefende Artikel.",
   "takeaways": [
     "Neubauvermarktung verläuft in Phasen. Jede Phase hat eigene Ziele, Kanäle und Kennzahlen.",
     "Positionierung und Zielgruppe gehören vor den Projektnamen und das Design, nicht danach.",
@@ -263,5 +263,6 @@
   "cta": {
     "title": "Alle Phasen, ein Werkzeug",
     "text": "Von der Warteliste mit Countdown über den Wohnungsfinder mit Live-Status bis zum Suchagent für die letzten Einheiten: Sehen Sie in einer Demo, wie flatplan.de Ihre Neubauvermarktung begleitet."
-  }
+  },
+  "updated": "2026-12-29"
 }

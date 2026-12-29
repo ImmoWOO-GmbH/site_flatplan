@@ -9,9 +9,9 @@ import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Bauträger-Vertriebssoftware im Vergleich: Vesturium und flatplan",
+  title: "Vesturium-Alternative? Vesturium und flatplan im Vergleich",
   description:
-    "Vertriebssoftware für Bauträger im Vergleich: Vesturium mit digitaler Reservierung, flatplan als 3D-Wohnungsfinder mit Live-Status. Mit Quelle und Stand.",
+    "Vesturium-Alternative gesucht? Vesturium mit digitaler Reservierung, flatplan als 3D-Wohnungsfinder mit Live-Status: Funktionen und Preise mit Quelle und Stand.",
   path: "/bautraeger-vertriebssoftware-vergleich",
 });
 
@@ -30,6 +30,7 @@ const rows: { topic: string; vesturium: string; flatplan: string }[] = [
 ];
 
 const faqs: FaqItem[] = [
+  { q: "Ist flatplan eine Alternative zu Vesturium?", a: "Nur für einen Teil der Aufgaben. Wer vor allem zeigen will, welche Wohnung frei ist, was sie kostet und wie sie aussieht, findet das bei flatplan: 3D-Fassade, Grundriss, Rundgang und Live-Status. Wer digitale Reservierung, Notarkoordination und Vertragsverwaltung sucht, findet das laut Anbieterangaben bei Vesturium und nicht bei flatplan." },
   { q: "Ersetzt flatplan eine Vertriebssoftware mit digitaler Reservierung?", a: "Nein. flatplan zeigt Verfügbarkeit, Preise und Status auf der 3D-Fassade und nimmt Anfragen mit Wohnungsnummer entgegen. Eine digitale Reservierung, Notarkoordination oder Kaufvertragsverwaltung gehört nicht zum Umfang." },
   { q: "Kann man beides gemeinsam nutzen?", a: "Technisch ja: flatplan lässt sich per iframe auf der Projektseite einbinden, Status und Preise gibt es als Export (OpenImmo, CSV, Excel) und über Webhook und lesende API. Ob sich eine konkrete Kombination mit einem anderen System lohnt, klären wir gern in der Demo." },
   { q: "Warum nennen Sie keinen Preisvergleich?", a: "Die Produkte lösen unterschiedliche Aufgaben, daher wäre ein Preisvergleich irreführend. Die Preise des anderen Anbieters nennen wir mit Quelle und Stand zur Orientierung." },
@@ -45,7 +46,7 @@ export default function Page() {
             "@context": "https://schema.org",
             "@type": "WebPage",
             "@id": `${site.url}/bautraeger-vertriebssoftware-vergleich#webpage`,
-            name: "Bauträger-Vertriebssoftware im Vergleich: Vesturium und flatplan",
+            name: "Vesturium-Alternative? Vesturium und flatplan im Vergleich",
             url: `${site.url}/bautraeger-vertriebssoftware-vergleich`,
             inLanguage: "de-DE",
             datePublished: "2026-12-18",
@@ -57,7 +58,7 @@ export default function Page() {
       />
       <PageHead
         crumbs={t.visible}
-        title="Bauträger-Vertriebssoftware im Vergleich: Reservierung oder 3D-Verfügbarkeit?"
+        title="Vesturium und flatplan im Vergleich: Reservierung oder 3D-Verfügbarkeit?"
         lead="Es gibt Software für den Vertriebsprozess bis zum Notar und es gibt Wohnungsfinder, die Verfügbarkeit anschaulich zeigen. Die beiden Ansätze lösen unterschiedliche Aufgaben und ergänzen sich häufig. Hier der sachliche Überblick."
       >
         <div style={{ marginTop: "1.5rem", display: "flex", flexWrap: "wrap", gap: "0.75rem" }}>
