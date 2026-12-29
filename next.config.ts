@@ -12,6 +12,9 @@ const nextConfig: NextConfig = {
         destination: "https://flatplan.de/:path*",
         permanent: true,
       },
+      // Kurzadressen, die von außen verlinkt und gecrawlt wurden (vorher 404).
+      { source: "/wohnungsfinder", destination: "/interaktiver-wohnungsfinder", permanent: true },
+      { source: "/funktionen", destination: "/features", permanent: true },
     ];
   },
   async headers() {
