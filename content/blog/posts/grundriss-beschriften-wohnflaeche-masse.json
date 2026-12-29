@@ -3,7 +3,7 @@
   "title": "Grundriss beschriften: Raumnamen, Flächen und Maße für den Verkauf",
   "seoTitle": "Grundriss beschriften: Räume, Flächen, Maße",
   "description": "Grundriss beschriften für Exposé und Website: welche Angaben hineingehören, Abkürzungen im Überblick, Flächenprobe und Prüfliste.",
-  "date": "2027-02-23",
+  "date": "2026-12-30",
   "category": "Visualisierung",
   "keyword": "grundriss beschriften",
   "keywords": [
@@ -141,7 +141,7 @@
     {
       "type": "text",
       "heading": "Lesbar auf dem Smartphone",
-      "body": "Viele Interessenten sehen den Grundriss zuerst auf einem schmalen Bildschirm. Schrumpft ein A4-Blatt auf sieben Zentimeter Breite, wird aus einer 10-Punkt-Schrift eine mit gut drei Punkt. Testen Sie jede Datei auf dem Telefon. Sind die Flächen nicht lesbar, setzen Sie sie größer und lassen Sie die Maße in der kleinen Fassung weg."
+      "body": "Viele Interessenten sehen den Grundriss zuerst auf einem schmalen Bildschirm. Schrumpft ein A4-Blatt auf sieben Zentimeter Breite, wird aus einer 10-Punkt-Schrift eine mit gut drei Punkt. Testen Sie jede Datei auf dem Telefon. Sind die Flächen nicht lesbar, setzen Sie sie größer und lassen Sie die Maße in der kleinen Fassung weg.\n\nSoll der Plan zusätzlich räumlich wirken, zeigt der Ratgeber [3D-Grundriss erstellen lassen](/blog/3d-grundriss-erstellen) die Wege und Kosten."
     },
     {
       "type": "checklist",

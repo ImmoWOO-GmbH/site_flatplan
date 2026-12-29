@@ -3,7 +3,7 @@
   "title": "OpenImmo 2.0 und XML 1.2.7e: Was sich beim Export 2027 ändert",
   "seoTitle": "OpenImmo 2.0 und XML 1.2.7e: Was 2027 gilt",
   "description": "OpenImmo 2.0 liegt als REST-API vor, die XML-Version 1.2.7e kennt den Energieausweis 2027. Was Bauträger jetzt prüfen sollten und wie der Test geht.",
-  "date": "2027-01-05",
+  "date": "2026-12-29",
   "category": "Technik",
   "keyword": "openimmo 2.0",
   "keywords": [
@@ -160,7 +160,7 @@
     {
       "type": "text",
       "heading": "Wann sich die Umstellung lohnt",
-      "body": "Für ein Projekt, das 2027 startet und 2028 verkauft ist, zählt ein verlässlicher Export mehr als das neuere Format. Halten Sie an XML fest, solange Ihr wichtigstes Portal es annimmt und Status und Preis täglich stimmen. Ein Wechsel mitten im Verkauf bringt das Risiko doppelter Inserate, weil Objektnummern neu zugeordnet werden.\n\nAnders sieht es aus, wenn Sie ohnehin Software auswählen. Dann gehört die Frage nach OpenImmo 2.0 in den Katalog, zusammen mit den Punkten aus dem [Vergleich der Wohnungsfinder-Anbieter](/blog/wohnungsfinder-anbieter-vergleich). Grundlagen zum Standard und zum Aufbau der Datei erklärt [OpenImmo-Schnittstelle erklärt](/blog/openimmo-schnittstelle-erklaert), unser Export ist unter [OpenImmo-Integration](/integrationen/openimmo) beschrieben."
+      "body": "Für ein Projekt, das 2027 startet und 2028 verkauft ist, zählt ein verlässlicher Export mehr als das neuere Format. Halten Sie an XML fest, solange Ihr wichtigstes Portal es annimmt und Status und Preis täglich stimmen. Ein Wechsel mitten im Verkauf bringt das Risiko doppelter Inserate, weil Objektnummern neu zugeordnet werden.\n\nAnders sieht es aus, wenn Sie ohnehin Software auswählen. Dann gehört die Frage nach OpenImmo 2.0 in den Katalog, zusammen mit den Punkten aus dem [Vergleich der Wohnungsfinder-Anbieter](/blog/wohnungsfinder-anbieter-vergleich). Grundlagen zum Standard und zum Aufbau der Datei erklärt der Ratgeber [OpenImmo-XML](/blog/openimmo-schnittstelle-erklaert), unser Export ist unter [OpenImmo-Schnittstelle](/integrationen/openimmo) beschrieben."
     },
     {
       "type": "text",

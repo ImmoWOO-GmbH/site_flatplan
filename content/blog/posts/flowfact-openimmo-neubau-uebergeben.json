@@ -3,7 +3,7 @@
   "title": "Flowfact und OpenImmo: ein Neubauprojekt sauber übergeben",
   "seoTitle": "Flowfact und OpenImmo: Neubau übergeben",
   "description": "Neubauprojekt per OpenImmo nach Flowfact übergeben: Feldliste je Wohnung, Testlauf mit drei Einheiten und typische Fehler bei Status und Nummern.",
-  "date": "2027-02-04",
+  "date": "2026-12-31",
   "category": "Technik",
   "keyword": "flowfact openimmo",
   "keywords": [
@@ -124,7 +124,7 @@
     {
       "type": "text",
       "heading": "So erzeugen Sie die Datei in flatplan",
-      "body": "Im Dashboard gibt es den Bereich Portal-Export. Eine Vorprüfung zeigt, welche Wohnungen enthalten wären und welche wegen fehlender Pflichtangaben zur Energie herausfallen. Danach entsteht ein Paket zum Herunterladen, der Verlauf hält jeden Export fest. Die Schritte stehen in der [Anleitung zum OpenImmo-Export](/anleitungen/openimmo-export-erstellen).\n\nSollen nur Anfragen übergeben werden, brauchen Sie OpenImmo nicht. Dafür gibt es die [Verbindung mit Flowfact](/integrationen/flowfact) oder den Webhook. Beides prüfen wir vorab an Ihrem Zugang."
+      "body": "Im Dashboard gibt es den Bereich Portal-Export. Eine Vorprüfung zeigt, welche Wohnungen enthalten wären und welche wegen fehlender Pflichtangaben zur Energie herausfallen. Danach entsteht ein Paket zum Herunterladen, der Verlauf hält jeden Export fest. Die Schritte stehen in der [Anleitung zum OpenImmo-Export](/anleitungen/openimmo-export-erstellen), den Umfang beschreibt die Seite zur [OpenImmo-Schnittstelle](/integrationen/openimmo).\n\nSollen nur Anfragen übergeben werden, brauchen Sie OpenImmo nicht. Dafür gibt es die [Verbindung mit Flowfact](/integrationen/flowfact) oder den Webhook. Beides prüfen wir vorab an Ihrem Zugang."
     },
     {
       "type": "callout",

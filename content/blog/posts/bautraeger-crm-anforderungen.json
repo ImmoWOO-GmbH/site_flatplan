@@ -3,7 +3,7 @@
   "title": "Bauträger-CRM: Anforderungen, die im Neubau wirklich zählen",
   "seoTitle": "Bauträger-CRM: Anforderungen und Testfälle",
   "description": "Bauträger-CRM auswählen: Pflichtenheft mit Muss und Kann, sechs Testfälle für die Vorführung und wann ein CRM gar nicht nötig ist.",
-  "date": "2027-01-14",
+  "date": "2027-01-01",
   "category": "Vertrieb",
   "keyword": "bauträger crm",
   "keywords": [
@@ -86,7 +86,7 @@
     {
       "type": "text",
       "heading": "Wann Sie kein eigenes CRM brauchen",
-      "body": "Bei einem einzelnen Projekt mit zehn oder zwanzig Wohnungen und zwei Personen im Vertrieb ist ein großes System schnell mehr Pflege als Hilfe. Hier reicht eine Liste der Anfragen, die Wohnung, Kanal und Bearbeitungsstand kennt. In unserem Wohnungsfinder steckt genau das: Anfragen kommen mit Wohnungsnummer an und werden als neu, in Arbeit oder erledigt geführt. Ein CRM ist dafür keine Voraussetzung.\n\nAnders sieht es aus, wenn mehrere Projekte parallel laufen, Kapitalanleger über Jahre betreut werden oder ein Maklerteam bereits in einem System arbeitet. Dann lohnt sich die Anbindung. Welche Daten dabei wohin fließen, erklärt der Beitrag zur [CRM-Anbindung im Neubauvertrieb](/blog/crm-integration-neubauvertrieb)."
+      "body": "Bei einem einzelnen Projekt mit zehn oder zwanzig Wohnungen und zwei Personen im Vertrieb ist ein großes System schnell mehr Pflege als Hilfe. Hier reicht eine Liste der Anfragen, die Wohnung, Kanal und Bearbeitungsstand kennt. In unserem Wohnungsfinder steckt genau das: Anfragen kommen mit Wohnungsnummer an und werden als neu, in Arbeit oder erledigt geführt. Ein CRM ist dafür keine Voraussetzung. Was eine [Vertriebssoftware für Bauträger](/vertriebssoftware-bautraeger) darüber hinaus abdeckt, steht auf einer eigenen Seite.\n\nAnders sieht es aus, wenn mehrere Projekte parallel laufen, Kapitalanleger über Jahre betreut werden oder ein Maklerteam bereits in einem System arbeitet. Dann lohnt sich die Anbindung. Welche Daten dabei wohin fließen, erklärt der Beitrag zur [CRM-Anbindung im Neubauvertrieb](/blog/crm-integration-neubauvertrieb)."
     },
     {
       "type": "steps",
