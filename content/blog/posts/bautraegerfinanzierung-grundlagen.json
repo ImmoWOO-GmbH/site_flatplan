@@ -119,7 +119,7 @@
     {
       "type": "text",
       "heading": "Warum der MaBV-Ratenplan für die Finanzierung wichtig ist",
-      "body": "Die Makler- und Bauträgerverordnung schützt Erwerber davor, mehr zu zahlen, als bereits gebaut ist. Für den Bauträger bedeutet das: Er muss jeden Bauabschnitt vorfinanzieren, bevor die entsprechende Rate fällig wird. Die Bauträgerfinanzierung schließt genau diese Lücke.\n\nJe mehr Einheiten verkauft sind, desto größer ist der Anteil des Baus, der durch Erwerberraten gedeckt wird. Ein hoher Vorverkauf verringert also nicht nur das Vermarktungsrisiko, sondern auch den Finanzierungsbedarf über die Bauzeit. Details zum Ratenplan im Beitrag [MaBV-Ratenplan erklärt](/blog/mabv-ratenplan-erklaert). Der Verordnungstext ist auf [gesetze-im-internet.de](https://www.gesetze-im-internet.de/gewo_34cdv/__3.html) einsehbar."
+      "body": "Die Makler- und Bauträgerverordnung schützt Erwerber davor, mehr zu zahlen, als bereits gebaut ist. Für den Bauträger bedeutet das: Er muss jeden Bauabschnitt vorfinanzieren, bevor die entsprechende Rate fällig wird. Die Bauträgerfinanzierung schließt genau diese Lücke.\n\nJe mehr Einheiten verkauft sind, desto größer ist der Anteil des Baus, der durch Erwerberraten gedeckt wird. Ein hoher Vorverkauf verringert also nicht nur das Vermarktungsrisiko, sondern auch den Finanzierungsbedarf über die Bauzeit. Details zum Ratenplan im Beitrag [MaBV-Ratenplan erklärt](/blog/mabv-ratenplan-erklaert). Der Verordnungstext ist auf [gesetze-im-internet.de](https://www.gesetze-im-internet.de/gewo_34cdv/__3.html) einsehbar.\n\nWelche Beträge je Bautenstand fließen, zeigt der [MaBV-Ratenplan-Rechner](/mabv-ratenplan-rechner) für jede Vertragssumme."
     },
     {
       "type": "checklist",
@@ -237,5 +237,5 @@
     "title": "Verkaufsstand jederzeit nachweisen",
     "text": "Mit zentralem Live-Status, Export als CSV oder Excel und Änderungsprotokoll unterstützt flatplan.de Ihr Reporting gegenüber Bank und Geschäftsführung."
   },
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
 }

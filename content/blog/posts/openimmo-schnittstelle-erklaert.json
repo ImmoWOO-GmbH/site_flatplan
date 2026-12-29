@@ -31,7 +31,7 @@
     {
       "type": "text",
       "heading": "Was die OpenImmo-Schnittstelle ist und wofür sie genutzt wird",
-      "body": "**OpenImmo** ist ein offener Datenstandard für Immobilien, der vom OpenImmo e.V. gepflegt wird. Er legt fest, wie Angaben zu einer Immobilie in einer XML-Datei strukturiert werden: Objektart, Adresse, Flächen, Preise, Ausstattung, Beschreibungstexte, Bilder und Kontaktdaten. Die Dokumentation finden Sie auf [openimmo.de](https://www.openimmo.de).\n\nDer Nutzen liegt in der Einheitlichkeit. Ohne Standard müsste jede Software für jedes Portal eine eigene Schnittstelle bauen. Mit OpenImmo erzeugt das Quellsystem eine Datei im gemeinsamen Format, und jedes Portal, das den Standard unterstützt, kann sie einlesen.\n\nIm Alltag begegnet Ihnen OpenImmo vor allem beim Export aus Makler-Software, CRM oder Wohnungsfinder an Portale wie ImmoScout24, Immowelt und weitere Plattformen. Auch der Datenaustausch zwischen zwei Softwaresystemen, etwa beim Umzug auf ein neues CRM, nutzt häufig OpenImmo."
+      "body": "**OpenImmo** ist ein offener Datenstandard für Immobilien, der vom OpenImmo e.V. gepflegt wird. Er legt fest, wie Angaben zu einer Immobilie in einer XML-Datei strukturiert werden: Objektart, Adresse, Flächen, Preise, Ausstattung, Beschreibungstexte, Bilder und Kontaktdaten. Die Dokumentation finden Sie auf [openimmo.de](https://www.openimmo.de).\n\nDer Nutzen liegt in der Einheitlichkeit. Ohne Standard müsste jede Software für jedes Portal eine eigene Schnittstelle bauen. Mit OpenImmo erzeugt das Quellsystem eine Datei im gemeinsamen Format, und jedes Portal, das den Standard unterstützt, kann sie einlesen.\n\nIm Alltag begegnet Ihnen OpenImmo vor allem beim Export aus Makler-Software, CRM oder Wohnungsfinder an Portale wie ImmoScout24, Immowelt und weitere Plattformen. Auch der Datenaustausch zwischen zwei Softwaresystemen, etwa beim Umzug auf ein neues CRM, nutzt häufig OpenImmo.\n\nEine vorhandene Datei können Sie direkt testen: Der Prüfer [OpenImmo-XML prüfen](/openimmo-xml-pruefen) liest sie im Browser und meldet fehlende Angaben und falsche Formate je Objekt. Dort gibt es auch eine OpenImmo-Beispieldatei für ein Neubauprojekt zum Herunterladen."
     },
     {
       "type": "table",
@@ -317,5 +317,5 @@
     "title": "Ein Bestand für Website und Portale",
     "text": "Pflegen Sie Wohnungen, Preise und Status an einer Stelle und exportieren Sie per OpenImmo an Portale. Wir zeigen Ihnen, wie der Export mit flatplan.de für Ihr Projekt aussieht."
   },
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
 }

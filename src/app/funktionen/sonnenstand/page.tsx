@@ -162,7 +162,11 @@ export default function SonnenstandPage() {
           <Link href="/blog/3d-visualisierung-neubau-kosten" className="inline-link">
             3D-Visualisierung im Neubau
           </Link>
-          .
+          . Ohne Gebäudemodell rechnet der{" "}
+          <Link href="/sonnenstunden-rechner" className="inline-link">
+            Sonnenstunden-Rechner
+          </Link>{" "}
+          die direkte Sonne nach Ort und Ausrichtung.
         </p>
       </Section>
 

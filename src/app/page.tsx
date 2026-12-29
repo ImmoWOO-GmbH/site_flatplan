@@ -556,6 +556,15 @@ export default function Home() {
             <Link href="/blog/neubau-vermarkten-leitfaden" className="inline-link">Neubauprojekt vermarkten</Link> und{" "}
             <Link href="/blog/bautraegerfinanzierung-grundlagen" className="inline-link">Bauträgerfinanzierung</Link>.
           </p>
+          <p className="text-body" style={{ marginTop: "0.75rem" }}>
+            Kostenlose Werkzeuge:{" "}
+            <Link href="/mabv-ratenplan-rechner" className="inline-link">MaBV-Ratenplan-Rechner</Link>,{" "}
+            <Link href="/openimmo-xml-pruefen" className="inline-link">OpenImmo-XML prüfen</Link>,{" "}
+            <Link href="/sonnenstunden-rechner" className="inline-link">Sonnenstunden berechnen</Link>,{" "}
+            <Link href="/vorlagen/preisliste-neubau" className="inline-link">Preisliste Neubau als Excel-Vorlage</Link>,{" "}
+            <Link href="/vorlagen/baubeschreibung-muster" className="inline-link">Baubeschreibung Muster</Link> und{" "}
+            <Link href="/werkzeuge" className="inline-link">alle Rechner und Vorlagen</Link>.
+          </p>
         </div>
       </Section>
       ) : null}

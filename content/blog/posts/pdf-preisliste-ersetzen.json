@@ -181,7 +181,7 @@
     {
       "type": "text",
       "heading": "Welche Rolle die Preisliste im Neubau künftig noch spielt",
-      "body": "Die Preisliste verschwindet nicht, sie ändert ihre Form. Für Notartermine, Bankberichte oder interne Freigaben bleibt eine tabellarische Übersicht sinnvoll. Für Interessenten und Partner ist sie als statisches Dokument dagegen überholt.\n\nWer die Live-Verfügbarkeit mit Merkliste, Suchagent und Preis-Alarm kombiniert, gewinnt außerdem eine Möglichkeit, mit Interessenten in Kontakt zu bleiben, deren Wunschwohnung gerade nicht frei ist. Wird eine Reservierung storniert oder ein Preis angepasst, erhalten sie eine Nachricht, statt die Liste erneut anfordern zu müssen. Mehr dazu im Beitrag [Suchagent im Neubau](/blog/suchagent-neubau-nachruecker).\n\nEinen Überblick, wie sich die einzelnen Schritte vom ersten Interessenten bis zur Reservierung digital abbilden lassen, gibt die Seite [Neubauvertrieb](/use-cases/neubauvertrieb). flatplan.de bildet genau diesen Ablauf ab: Status einmal im Dashboard ändern, dann zeigen Fassade, Wohnungsliste und Exposé denselben Stand."
+      "body": "Die Preisliste verschwindet nicht, sie ändert ihre Form. Für Notartermine, Bankberichte oder interne Freigaben bleibt eine tabellarische Übersicht sinnvoll. Für Interessenten und Partner ist sie als statisches Dokument dagegen überholt.\n\nWer die Live-Verfügbarkeit mit Merkliste, Suchagent und Preis-Alarm kombiniert, gewinnt außerdem eine Möglichkeit, mit Interessenten in Kontakt zu bleiben, deren Wunschwohnung gerade nicht frei ist. Wird eine Reservierung storniert oder ein Preis angepasst, erhalten sie eine Nachricht, statt die Liste erneut anfordern zu müssen. Mehr dazu im Beitrag [Suchagent im Neubau](/blog/suchagent-neubau-nachruecker).\n\nEinen Überblick, wie sich die einzelnen Schritte vom ersten Interessenten bis zur Reservierung digital abbilden lassen, gibt die Seite [Neubauvertrieb](/use-cases/neubauvertrieb). flatplan.de bildet genau diesen Ablauf ab: Status einmal im Dashboard ändern, dann zeigen Fassade, Wohnungsliste und Exposé denselben Stand.\n\nWer vorerst bei der Tabelle bleibt: Die [Preisliste Neubau als Excel-Vorlage](/vorlagen/preisliste-neubau) bringt Statusauswahl, Preis je m² und die Auswertung der Vorverkaufsquote mit."
     }
   ],
   "faq": [
@@ -214,5 +214,6 @@
   "cta": {
     "title": "Preisliste durch Live-Verfügbarkeit ersetzen",
     "text": "Sehen Sie in der Demo, wie Status, Grundriss und Exposé aus einer Quelle zusammenspielen, auf der Fassade und in der Wohnungsliste."
-  }
+  },
+  "updated": "2026-12-30"
 }

@@ -42,6 +42,7 @@ export default function Page() {
       ]}
       links={[
         { href: "/blog/pdf-preisliste-ersetzen", label: "PDF-Preisliste ersetzen" },
+        { href: "/vorlagen/preisliste-neubau", label: "Preisliste Neubau als Excel-Vorlage" },
         { href: "/funktionen/live-status", label: "Live-Status" },
         { href: "/use-cases/neubauvertrieb", label: "Neubau-Vorverkauf" },
         { href: "/vertriebssoftware-bautraeger", label: "Vertriebssoftware für Bauträger" },

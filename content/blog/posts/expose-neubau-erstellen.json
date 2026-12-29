@@ -135,7 +135,7 @@
     {
       "type": "steps",
       "heading": "Muster-Gliederung: Exposé für eine Neubauwohnung in sieben Teilen",
-      "intro": "Ein gut strukturiertes Wohnungs-Exposé folgt der Reihenfolge, in der Interessenten Fragen stellen. Diese Gliederung können Sie als Muster für jedes Wohnungs-Exposé übernehmen.",
+      "intro": "Ein gut strukturiertes Wohnungs-Exposé folgt der Reihenfolge, in der Interessenten Fragen stellen. Diese Gliederung können Sie als Muster für jedes Wohnungs-Exposé übernehmen. Die Gliederung gibt es als [Word-Vorlage zum Herunterladen](/downloads/expose-neubau-vorlage.docx) (DOCX, ohne Anmeldung). Für den Ausstattungsteil hilft das [Baubeschreibung Muster](/vorlagen/baubeschreibung-muster).",
       "items": [
         {
           "title": "Titelseite mit Kernfakten",
@@ -273,5 +273,5 @@
     "title": "Exposés, die immer aktuell sind",
     "text": "Mit flatplan.de erhält jede Wohnung ein eigenes Exposé mit tagesaktuellem Preis und Status, versendet nach Double-Opt-in und mit Wohnungsnummer im Dashboard."
   },
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
 }

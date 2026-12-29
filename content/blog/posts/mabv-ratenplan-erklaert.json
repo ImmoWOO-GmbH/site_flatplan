@@ -128,7 +128,7 @@
     {
       "type": "text",
       "heading": "MaBV-Raten in der Praxis: ein Beispiel",
-      "body": "Weil die MaBV nur Höchstsätze vorgibt und höchstens sieben Raten zulässt, bündeln Bauträger die Bauabschnitte in ihrem Zahlungsplan. Ein typisches Muster sieht so aus:\n\n**Beispiel:** Kaufpreis 500.000 Euro. Die erste Rate von 30 Prozent beträgt 150.000 Euro und wird nach Beginn der Erdarbeiten fällig. Die restlichen 350.000 Euro verteilen sich nach den Prozentsätzen der Tabelle. Die Rohbaurate beträgt dann 40 Prozent von 350.000 Euro, also 140.000 Euro. Die Rate für Bezugsfertigkeit beträgt 12 Prozent davon, also 42.000 Euro, und die Schlussrate von 5 Prozent 17.500 Euro.\n\nWelche Abschnitte zusammengefasst werden, entscheidet der Bauträger bei der Vertragsgestaltung. Häufig werden etwa Dach und Rohinstallationen oder Innenputz, Estrich und Fliesen gebündelt. Die Summe einer zusammengefassten Rate ergibt sich aus den addierten Prozentsätzen der enthaltenen Abschnitte.\n\nFür Käufer wichtig: Eine Rate wird erst fällig, wenn der jeweilige Bauabschnitt tatsächlich erreicht ist. Der Bauträger zeigt dies in der Regel schriftlich an, häufig mit Bestätigung eines Bauleiters oder Sachverständigen."
+      "body": "Weil die MaBV nur Höchstsätze vorgibt und höchstens sieben Raten zulässt, bündeln Bauträger die Bauabschnitte in ihrem Zahlungsplan. Ein typisches Muster sieht so aus:\n\n**Beispiel:** Kaufpreis 500.000 Euro. Die erste Rate von 30 Prozent beträgt 150.000 Euro und wird nach Beginn der Erdarbeiten fällig. Die restlichen 350.000 Euro verteilen sich nach den Prozentsätzen der Tabelle. Die Rohbaurate beträgt dann 40 Prozent von 350.000 Euro, also 140.000 Euro. Die Rate für Bezugsfertigkeit beträgt 12 Prozent davon, also 42.000 Euro, und die Schlussrate von 5 Prozent 17.500 Euro.\n\nWelche Abschnitte zusammengefasst werden, entscheidet der Bauträger bei der Vertragsgestaltung. Häufig werden etwa Dach und Rohinstallationen oder Innenputz, Estrich und Fliesen gebündelt. Die Summe einer zusammengefassten Rate ergibt sich aus den addierten Prozentsätzen der enthaltenen Abschnitte.\n\nFür Käufer wichtig: Eine Rate wird erst fällig, wenn der jeweilige Bauabschnitt tatsächlich erreicht ist. Der Bauträger zeigt dies in der Regel schriftlich an, häufig mit Bestätigung eines Bauleiters oder Sachverständigen.\n\nEigene Zahlen durchrechnen: Der [MaBV-Ratenplan-Rechner](/mabv-ratenplan-rechner) teilt jede Vertragssumme nach § 3 Abs. 2 MaBV auf, bündelt die Bautenstände zu höchstens sieben Raten und gibt den Plan als CSV aus."
     },
     {
       "type": "text",
@@ -278,5 +278,5 @@
     "title": "Käufer informiert durch den Vorverkauf führen",
     "text": "Grundriss, Exposé und Status je Wohnung an einer Stelle: So bleiben Beratungsgespräche konzentriert auf die Fragen, die wirklich zählen."
   },
-  "updated": "2026-12-05"
+  "updated": "2026-12-30"
 }

@@ -93,7 +93,9 @@ export default function Page() {
             Weiterlesen:{" "}
             <Link href="/blog/vorverkaufsquote-steigern" className="inline-link">Vorverkaufsquote steigern</Link>,{" "}
             <Link href="/blog/bautraegerfinanzierung-grundlagen" className="inline-link">Grundlagen der Bauträgerfinanzierung</Link>,{" "}
-            <Link href="/blog/neubau-vertriebskennzahlen" className="inline-link">Kennzahlen im Neubauvertrieb</Link>.
+            <Link href="/blog/neubau-vertriebskennzahlen" className="inline-link">Kennzahlen im Neubauvertrieb</Link>. Weitere Werkzeuge:{" "}
+            <Link href="/mabv-ratenplan-rechner" className="inline-link">MaBV-Ratenplan-Rechner</Link>,{" "}
+            <Link href="/vorlagen/preisliste-neubau" className="inline-link">Preisliste als Excel-Vorlage</Link>.
           </p>
         </div>
       </Section>

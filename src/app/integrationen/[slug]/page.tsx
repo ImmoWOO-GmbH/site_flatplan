@@ -97,6 +97,10 @@ export default async function IntegrationPage({ params }: { params: Promise<{ sl
             <Link href="/blog/openimmo-schnittstelle-erklaert" className="inline-link">
               Beispiel einer OpenImmo-XML für ein Neubauprojekt, mit Format und Aufbau erklärt
             </Link>
+            . Eine vorhandene Datei testen Sie mit dem Werkzeug{" "}
+            <Link href="/openimmo-xml-pruefen" className="inline-link">
+              OpenImmo-XML prüfen
+            </Link>
             .
           </p>
         </Section>

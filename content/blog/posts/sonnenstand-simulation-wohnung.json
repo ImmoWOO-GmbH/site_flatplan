@@ -28,7 +28,7 @@
     {
       "type": "text",
       "heading": "Die Frage nach Licht: Balkon, Ausrichtung, Jahreszeit",
-      "body": "Wer eine Wohnung kauft, kauft auch ihr Licht. Ein Südbalkon im dritten Obergeschoss hat einen anderen Wert als ein Nordbalkon im Erdgeschoss hinter einer Baumreihe. Käufer wissen das intuitiv, auch wenn sie es nicht immer formulieren.\n\nDie Fragen, die im Vertrieb immer wieder kommen, lauten etwa so:\n\n- Hat der Balkon abends noch Sonne, wenn ich von der Arbeit komme?\n- Wie hell ist das Wohnzimmer im Dezember?\n- Verschattet das Nachbargebäude die unteren Geschosse?\n- Welche Wohnung bekommt am meisten Sonne?\n- Wird das Schlafzimmer morgens direkt beschienen?\n\nDie Himmelsrichtung allein beantwortet diese Fragen nur grob. Ein Westbalkon hat im Sommer bis in den späten Abend Sonne, im Winter dagegen nur kurz, und das auch nur, wenn kein höheres Gebäude im Weg steht. Erst die Kombination aus Ausrichtung, Geschoss, Jahreszeit und Umgebung ergibt ein realistisches Bild der Besonnung einer Wohnung."
+      "body": "Wer eine Wohnung kauft, kauft auch ihr Licht. Ein Südbalkon im dritten Obergeschoss hat einen anderen Wert als ein Nordbalkon im Erdgeschoss hinter einer Baumreihe. Käufer wissen das intuitiv, auch wenn sie es nicht immer formulieren.\n\nDie Fragen, die im Vertrieb immer wieder kommen, lauten etwa so:\n\n- Hat der Balkon abends noch Sonne, wenn ich von der Arbeit komme?\n- Wie hell ist das Wohnzimmer im Dezember?\n- Verschattet das Nachbargebäude die unteren Geschosse?\n- Welche Wohnung bekommt am meisten Sonne?\n- Wird das Schlafzimmer morgens direkt beschienen?\n\nDie Himmelsrichtung allein beantwortet diese Fragen nur grob. Ein Westbalkon hat im Sommer bis in den späten Abend Sonne, im Winter dagegen nur kurz, und das auch nur, wenn kein höheres Gebäude im Weg steht. Erst die Kombination aus Ausrichtung, Geschoss, Jahreszeit und Umgebung ergibt ein realistisches Bild der Besonnung einer Wohnung.\n\nFür eine erste Einordnung ohne Gebäudemodell gibt es den [Sonnenstunden-Rechner](/sonnenstunden-rechner): Ort, Ausrichtung und Datum wählen, und er zeigt, von wann bis wann die Sonne bei freier Sicht auf Balkon oder Fenster scheint."
     },
     {
       "type": "text",
@@ -236,5 +236,6 @@
   "cta": {
     "title": "Besonnung auf der Fassade zeigen",
     "text": "Sehen Sie in der Demo, wie Käufer Datum und Uhrzeit wählen und den Schattenwurf direkt an ihrer Wunschwohnung verfolgen."
-  }
+  },
+  "updated": "2026-12-30"
 }

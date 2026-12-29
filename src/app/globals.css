@@ -3325,3 +3325,169 @@ a.thumb-row:hover .thumb img {
   font-weight: 700;
   text-align: right;
 }
+
+/* Werkzeuge: MaBV-Ratenplan, OpenImmo-Prüfer, Sonnenstunden */
+.tool-set {
+  margin: 1.75rem 0 0;
+  padding: 0;
+  border: 0;
+}
+.tool-set legend {
+  padding: 0;
+  font-weight: 700;
+}
+.tool-rows {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+}
+.tool-rows li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding-block: 0.6rem;
+  border-bottom: 1px solid #e3eae9;
+}
+.tool-check {
+  display: flex;
+  flex: 1 1 16rem;
+  align-items: flex-start;
+  gap: 0.6rem;
+}
+.tool-check input {
+  width: 1.15rem;
+  height: 1.15rem;
+  margin-top: 0.2rem;
+  accent-color: var(--brand);
+}
+.tool-check small {
+  color: var(--body);
+  white-space: nowrap;
+}
+.tool-rate select {
+  min-height: 2.5rem;
+  padding: 0.35rem 0.6rem;
+  border: 1px solid #cfd8d7;
+  border-radius: 10px;
+  background: var(--surface);
+  font: inherit;
+  color: var(--ink);
+}
+.tool-table td.num,
+.tool-table th.num {
+  text-align: right;
+  white-space: nowrap;
+}
+.tool-table td {
+  min-width: 0;
+}
+.tool-code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.85rem !important;
+  line-height: 1.5;
+  white-space: pre;
+  overflow: auto;
+}
+.tool-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+.tool-befunde {
+  margin: 0.75rem 0 0;
+  padding-left: 1.2rem;
+}
+.tool-befunde li {
+  margin-bottom: 0.45rem;
+  overflow-wrap: anywhere;
+}
+.tool-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
+}
+.tool-chips button {
+  padding: 0.3rem 0.7rem;
+  border: 1px solid #cfd8d7;
+  border-radius: 999px;
+  background: var(--surface);
+  font: inherit;
+  font-size: 0.85rem;
+  color: var(--ink);
+  cursor: pointer;
+}
+.tool-chips button:hover {
+  border-color: var(--brand);
+}
+.so-tag {
+  position: relative;
+  height: 1.5rem;
+  margin-top: 1.25rem;
+  border-radius: 8px;
+  background: #24323a;
+  overflow: hidden;
+}
+.so-tag span {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+}
+.so-hell {
+  background: #a9cfd0;
+}
+.so-sonne {
+  background: #f2b632;
+}
+.so-achse {
+  display: flex;
+  justify-content: space-between;
+  margin: 0.3rem 0 1rem;
+  font-size: 0.8rem;
+  color: var(--body);
+}
+.tool-download {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+  margin-top: 1.5rem;
+}
+.tool-download small {
+  color: var(--body);
+}
+.tool-grid {
+  display: grid;
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+@media (min-width: 720px) {
+  .tool-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1080px) {
+  .tool-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.tool-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 1.5rem;
+  text-decoration: none;
+  color: inherit;
+}
+.tool-card .tag {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--brand);
+}
+.tool-card p {
+  margin: 0;
+  color: var(--body);
+}

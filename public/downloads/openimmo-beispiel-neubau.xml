@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Beispieldatei von flatplan.de: erfundenes Neubauprojekt mit drei Wohnungen (frei, reserviert, verkauft). Frei verwendbar zum Testen von Importen. -->
+<openimmo>
+  <uebertragung art="OFFLINE" umfang="VOLL" modus="NEW" version="1.2.7" sendersoftware="Beispiel" senderversion="1.0" timestamp="2026-12-29T10:00:00"/>
+  <anbieter>
+    <firma>Beispiel Wohnbau GmbH</firma>
+    <openimmo_anid>BEISPIEL-ANID-0001</openimmo_anid>
+    <immobilie>
+      <objektkategorie>
+        <nutzungsart WOHNEN="true" GEWERBE="false"/>
+        <vermarktungsart KAUF="true" MIETE_PACHT="false"/>
+        <objektart><wohnung wohnungtyp="ETAGE"/></objektart>
+      </objektkategorie>
+      <geo>
+        <plz>80331</plz>
+        <ort>München</ort>
+        <strasse>Beispielstraße</strasse>
+        <hausnummer>12</hausnummer>
+        <etage>1</etage>
+        <anzahl_etagen>4</anzahl_etagen>
+      </geo>
+      <kontaktperson>
+        <email_zentrale>vertrieb@example.com</email_zentrale>
+        <name>Muster</name>
+        <vorname>Maria</vorname>
+      </kontaktperson>
+      <preise>
+        <kaufpreis>489000</kaufpreis>
+        <waehrung iso_waehrung="EUR"/>
+      </preise>
+      <flaechen>
+        <wohnflaeche>78.4</wohnflaeche>
+        <anzahl_zimmer>3</anzahl_zimmer>
+        <anzahl_balkone>1</anzahl_balkone>
+      </flaechen>
+      <zustand_angaben>
+        <baujahr>2027</baujahr>
+        <energiepass>
+          <epart>BEDARF</epart>
+          <endenergiebedarf>38.5</endenergiebedarf>
+          <primaerenergietraeger>Fernwärme</primaerenergietraeger>
+          <wertklasse>A</wertklasse>
+          <baujahr>2027</baujahr>
+        </energiepass>
+      </zustand_angaben>
+      <freitexte>
+        <objekttitel>Beispielprojekt Am Park · Wohnung 1.03</objekttitel>
+        <objektbeschreibung>Drei Zimmer mit Südbalkon im ersten Obergeschoss. Erfundene Beispielwohnung.</objektbeschreibung>
+      </freitexte>
+      <verwaltung_objekt>
+        <verfuegbar_ab>2027-12-01</verfuegbar_ab>
+        <reserviert>false</reserviert>
+        <verkauft>false</verkauft>
+      </verwaltung_objekt>
+      <verwaltung_techn>
+        <objektnr_intern>AP-1.03</objektnr_intern>
+        <objektnr_extern>1.03</objektnr_extern>
+        <aktion aktionart="CHANGE"/>
+        <openimmo_obid>BEISPIEL-OBID-0103</openimmo_obid>
+        <stand_vom>2026-12-29</stand_vom>
+      </verwaltung_techn>
+    </immobilie>
+    <immobilie>
+      <objektkategorie>
+        <nutzungsart WOHNEN="true" GEWERBE="false"/>
+        <vermarktungsart KAUF="true" MIETE_PACHT="false"/>
+        <objektart><wohnung wohnungtyp="ETAGE"/></objektart>
+      </objektkategorie>
+      <geo>
+        <plz>80331</plz>
+        <ort>München</ort>
+        <strasse>Beispielstraße</strasse>
+        <hausnummer>12</hausnummer>
+        <etage>2</etage>
+        <anzahl_etagen>4</anzahl_etagen>
+      </geo>
+      <kontaktperson>
+        <email_zentrale>vertrieb@example.com</email_zentrale>
+        <name>Muster</name>
+        <vorname>Maria</vorname>
+      </kontaktperson>
+      <preise>
+        <kaufpreis>612000</kaufpreis>
+        <waehrung iso_waehrung="EUR"/>
+      </preise>
+      <flaechen>
+        <wohnflaeche>96.1</wohnflaeche>
+        <anzahl_zimmer>4</anzahl_zimmer>
+        <anzahl_balkone>1</anzahl_balkone>
+      </flaechen>
+      <zustand_angaben>
+        <baujahr>2027</baujahr>
+        <energiepass>
+          <epart>BEDARF</epart>
+          <endenergiebedarf>38.5</endenergiebedarf>
+          <primaerenergietraeger>Fernwärme</primaerenergietraeger>
+          <wertklasse>A</wertklasse>
+          <baujahr>2027</baujahr>
+        </energiepass>
+      </zustand_angaben>
+      <freitexte>
+        <objekttitel>Beispielprojekt Am Park · Wohnung 2.01</objekttitel>
+        <objektbeschreibung>Vier Zimmer über Eck im zweiten Obergeschoss. Erfundene Beispielwohnung.</objektbeschreibung>
+      </freitexte>
+      <verwaltung_objekt>
+        <verfuegbar_ab>2027-12-01</verfuegbar_ab>
+        <reserviert>true</reserviert>
+        <verkauft>false</verkauft>
+      </verwaltung_objekt>
+      <verwaltung_techn>
+        <objektnr_intern>AP-2.01</objektnr_intern>
+        <objektnr_extern>2.01</objektnr_extern>
+        <aktion aktionart="CHANGE"/>
+        <openimmo_obid>BEISPIEL-OBID-0201</openimmo_obid>
+        <stand_vom>2026-12-29</stand_vom>
+      </verwaltung_techn>
+    </immobilie>
+    <immobilie>
+      <objektkategorie>
+        <nutzungsart WOHNEN="true" GEWERBE="false"/>
+        <vermarktungsart KAUF="true" MIETE_PACHT="false"/>
+        <objektart><wohnung wohnungtyp="PENTHOUSE"/></objektart>
+      </objektkategorie>
+      <geo>
+        <plz>80331</plz>
+        <ort>München</ort>
+        <strasse>Beispielstraße</strasse>
+        <hausnummer>12</hausnummer>
+        <etage>4</etage>
+        <anzahl_etagen>4</anzahl_etagen>
+      </geo>
+      <kontaktperson>
+        <email_zentrale>vertrieb@example.com</email_zentrale>
+        <name>Muster</name>
+        <vorname>Maria</vorname>
+      </kontaktperson>
+      <preise>
+        <kaufpreis>935000</kaufpreis>
+        <waehrung iso_waehrung="EUR"/>
+      </preise>
+      <flaechen>
+        <wohnflaeche>121.7</wohnflaeche>
+        <anzahl_zimmer>4</anzahl_zimmer>
+        <anzahl_terrassen>1</anzahl_terrassen>
+      </flaechen>
+      <zustand_angaben>
+        <baujahr>2027</baujahr>
+        <energiepass>
+          <epart>BEDARF</epart>
+          <endenergiebedarf>38.5</endenergiebedarf>
+          <primaerenergietraeger>Fernwärme</primaerenergietraeger>
+          <wertklasse>A</wertklasse>
+          <baujahr>2027</baujahr>
+        </energiepass>
+      </zustand_angaben>
+      <freitexte>
+        <objekttitel>Beispielprojekt Am Park · Wohnung 4.01</objekttitel>
+        <objektbeschreibung>Penthouse mit Dachterrasse. Erfundene Beispielwohnung.</objektbeschreibung>
+      </freitexte>
+      <verwaltung_objekt>
+        <reserviert>false</reserviert>
+        <verkauft>true</verkauft>
+      </verwaltung_objekt>
+      <verwaltung_techn>
+        <objektnr_intern>AP-4.01</objektnr_intern>
+        <objektnr_extern>4.01</objektnr_extern>
+        <aktion aktionart="CHANGE"/>
+        <openimmo_obid>BEISPIEL-OBID-0401</openimmo_obid>
+        <stand_vom>2026-12-29</stand_vom>
+      </verwaltung_techn>
+    </immobilie>
+  </anbieter>
+</openimmo>

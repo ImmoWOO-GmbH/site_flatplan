@@ -3,6 +3,13 @@ export type Neuigkeit = { datum: string; titel: string; text: string; href: stri
 // Neueste zuerst. Nur Dinge, die auf der Seite bereits nutzbar sind.
 export const NEUIGKEITEN: Neuigkeit[] = [
   {
+    datum: "2026-12-30",
+    titel: "Neue Rechner und Vorlagen für den Neubauvertrieb",
+    text: "MaBV-Ratenplan-Rechner, Prüfer für OpenImmo-Dateien, Sonnenstunden-Rechner für Balkon und Fenster, dazu die Preisliste als Excel-Vorlage und ein Muster für die Baubeschreibung. Alles ohne Anmeldung.",
+    href: "/werkzeuge",
+    linkText: "Rechner und Vorlagen ansehen",
+  },
+  {
     datum: "2026-12-28",
     titel: "Rechner für die Vorverkaufsquote",
     text: "Quote nach Volumen und Wohnungen, fehlender Betrag bis zur Vorgabe der Bank und Zahl der nötigen Verkäufe, mit Rechenweg und ohne Anmeldung.",
