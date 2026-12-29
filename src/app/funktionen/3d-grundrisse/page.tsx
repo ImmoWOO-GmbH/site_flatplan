@@ -217,7 +217,11 @@ export default function WohnungsfinderPage() {
             </p>
             <p>
               Ein Foto-Rundgang entsteht vor Ort und kommt für Bestandsobjekte oder fertige Einheiten in Frage, etwa in der Restvermarktung. Beide Varianten laufen im
-              selben Finder, die Standpunkte sind verbunden.
+              selben Finder, die Standpunkte sind verbunden. Die Aufnahme vor Ort übernimmt unsere Schwestermarke FotoEstate, dort können Sie den{" "}
+              <a href="https://fotoestate.de/leistungen/virtuelle-touren?utm_source=flatplan&utm_medium=referral&utm_campaign=funktionen-3d-grundrisse" className="inline-link">
+                360°-Rundgang erstellen lassen
+              </a>
+              .
             </p>
             <p>
               Wie ein Rundgang vor Fertigstellung entsteht, beschreibt der Artikel{" "}
