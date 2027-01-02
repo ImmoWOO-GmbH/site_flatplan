@@ -8,6 +8,7 @@ import { anleitungBase } from "@/lib/anleitungen-schema";
 import { ANLEITUNGEN, deDate, getAnleitung } from "@/content/anleitungen";
 import { PageHead, Section } from "@/components/site/blocks";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PassendDazu } from "@/components/site/PassendDazu";
 
 export const dynamicParams = false;
 
@@ -103,6 +104,7 @@ export default async function AnleitungPage({ params }: { params: Promise<{ slug
         </div>
       </Section>
 
+      <PassendDazu path={`/anleitungen/${a.slug}`} ohne={a.related.map((r) => r.href)} />
       <CtaSection title="Offene Fragen zu Ihrem Projekt?" text="In der Demo klären wir Einbindung, Datenpflege und Schnittstellen direkt an Ihrem Vorhaben." />
     </main>
   );

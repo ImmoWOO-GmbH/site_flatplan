@@ -12,6 +12,7 @@ import { ButtonLink, CheckIcon, Crumbs, PanelHead, Section } from "@/components/
 import { Faq } from "@/components/site/Faq";
 import UnterlagenTeaser from "@/components/site/UnterlagenTeaser";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PassendDazu } from "@/components/site/PassendDazu";
 
 export const revalidate = 300;
 export const dynamicParams = true;
@@ -228,7 +229,8 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
         </Section>
       ) : null}
 
-      <CtaSection />
+      <PassendDazu path={`/blog/${post.slug}`} ohne={related.map((p) => `/blog/${p.slug}`)} />
+      <CtaSection title={post.cta?.title} text={post.cta?.text} />
     </main>
   );
 }

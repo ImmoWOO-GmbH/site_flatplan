@@ -7,6 +7,7 @@ import { faqSchema, type FaqItem } from "@/lib/faq";
 import { CheckList, PageHead, Section } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PassendDazu } from "@/components/site/PassendDazu";
 import { UseCase } from "@/components/site/UseCase";
 import { VorverkaufRechner } from "@/components/site/VorverkaufRechner";
 import { BEISPIEL, berechne } from "@/lib/vorverkaufsquote";
@@ -125,6 +126,7 @@ export default function Page() {
         <Faq items={faq} />
       </Section>
 
+      <PassendDazu path="/vorverkaufsquote-rechner" />
       <CtaSection />
     </main>
   );

@@ -7,6 +7,7 @@ import { faqSchema, type FaqItem } from "@/lib/faq";
 import { PageHead, Section } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PassendDazu } from "@/components/site/PassendDazu";
 
 const path = "/vorlagen/baubeschreibung-muster";
 const datei = "/downloads/baubeschreibung-muster.docx";
@@ -152,6 +153,7 @@ export default function Page() {
         <Faq items={faq} />
       </Section>
 
+      <PassendDazu path="/vorlagen/baubeschreibung-muster" />
       <CtaSection />
     </main>
   );

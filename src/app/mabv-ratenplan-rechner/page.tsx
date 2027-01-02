@@ -7,6 +7,7 @@ import { faqSchema, type FaqItem } from "@/lib/faq";
 import { CheckList, PageHead, Section } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PassendDazu } from "@/components/site/PassendDazu";
 import { MabvRechner } from "@/components/site/MabvRechner";
 import { BAUSTEINE } from "@/lib/mabv";
 
@@ -143,6 +144,7 @@ export default function Page() {
         <Faq items={faq} />
       </Section>
 
+      <PassendDazu path="/mabv-ratenplan-rechner" />
       <CtaSection />
     </main>
   );

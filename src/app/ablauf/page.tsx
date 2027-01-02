@@ -7,6 +7,7 @@ import { faqSchema, type FaqItem } from "@/lib/faq";
 import { ButtonLink, CheckList, PageHead, PanelHead, Section, StepRail } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PassendDazu } from "@/components/site/PassendDazu";
 
 export const metadata: Metadata = pageMetadata({
   title: "So kommt Ihr Projekt in den Wohnungsfinder",
@@ -130,6 +131,7 @@ export default function AblaufPage() {
         </div>
       </Section>
 
+      <PassendDazu path="/ablauf" />
       <CtaSection />
     </main>
   );

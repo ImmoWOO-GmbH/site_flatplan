@@ -8,6 +8,7 @@ import { StageHero } from "@/components/site/StageHero";
 import { ButtonLink, CheckList, IconCard, PanelHead, PointList, Section, SplitImage, StepRail } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PassendDazu } from "@/components/site/PassendDazu";
 import { PraxisLinks } from "@/components/site/PraxisLinks";
 import { IconChart, IconDatabase, IconFacade, IconKey, IconLayers, IconLeads, IconPlan, IconQuartier } from "@/components/icons";
 
@@ -16,7 +17,7 @@ export const revalidate = 300;
 export const metadata: Metadata = pageMetadata({
   title: "Software für Projektentwickler im Vertrieb",
   description:
-    "Vom Wohnungsmix bis zur letzten Einheit: Nachfrage je Wohnung messen, Status live, Dashboard für Steuerung und Finanzierer.",
+    "Software für Projektentwickler: Nachfrage je Wohnung messen, Status live zeigen, Dashboard für Steuerung und Finanzierer. Vom Wohnungsmix bis zur letzten Einheit.",
   path: "/branchen/projektentwicklung",
 });
 
@@ -273,6 +274,7 @@ export default function ProjektentwicklungPage() {
 
       <PraxisLinks page="/branchen/projektentwicklung" />
 
+      <PassendDazu path="/branchen/projektentwicklung" />
       <CtaSection />
     </main>
   );

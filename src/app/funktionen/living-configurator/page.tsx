@@ -10,6 +10,7 @@ import { UseCase } from "@/components/site/UseCase";
 import { ButtonLink, CheckList, IconCard, PanelHead, Section, SplitImage, StepRail } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PassendDazu } from "@/components/site/PassendDazu";
 import { IconExpose, IconFacade, IconLeads, IconKey, IconCode, IconBuilding } from "@/components/icons";
 
 export const revalidate = 300;
@@ -207,6 +208,7 @@ export default function LivingConfiguratorPage() {
         <Faq items={faq} />
       </Section>
 
+      <PassendDazu path="/funktionen/living-configurator" />
       <CtaSection title="Den Configurator an Ihrem Projekt ansehen." />
     </main>
   );

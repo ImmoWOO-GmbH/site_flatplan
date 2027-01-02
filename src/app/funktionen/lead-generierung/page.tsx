@@ -9,6 +9,7 @@ import { StageHero } from "@/components/site/StageHero";
 import { UseCase } from "@/components/site/UseCase";
 import { ButtonLink, IconCard, PanelHead, Section, SplitImage, CheckList, StepRail } from "@/components/site/blocks";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PassendDazu } from "@/components/site/PassendDazu";
 import { PraxisLinks } from "@/components/site/PraxisLinks";
 import { IconCalendar, IconExpose, IconLeads, IconStar } from "@/components/icons";
 
@@ -344,6 +345,7 @@ export default function AnfragenPage() {
 
       <PraxisLinks page="/funktionen/lead-generierung" />
 
+      <PassendDazu path="/funktionen/lead-generierung" />
       <CtaSection />
     </main>
   );

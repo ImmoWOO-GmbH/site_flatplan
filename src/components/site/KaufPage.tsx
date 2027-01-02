@@ -5,6 +5,7 @@ import { faqSchema, type FaqItem } from "@/lib/faq";
 import { ButtonLink, CheckList, IconCard, PageHead, PanelHead, Section, StepRail } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PassendDazu } from "@/components/site/PassendDazu";
 import { BedarfsCheck } from "@/components/site/BedarfsCheck";
 
 export type KaufPageProps = {
@@ -132,6 +133,7 @@ export function KaufPage(p: KaufPageProps) {
         </div>
       </Section>
 
+      <PassendDazu path={p.path} />
       <CtaSection />
     </main>
   );

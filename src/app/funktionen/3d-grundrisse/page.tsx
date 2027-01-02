@@ -8,6 +8,7 @@ import Link from "next/link";
 import { BrowserShot, ButtonLink, CheckList, IconCard, PanelHead, PointList, Section, SplitImage, StepRail } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PassendDazu } from "@/components/site/PassendDazu";
 import { PraxisLinks } from "@/components/site/PraxisLinks";
 import { IconBuilding, IconFacade, IconLayers, IconOrbit, IconPlan, IconSun } from "@/components/icons";
 
@@ -310,6 +311,7 @@ export default function WohnungsfinderPage() {
 
       <PraxisLinks page="/funktionen/3d-grundrisse" />
 
+      <PassendDazu path="/funktionen/3d-grundrisse" />
       <CtaSection />
     </main>
   );

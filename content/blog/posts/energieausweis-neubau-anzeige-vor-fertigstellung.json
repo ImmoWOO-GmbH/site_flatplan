@@ -100,7 +100,7 @@
         },
         {
           "title": "Aussteller beauftragen",
-          "text": "Vereinbaren Sie früh, wer den Ausweis nach Fertigstellung erstellt und welche Unterlagen er braucht."
+          "text": "Vereinbaren Sie früh, wer den Ausweis nach Fertigstellung erstellt und welche Unterlagen er braucht. Ist das Gebäude fertig, lässt sich ein [Bedarfsausweis für das fertige Gebäude online beauftragen](https://energieausweis.fotoestate.de/bedarfsausweis)."
         },
         {
           "title": "Anzeigen listen",
@@ -185,5 +185,5 @@
     "title": "Angaben an einer Stelle",
     "text": "Pflegen Sie Projektdaten einmal und nutzen Sie sie für Website, Exposé und Export. Wir zeigen Ihnen, wie."
   },
-  "updated": "2026-12-20"
+  "updated": "2027-01-02"
 }

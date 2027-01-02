@@ -6,6 +6,7 @@ import Link from "next/link";
 import { ButtonLink, CheckList, PageHead, PanelHead, Section, SplitImage, FactRow } from "@/components/site/blocks";
 import DemoFrame from "@/components/site/DemoFrame";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PassendDazu } from "@/components/site/PassendDazu";
 
 export const metadata: Metadata = pageMetadata({
   title: "Wohnungsfinder Beispiele und Referenzen",
@@ -147,6 +148,7 @@ export default function ReferenzenPage() {
         </p>
       </Section>
 
+      <PassendDazu path="/referenzen" />
       <CtaSection />
     </main>
   );

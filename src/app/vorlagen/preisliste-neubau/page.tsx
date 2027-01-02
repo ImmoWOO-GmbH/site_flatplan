@@ -7,6 +7,7 @@ import { faqSchema, type FaqItem } from "@/lib/faq";
 import { CheckList, PageHead, Section } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PassendDazu } from "@/components/site/PassendDazu";
 
 const path = "/vorlagen/preisliste-neubau";
 const datei = "/downloads/preisliste-neubau-vorlage.xlsx";
@@ -148,6 +149,7 @@ export default function Page() {
         <Faq items={faq} />
       </Section>
 
+      <PassendDazu path="/vorlagen/preisliste-neubau" />
       <CtaSection />
     </main>
   );

@@ -7,6 +7,7 @@ import { pageMetadata, site } from "@/lib/site";
 import { ButtonLink, CheckList, PageHead, PanelHead, Section } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PassendDazu } from "@/components/site/PassendDazu";
 
 export const metadata: Metadata = pageMetadata({
   title: "flatplan und beyonity im Vergleich: Funktionen und Preise",
@@ -140,6 +141,7 @@ export default function Page() {
         </div>
       </Section>
 
+      <PassendDazu path="/flatplan-vs-beyonity" />
       <CtaSection />
     </main>
   );

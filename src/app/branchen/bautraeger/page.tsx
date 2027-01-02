@@ -8,6 +8,7 @@ import { StageHero } from "@/components/site/StageHero";
 import { ButtonLink, CheckList, IconCard, PanelHead, PointList, Section, SplitImage, StepRail } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PassendDazu } from "@/components/site/PassendDazu";
 import { PraxisLinks } from "@/components/site/PraxisLinks";
 import { IconBuilding, IconChart, IconClock, IconCrm, IconDatabase, IconFacade, IconHouse, IconLayers, IconLeads, IconQuartier } from "@/components/icons";
 
@@ -315,6 +316,7 @@ export default function BautraegerPage() {
 
       <PraxisLinks page="/branchen/bautraeger" />
 
+      <PassendDazu path="/branchen/bautraeger" />
       <CtaSection title="Zeigen Sie Ihr nächstes Projekt, bevor es gebaut ist." />
     </main>
   );

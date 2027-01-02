@@ -9,6 +9,7 @@ import { faqSchema, type FaqItem } from "@/lib/faq";
 import { ButtonLink, CheckList, ExternalButton, IconCard, PageHead, PanelHead, Section } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PassendDazu } from "@/components/site/PassendDazu";
 import { IconCrm, IconDatabase, IconFacade, IconLayers, IconLeads, IconShield } from "@/components/icons";
 
 export const metadata: Metadata = pageMetadata({
@@ -193,6 +194,7 @@ export default function Page() {
         </div>
       </Section>
 
+      <PassendDazu path="/wohnungsfinder-fuer-bautraeger" />
       <CtaSection />
     </main>
   );

@@ -9,6 +9,7 @@ import { StageHero } from "@/components/site/StageHero";
 import { BrandCard, ButtonLink, CheckList, IconCard, PanelHead, PointList, Section, SplitImage } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PassendDazu } from "@/components/site/PassendDazu";
 import { PraxisLinks } from "@/components/site/PraxisLinks";
 import { IconChart, IconCode, IconCrm, IconDatabase, IconGlobe, IconKey, IconLayers } from "@/components/icons";
 
@@ -297,6 +298,7 @@ export default function IntegrationenPage() {
 
       <PraxisLinks page="/funktionen/integrationen" />
 
+      <PassendDazu path="/funktionen/integrationen" />
       <CtaSection />
     </main>
   );

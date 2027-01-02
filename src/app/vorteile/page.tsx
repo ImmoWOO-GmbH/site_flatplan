@@ -8,6 +8,7 @@ import { StageHero } from "@/components/site/StageHero";
 import { ButtonLink, CheckList, IconCard, PanelHead, PointList, Section, SplitImage } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PassendDazu } from "@/components/site/PassendDazu";
 import { IconCalendar, IconChart, IconDatabase, IconExpose, IconFacade, IconGlobe, IconKey, IconLeads, IconLayers, IconShield } from "@/components/icons";
 
 export const metadata: Metadata = pageMetadata({
@@ -289,6 +290,7 @@ export default function VorteilePage() {
         </div>
       </Section>
 
+      <PassendDazu path="/vorteile" />
       <CtaSection />
     </main>
   );

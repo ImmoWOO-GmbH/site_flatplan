@@ -8,6 +8,7 @@ import { StageHero, type StageCard } from "./StageHero";
 import { ButtonLink, CheckList, IconCard, PanelHead, Section, SplitImage, StepRail } from "./blocks";
 import { Faq } from "./Faq";
 import { CtaSection } from "./CtaSection";
+import { PassendDazu } from "@/components/site/PassendDazu";
 
 export type FeatureCard = { icon: ReactNode; title: string; text: string };
 
@@ -123,6 +124,7 @@ export function FeatureDetail(p: FeatureDetailProps) {
         <Faq items={p.faq} />
       </Section>
 
+      <PassendDazu path={p.path} ohne={p.related.map((r) => r.href)} />
       <CtaSection title={p.ctaTitle} />
     </main>
   );

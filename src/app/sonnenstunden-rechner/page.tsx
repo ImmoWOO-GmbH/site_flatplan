@@ -7,6 +7,7 @@ import { faqSchema, type FaqItem } from "@/lib/faq";
 import { CheckList, PageHead, Section } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PassendDazu } from "@/components/site/PassendDazu";
 import { SonnenRechner } from "@/components/site/SonnenRechner";
 import { RICHTUNGEN, besonnung, dauer } from "@/lib/sonne";
 
@@ -158,6 +159,7 @@ export default function Page() {
         <Faq items={faq} />
       </Section>
 
+      <PassendDazu path="/sonnenstunden-rechner" />
       <CtaSection />
     </main>
   );

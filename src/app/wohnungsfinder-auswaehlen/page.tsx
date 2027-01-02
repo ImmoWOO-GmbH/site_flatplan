@@ -7,6 +7,7 @@ import { faqSchema, type FaqItem } from "@/lib/faq";
 import { ButtonLink, CheckList, PageHead, PanelHead, Section } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PassendDazu } from "@/components/site/PassendDazu";
 
 export const metadata: Metadata = pageMetadata({
   title: "Wohnungsfinder auswählen: Kriterien-Checkliste",
@@ -136,6 +137,7 @@ export default function Page() {
         </div>
       </Section>
 
+      <PassendDazu path="/wohnungsfinder-auswaehlen" />
       <CtaSection />
     </main>
   );

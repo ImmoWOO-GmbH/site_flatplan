@@ -6,6 +6,7 @@ import { trail } from "@/lib/crumbs";
 import { StageHero } from "@/components/site/StageHero";
 import { ButtonLink, IconCard, PanelHead, Section } from "@/components/site/blocks";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PassendDazu } from "@/components/site/PassendDazu";
 import { IconBuilding, IconChart, IconKey, IconLeads, IconMail, IconShield } from "@/components/icons";
 
 const STAND = "19. Dezember 2026";
@@ -91,6 +92,7 @@ export default function SicherheitPage() {
         </div>
       </Section>
 
+      <PassendDazu path="/sicherheit" />
       <CtaSection />
     </main>
   );

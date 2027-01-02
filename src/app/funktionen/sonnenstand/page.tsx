@@ -8,6 +8,7 @@ import { StageHero } from "@/components/site/StageHero";
 import { ButtonLink, CheckList, IconCard, PanelHead, PointList, Section, SplitImage, StepRail } from "@/components/site/blocks";
 import { Faq } from "@/components/site/Faq";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PassendDazu } from "@/components/site/PassendDazu";
 import { PraxisLinks } from "@/components/site/PraxisLinks";
 import { IconBuilding, IconCalendar, IconClock, IconFacade, IconLeads, IconNorth, IconSun } from "@/components/icons";
 
@@ -184,6 +185,7 @@ export default function SonnenstandPage() {
 
       <PraxisLinks page="/funktionen/sonnenstand" />
 
+      <PassendDazu path="/funktionen/sonnenstand" />
       <CtaSection title="Zeigen Sie Ihren Käufern, wo die Sonne steht." />
     </main>
   );

@@ -4,6 +4,7 @@ import JsonLd, { breadcrumbs } from "@/components/JsonLd";
 import { pageMetadata, site } from "@/lib/site";
 import { PageHead } from "@/components/site/blocks";
 import { CtaSection } from "@/components/site/CtaSection";
+import { PassendDazu } from "@/components/site/PassendDazu";
 import { getPost } from "@/lib/posts";
 
 /** Linktext aus dem Artikeltitel (Teil vor dem Doppelpunkt), damit der Anker das Thema nennt. */
@@ -429,6 +430,7 @@ export default function GlossarPage() {
         </div>
       </section>
 
+      <PassendDazu path="/wissen/glossar" />
       <CtaSection />
     </main>
   );
